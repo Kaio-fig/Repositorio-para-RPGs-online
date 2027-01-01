@@ -83,7 +83,7 @@
                 </fieldset>
             </section>
             @foreach ($groups as $field => [$label, $types])
-                <section class="panel form-section t20-group" data-group="{{ $field }}">
+                <section class="panel form-section t20-group" data-group="{{ $field }}" @if (in_array($field, ['power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'], true)) data-catalog-picker="{{ $label }}" @endif>
                     <details {{ in_array($field, ['class_skill_ids', 'origin_benefit_ids', 'race_benefit_ids'], true) ? 'open' : '' }}>
                         <summary>{{ $label }}</summary>
                         <p class="muted small t20-hint" data-hint="{{ $field }}"></p>

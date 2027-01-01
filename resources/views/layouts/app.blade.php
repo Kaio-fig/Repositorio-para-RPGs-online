@@ -6,6 +6,8 @@
     <title>@yield('title', 'Arca do Aventureiro')</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <link rel="stylesheet" href="{{ asset('css/characters.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/catalog-picker.css') }}">
+    <script src="{{ asset('js/catalog-picker.js') }}" defer></script>
     @stack('styles')
 </head>
 @php($activeSystem = trim($__env->yieldContent('system-code', 'OP')))

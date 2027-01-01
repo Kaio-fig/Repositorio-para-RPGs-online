@@ -158,7 +158,7 @@
     <section class="panel form-section">
         <h2>Poderes e habilidades</h2>
         @foreach ($powerLabels as $type => $label)
-            <details class="choice-group choice-fold">
+            <details class="choice-group choice-fold" data-catalog-picker="{{ $label }}">
                 <summary>{{ $label }}</summary>
                 <div class="choice-heading"><input type="search" class="choice-search" placeholder="Buscar" aria-label="Buscar {{ $label }}"></div>
                 <div class="choice-list">
@@ -175,7 +175,7 @@
             </div>
             <div id="tab-rituais" role="tabpanel" aria-labelledby="tab-button-rituais">
     <section class="panel form-section"><h2>Rituais</h2>
-        <div class="choice-group">
+        <div class="choice-group" data-catalog-picker="Rituais">
             <div class="choice-heading"><input type="search" class="choice-search" placeholder="Buscar ritual" aria-label="Buscar ritual"></div>
             <div class="choice-list">
                 @foreach ($rituals as $entry)
@@ -192,6 +192,7 @@
     <section class="panel form-section">
         <h2>Equipamento</h2>
         <p class="equipment-help"><a class="text-link" href="{{ route('homebrew-items.create') }}">+ Criar item próprio</a></p>
+        <div data-catalog-picker="Equipamento" data-catalog-count-name="item_ids[]">
         <div class="choice-heading"><input type="search" class="choice-search" placeholder="Buscar item" aria-label="Buscar item"></div>
         <div class="choice-list equipment-list">
             @foreach ($items as $entry)
@@ -220,6 +221,7 @@
                     @endif
                 </details>
             @endforeach
+        </div>
         </div>
     </section>
 
