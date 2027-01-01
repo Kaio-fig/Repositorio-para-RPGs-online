@@ -14,7 +14,7 @@ Os livros locais indicados para consulta são referências das regras, não arqu
 
 ## Rodar localmente
 
-O Laravel fica na raiz; o XAMPP fornece o MySQL. No painel do XAMPP, inicie o MySQL e crie um banco vazio chamado `arca_do_aventureiro` com codificação `utf8mb4`. Na pasta do projeto, copie `.env.example` para `.env`, ajuste usuário e senha do MySQL se forem diferentes dos padrões locais do XAMPP e rode:
+O Laravel fica na raiz; o XAMPP fornece o MySQL. Inicie o MySQL no painel do XAMPP. Para testar a ficha nova, crie um banco vazio chamado `arca_do_aventureiro_laravel` com codificação `utf8mb4`. Isso preserva o banco da aplicação antiga. Na pasta do projeto, copie `.env.example` para `.env` se ainda não existir e confira `DB_DATABASE`, usuário e senha.
 
 ```powershell
 composer install
@@ -23,7 +23,9 @@ D:\xampp\php\php.exe artisan migrate --seed
 D:\xampp\php\php.exe artisan serve
 ```
 
-Abra `http://127.0.0.1:8000`. A aplicação usa o servidor de desenvolvimento incluído no PHP e o banco MySQL iniciado pelo XAMPP; os arquivos antigos em `templates/` continuam separados da nova ficha.
+Abra `http://127.0.0.1:8000` e crie uma conta de teste. A ficha nova usa as rotas do Laravel. O endereço do projeto em `localhost/rpg/...` ou a tela `templates/meus_personagens.php` abre a aplicação antiga, que procura tabelas legadas como `personagens_op`. Para testar a branch Laravel, mantenha `artisan serve` aberto e use a porta 8000.
+
+No Git Bash, com PHP e Composer disponíveis, o banco pode ser criado com `/d/Xampp/mysql/bin/mysql.exe -u root -e "CREATE DATABASE IF NOT EXISTS arca_do_aventureiro_laravel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"`. Ajuste a autenticação se o seu MySQL exigir senha.
 
 ## Como contribuir
 
