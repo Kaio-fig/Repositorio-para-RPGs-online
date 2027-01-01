@@ -8,9 +8,7 @@ O repositório mantém a aplicação PHP antiga em `templates/`, `conection/` e 
 
 O novo catálogo de regras fica no banco em `catalog_entries`, separado por sistema e fonte; itens próprios ficam identificados pelo dono. As fichas guardam classes e trilhas em `character_classes`, com uma classe principal e uma classe Sobrevivente suplementar opcional. O cálculo usa os dados da classe principal e soma os ganhos aprovados dos estágios suplementares, sem misturar opções de T20.
 
-As decisões de estrutura e as regras próprias da Arca estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md). Os livros locais indicados abaixo são referências de consulta, não arquivos do projeto.
-
-Os livros locais indicados para consulta são referências das regras, não arquivos do projeto. Os dois livros-base são *Ordem Paranormal RPG — Livro de Regras v1.2* e *Tormenta20 — Livro Básico: Jogo do Ano*. *Arquivos Secretos*, *Sobrevivendo ao Horror v1.2*, *Heróis de Arton* e *Ameaças de Arton* são suplementos. Não copie os PDFs ou blocos extensos de regras para este repositório.
+As decisões de estrutura e as regras próprias da Arca estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md). Os livros locais indicados para consulta são referências das regras, não arquivos do projeto. Os dois livros-base são *Ordem Paranormal RPG — Livro de Regras v1.2* e *Tormenta20 — Livro Básico: Jogo do Ano*. *Arquivos Secretos*, *Sobrevivendo ao Horror v1.2*, *Heróis de Arton* e *Ameaças de Arton* são suplementos. Não copie os PDFs ou blocos extensos de regras para este repositório.
 
 ## Rodar localmente
 
