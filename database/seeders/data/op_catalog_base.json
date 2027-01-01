@@ -1,0 +1,5978 @@
+[
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class",
+    "name": "Combatente",
+    "search_name": "combatente",
+    "summary": "Classe de personagem e base para os cálculos de recursos.",
+    "requirements": {},
+    "mechanics": {
+      "hp_initial": 20,
+      "hp_per_nex": 4,
+      "pe_initial": 2,
+      "pe_per_nex": 2,
+      "sanity_initial": 12,
+      "sanity_per_nex": 3,
+      "pd_initial": 6,
+      "pd_per_nex": 3
+    },
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class",
+    "name": "Especialista",
+    "search_name": "especialista",
+    "summary": "Classe de personagem e base para os cálculos de recursos.",
+    "requirements": {},
+    "mechanics": {
+      "hp_initial": 16,
+      "hp_per_nex": 3,
+      "pe_initial": 3,
+      "pe_per_nex": 3,
+      "sanity_initial": 16,
+      "sanity_per_nex": 4,
+      "pd_initial": 8,
+      "pd_per_nex": 4
+    },
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class",
+    "name": "Ocultista",
+    "search_name": "ocultista",
+    "summary": "Classe de personagem e base para os cálculos de recursos.",
+    "requirements": {},
+    "mechanics": {
+      "hp_initial": 12,
+      "hp_per_nex": 2,
+      "pe_initial": 4,
+      "pe_per_nex": 4,
+      "sanity_initial": 20,
+      "sanity_per_nex": 5,
+      "pd_initial": 10,
+      "pd_per_nex": 5
+    },
+    "source_page": 32,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Armamento Pesado",
+    "search_name": "armamentopesado",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Artista Marcial",
+    "search_name": "artistamarcial",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Ataque de Oportunidade",
+    "search_name": "ataquedeoportunidade",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Balística Avançada",
+    "search_name": "balisticaavancada",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Camuflar Ocultismo",
+    "search_name": "camuflarocultismo",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Combate Defensivo",
+    "search_name": "combatedefensivo",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Combater com Duas Armas",
+    "search_name": "combatercomduasarmas",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Conhecimento Aplicado",
+    "search_name": "conhecimentoaplicado",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Criar Selo",
+    "search_name": "criarselo",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Engenhosidade",
+    "search_name": "engenhosidade",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Envolto em Mistério",
+    "search_name": "envoltoemmisterio",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Especialista em Elemento",
+    "search_name": "especialistaemelemento",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Ferramentas Paranormais",
+    "search_name": "ferramentasparanormais",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Fluxo de Poder",
+    "search_name": "fluxodepoder",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 60
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Golpe Demolidor",
+    "search_name": "golpedemolidor",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Golpe Pesado",
+    "search_name": "golpepesado",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Guiado pelo Paranormal",
+    "search_name": "guiadopeloparanormal",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Hacker",
+    "search_name": "hacker",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Identificação Paranormal",
+    "search_name": "identificacaoparanormal",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Improvisar Componentes",
+    "search_name": "improvisarcomponentes",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Incansável",
+    "search_name": "incansavel",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Intuição Paranormal",
+    "search_name": "intuicaoparanormal",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Mãos Rápidas",
+    "search_name": "maosrapidas",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Mente Sã",
+    "search_name": "mentesa",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 30
+    },
+    "mechanics": {},
+    "source_page": 35,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Mestre em Elemento",
+    "search_name": "mestreemelemento",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 45
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Mochila de Utilidades",
+    "search_name": "mochiladeutilidades",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Movimento Tático",
+    "search_name": "movimentotatico",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Na Trilha Certa",
+    "search_name": "natrilhacerta",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Nerd",
+    "search_name": "nerd",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Ninja Urbano",
+    "search_name": "ninjaurbano",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Pensamento Ágil",
+    "search_name": "pensamentoagil",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Perito",
+    "search_name": "perito",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Perito em Explosivos",
+    "search_name": "peritoemexplosivos",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Presteza Atlética",
+    "search_name": "prestezaatletica",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Primeira Impressão",
+    "search_name": "primeiraimpressao",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Especialista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Proteção Pesada",
+    "search_name": "protecaopesada",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 30
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Reflexos Defensivos",
+    "search_name": "reflexosdefensivos",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Ritual Potente",
+    "search_name": "ritualpotente",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Ritual Predileto",
+    "search_name": "ritualpredileto",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Saque Rápido",
+    "search_name": "saquerapido",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Segurar o Gatilho",
+    "search_name": "segurarogatilho",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 60
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Sentido Tático",
+    "search_name": "sentidotatico",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Tanque de Guerra",
+    "search_name": "tanquedeguerra",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 30
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Tatuagem Ritualística",
+    "search_name": "tatuagemritualistica",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Ocultista",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Tiro Certeiro",
+    "search_name": "tirocerteiro",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Tiro de Cobertura",
+    "search_name": "tirodecobertura",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": "Combatente",
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Transcender",
+    "search_name": "transcender",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": null,
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "class_power",
+    "name": "Treinamento em Perícia",
+    "search_name": "treinamentoempericia",
+    "summary": "Poder de classe; requisitos ficam registrados para filtragem.",
+    "requirements": {
+      "class": null,
+      "nex": 15
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Acha",
+    "search_name": "acha",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "1d12",
+      "critical": "x3",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 11,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Algemas",
+    "search_name": "algemas",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Amarras de (elemento)",
+    "search_name": "amarrasdeelemento",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "cursed"
+    },
+    "source_page": 66,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Arco",
+    "search_name": "arco",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "2",
+      "damage": "1d6",
+      "critical": "x3",
+      "range": "Médio",
+      "damage_type": "P",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Arco Composto",
+    "search_name": "arcocomposto",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "1d10",
+      "critical": "x3",
+      "range": "Médio",
+      "damage_type": "P",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Arpéu",
+    "search_name": "arpeu",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Balas Curtas",
+    "search_name": "balascurtas",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "-",
+      "critical": "-",
+      "range": "-",
+      "damage_type": "-",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Balas Longas",
+    "search_name": "balaslongas",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "-",
+      "critical": "-",
+      "range": "-",
+      "damage_type": "-",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Balestra",
+    "search_name": "balestra",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "1d12",
+      "critical": "19",
+      "range": "Médio",
+      "damage_type": "P",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Bandoleira",
+    "search_name": "bandoleira",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Bastão",
+    "search_name": "bastao",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d6/1d8",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Bazuca",
+    "search_name": "bazuca",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "3"
+    },
+    "mechanics": {
+      "category": "3",
+      "spaces": "2",
+      "damage": "10d8",
+      "critical": "x2",
+      "range": "Médio",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Besta",
+    "search_name": "besta",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "2",
+      "damage": "1d8",
+      "critical": "19",
+      "range": "Médio",
+      "damage_type": "P",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Binóculos",
+    "search_name": "binoculos",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Bloqueador de sinal",
+    "search_name": "bloqueadordesinal",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Cajado",
+    "search_name": "cajado",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "2",
+      "damage": "1d6/1d6",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Câmera de aura paranormal",
+    "search_name": "cameradeauraparanormal",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "cursed"
+    },
+    "source_page": 66,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Cartuchos",
+    "search_name": "cartuchos",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "-",
+      "critical": "-",
+      "range": "-",
+      "damage_type": "-",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Cicatrizante",
+    "search_name": "cicatrizante",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Combustível",
+    "search_name": "combustivel",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "-",
+      "critical": "-",
+      "range": "-",
+      "damage_type": "-",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Componentes ritualísticos de (elemento)",
+    "search_name": "componentesritualisticosdeelemento",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "cursed"
+    },
+    "source_page": 66,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Corda",
+    "search_name": "corda",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Coronhada",
+    "search_name": "coronhada",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d4/1d6",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Corrente",
+    "search_name": "corrente",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d8",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Emissor de pulsos paranormais",
+    "search_name": "emissordepulsosparanormais",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "cursed"
+    },
+    "source_page": 67,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Equipamento de sobrevivência",
+    "search_name": "equipamentodesobrevivencia",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "2",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Escudo",
+    "search_name": "escudo",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "2",
+      "item_type": "protection"
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Escuta de ruídos paranormais",
+    "search_name": "escutaderuidosparanormais",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "cursed"
+    },
+    "source_page": 67,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Espada",
+    "search_name": "espada",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "1d8/1d10",
+      "critical": "19",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Espingarda",
+    "search_name": "espingarda",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "4d6",
+      "critical": "x3",
+      "range": "Curto",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 54,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Faca",
+    "search_name": "faca",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d4",
+      "critical": "19",
+      "range": "Curto",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Flechas",
+    "search_name": "flechas",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "-",
+      "critical": "-",
+      "range": "-",
+      "damage_type": "-",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 54,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Florete",
+    "search_name": "florete",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "1d6",
+      "critical": "18",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Foguete",
+    "search_name": "foguete",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "-",
+      "critical": "-",
+      "range": "-",
+      "damage_type": "-",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Fuzil de Assalto",
+    "search_name": "fuzildeassalto",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "2",
+      "damage": "2d10",
+      "critical": "19/x3",
+      "range": "Médio",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Fuzil de Caça",
+    "search_name": "fuzildecaca",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "2d8",
+      "critical": "19/x3",
+      "range": "Médio",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Fuzil de Precisão",
+    "search_name": "fuzildeprecisao",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "3"
+    },
+    "mechanics": {
+      "category": "3",
+      "spaces": "2",
+      "damage": "2d10",
+      "critical": "19/x3",
+      "range": "Longo",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Gadanho",
+    "search_name": "gadanho",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "2d4",
+      "critical": "x4",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Granada de atordoamento",
+    "search_name": "granadadeatordoamento",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Granada de fragmentação",
+    "search_name": "granadadefragmentacao",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Granada de fumaça",
+    "search_name": "granadadefumaca",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Granada incendiária",
+    "search_name": "granadaincendiaria",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Katana",
+    "search_name": "katana",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "1d10",
+      "critical": "19",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Kit de perícia",
+    "search_name": "kitdepericia",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Lança",
+    "search_name": "lanca",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d6",
+      "critical": "x2",
+      "range": "Curto",
+      "damage_type": "P",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 32,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Lança-Chamas",
+    "search_name": "lancachamas",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "3"
+    },
+    "mechanics": {
+      "category": "3",
+      "spaces": "2",
+      "damage": "6d6",
+      "critical": "x2",
+      "range": "Curto",
+      "damage_type": "Fogo",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 54,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Lanterna tática",
+    "search_name": "lanternatatica",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Maça",
+    "search_name": "maca",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "2d4",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Machadinha",
+    "search_name": "machadinha",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d6",
+      "critical": "x3",
+      "range": "Curto",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Machado",
+    "search_name": "machado",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "1d8",
+      "critical": "x3",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 54,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Machete",
+    "search_name": "machete",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d6",
+      "critical": "19",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Marreta",
+    "search_name": "marreta",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "3d4",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 20,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Martelo",
+    "search_name": "martelo",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d6",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Máscara de gás",
+    "search_name": "mascaradegas",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Metralhadora",
+    "search_name": "metralhadora",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "2",
+      "damage": "2d12",
+      "critical": "x2",
+      "range": "Médio",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 54,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Mina antipessoal",
+    "search_name": "minaantipessoal",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Mochila militar",
+    "search_name": "mochilamilitar",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "0",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Montante",
+    "search_name": "montante",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "2d6",
+      "critical": "19",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Motosserra",
+    "search_name": "motosserra",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "3d6",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "C",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 59,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Nunchaku",
+    "search_name": "nunchaku",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d8",
+      "critical": "x2",
+      "range": "-",
+      "damage_type": "I",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 56,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Óculos de visão térmica",
+    "search_name": "oculosdevisaotermica",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Pé de cabra",
+    "search_name": "pedecabra",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Pistola",
+    "search_name": "pistola",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "1d12",
+      "critical": "18",
+      "range": "Curto",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Pistola de dardos",
+    "search_name": "pistoladedardos",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Pistola sinalizadora",
+    "search_name": "pistolasinalizadora",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Proteção Leve",
+    "search_name": "protecaoleve",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "5",
+      "item_type": "protection"
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Proteção Pesada",
+    "search_name": "protecaopesada",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "5",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "10",
+      "item_type": "protection"
+    },
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Punhal",
+    "search_name": "punhal",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "1d4",
+      "critical": "x3",
+      "range": "-",
+      "damage_type": "P",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 54,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Revólver",
+    "search_name": "revolver",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "2d6",
+      "critical": "19/x3",
+      "range": "Curto",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Scanner de manifestação paranormal de (elemento)",
+    "search_name": "scannerdemanifestacaoparanormaldeelemento",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "2"
+    },
+    "mechanics": {
+      "category": "2",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "cursed"
+    },
+    "source_page": 67,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Soqueira",
+    "search_name": "soqueira",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "0"
+    },
+    "mechanics": {
+      "category": "0",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 11,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Spray de pimenta",
+    "search_name": "spraydepimenta",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Submetralhadora",
+    "search_name": "submetralhadora",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "2d6",
+      "critical": "19/x3",
+      "range": "Curto",
+      "damage_type": "B",
+      "defense_bonus": "NULL",
+      "item_type": "weapon"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Taser",
+    "search_name": "taser",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Traje hazmat",
+    "search_name": "trajehazmat",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "2",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Utensílio",
+    "search_name": "utensilio",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item",
+    "name": "Vestimenta",
+    "search_name": "vestimenta",
+    "summary": "Equipamento catalogado; detalhes e estatísticas estão na fonte indicada.",
+    "requirements": {
+      "item_category": "1"
+    },
+    "mechanics": {
+      "category": "1",
+      "spaces": "1",
+      "damage": "NULL",
+      "critical": "NULL",
+      "range": "NULL",
+      "damage_type": "NULL",
+      "defense_bonus": "NULL",
+      "item_type": "general"
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Abascanta",
+    "search_name": "abascanta",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Conhecimento"
+    },
+    "source_page": 146,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Alongada",
+    "search_name": "alongada",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Calibre Grosso",
+    "search_name": "calibregrosso",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Carisma",
+    "search_name": "carisma",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Conhecimento"
+    },
+    "source_page": 74,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Certeira",
+    "search_name": "certeira",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Cinética",
+    "search_name": "cinetica",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Energia"
+    },
+    "source_page": 141,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Compensador",
+    "search_name": "compensador",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Conjuração",
+    "search_name": "conjuracao",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Conhecimento"
+    },
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Cruel",
+    "search_name": "cruel",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Defesa",
+    "search_name": "defesa",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Energia"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Destreza",
+    "search_name": "destreza",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Energia"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Discreta",
+    "search_name": "discreta",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 47,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Disposição",
+    "search_name": "disposicao",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Sangue"
+    },
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Dum dum",
+    "search_name": "dumdum",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Escudo Mental",
+    "search_name": "escudomental",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Conhecimento"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Esforço Adicional",
+    "search_name": "esforcoadicional",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Morte"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Explosiva",
+    "search_name": "explosiva",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Ferrolho Automático",
+    "search_name": "ferrolhoautomatico",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Lépida",
+    "search_name": "lepida",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Energia"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Letárgica",
+    "search_name": "letargica",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Morte"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Mira Laser",
+    "search_name": "miralaser",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Mira Telescópica",
+    "search_name": "miratelescopica",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Perigosa",
+    "search_name": "perigosa",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Potência",
+    "search_name": "potencia",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Energia"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Profética",
+    "search_name": "profetica",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Conhecimento"
+    },
+    "source_page": 146,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Proteção Elemental",
+    "search_name": "protecaoelemental",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Varia"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Pujança",
+    "search_name": "pujanca",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Sangue"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Reflexão",
+    "search_name": "reflexao",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Conhecimento"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Regenerativa",
+    "search_name": "regenerativa",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Sangue"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Repulsiva",
+    "search_name": "repulsiva",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Morte"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Sádica",
+    "search_name": "sadica",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Sangue"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Sagacidade",
+    "search_name": "sagacidade",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Conhecimento"
+    },
+    "source_page": 147,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Silenciador",
+    "search_name": "silenciador",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Sombria",
+    "search_name": "sombria",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Morte"
+    },
+    "source_page": 141,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Tática",
+    "search_name": "tatica",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Visão de Calor",
+    "search_name": "visaodecalor",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "arma"
+    },
+    "mechanics": {
+      "effect_category": "mundana",
+      "element": "NULL"
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Vitalidade",
+    "search_name": "vitalidade",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "acessorio"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Sangue"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "item_modification",
+    "name": "Voltáica",
+    "search_name": "voltaica",
+    "summary": "Modificação para equipamento; verifique compatibilidade antes de aplicar.",
+    "requirements": {
+      "item_type": "protecao"
+    },
+    "mechanics": {
+      "effect_category": "paranormal",
+      "element": "Energia"
+    },
+    "source_page": 122,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Acadêmico",
+    "search_name": "academico",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Agente de Saúde",
+    "search_name": "agentedesaude",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Amnésico",
+    "search_name": "amnesico",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Artista",
+    "search_name": "artista",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Atleta",
+    "search_name": "atleta",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Chef",
+    "search_name": "chef",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Criminoso",
+    "search_name": "criminoso",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Cultista Arrependido",
+    "search_name": "cultistaarrependido",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 18,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Desgarrado",
+    "search_name": "desgarrado",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 18,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Engenheiro",
+    "search_name": "engenheiro",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 18,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Executivo",
+    "search_name": "executivo",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 18,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Investigador",
+    "search_name": "investigador",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 7,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Lutador",
+    "search_name": "lutador",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Magnata",
+    "search_name": "magnata",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Mercenário",
+    "search_name": "mercenario",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Militar",
+    "search_name": "militar",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Operário",
+    "search_name": "operario",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Policial",
+    "search_name": "policial",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Religioso",
+    "search_name": "religioso",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Servidor Público",
+    "search_name": "servidorpublico",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Teórico da Conspiração",
+    "search_name": "teoricodaconspiracao",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "T.I.",
+    "search_name": "ti",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 1,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Trabalhador Rural",
+    "search_name": "trabalhadorrural",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Trambiqueiro",
+    "search_name": "trambiqueiro",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Universitário",
+    "search_name": "universitario",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "origin",
+    "name": "Vítima",
+    "search_name": "vitima",
+    "summary": "Origem do personagem e suas opções iniciais.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Afortunado",
+    "search_name": "afortunado",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Anatomia Insana",
+    "search_name": "anatomiainsana",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 116,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Aprender Ritual",
+    "search_name": "aprenderritual",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Nenhum"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Arma de Sangue",
+    "search_name": "armadesangue",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 116,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Campo Protetor",
+    "search_name": "campoprotetor",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Causalidade Fortuita",
+    "search_name": "causalidadefortuita",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Encarar a Morte",
+    "search_name": "encararamorte",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Escapar da Morte",
+    "search_name": "escapardamorte",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Expansão de Conhecimento",
+    "search_name": "expansaodeconhecimento",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Golpe de Sorte",
+    "search_name": "golpedesorte",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Manipular Entropia",
+    "search_name": "manipularentropia",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Percepção Paranormal",
+    "search_name": "percepcaoparanormal",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Potencial Aprimorado",
+    "search_name": "potencialaprimorado",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Potencial Reaproveitado",
+    "search_name": "potencialreaproveitado",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Precognição",
+    "search_name": "precognicao",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Resistir a Elemento",
+    "search_name": "resistiraelemento",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Nenhum"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Sangue de Ferro",
+    "search_name": "sanguedeferro",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 116,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Sangue Fervente",
+    "search_name": "sanguefervente",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 116,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Sangue Vivo",
+    "search_name": "sanguevivo",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 116,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Sensitivo",
+    "search_name": "sensitivo",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Surto Temporal",
+    "search_name": "surtotemporal",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "paranormal_power",
+    "name": "Visão do Oculto",
+    "search_name": "visaodooculto",
+    "summary": "Poder paranormal; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "ritual",
+    "name": "Contaminar",
+    "search_name": "contaminar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2,
+      "execution": "Padrão",
+      "range": "Toque"
+    },
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Aniquilador",
+    "search_name": "aniquilador",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Atirador de elite",
+    "search_name": "atiradordeelite",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Comandante de Campo",
+    "search_name": "comandantedecampo",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Conduite",
+    "search_name": "conduite",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Flagelador",
+    "search_name": "flagelador",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 34,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Graduado",
+    "search_name": "graduado",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 35,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Guerreiro",
+    "search_name": "guerreiro",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Infiltrador",
+    "search_name": "infiltrador",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Intuitivo",
+    "search_name": "intuitivo",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 35,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Lâmina Paranormal",
+    "search_name": "laminaparanormal",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 35,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Médico de campo",
+    "search_name": "medicodecampo",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Negociador",
+    "search_name": "negociador",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Operações Especiais",
+    "search_name": "operacoesespeciais",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Técnico",
+    "search_name": "tecnico",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail",
+    "name": "Tropa de Choque",
+    "search_name": "tropadechoque",
+    "summary": "Trilha de personagem vinculada à classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "A Favorita",
+    "search_name": "afavorita",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Aniquilador",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 18,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Assassinar",
+    "search_name": "assassinar",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Infiltrador",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Ataque Extra",
+    "search_name": "ataqueextra",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Operações Especiais",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Ataque Furtivo",
+    "search_name": "ataquefurtivo",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Infiltrador",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Atirar para Matar",
+    "search_name": "atirarparamatar",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Atirador de elite",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Brecha na Guarda",
+    "search_name": "brechanaguarda",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Comandante de Campo",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Cai Dentro",
+    "search_name": "caidentro",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Tropa de Choque",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Casca Grossa",
+    "search_name": "cascagrossa",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Tropa de Choque",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Conheço um Cara",
+    "search_name": "conhecoumcara",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Negociador",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Discurso Motivador",
+    "search_name": "discursomotivador",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Negociador",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Disparo Impactante",
+    "search_name": "disparoimpactante",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Atirador de elite",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Disparo Letal",
+    "search_name": "disparoletal",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Atirador de elite",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Duro de Matar",
+    "search_name": "durodematar",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Tropa de Choque",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Eloquência",
+    "search_name": "eloquencia",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Negociador",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Equipe de Trauma",
+    "search_name": "equipedetrauma",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Médico de campo",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Estrategista",
+    "search_name": "estrategista",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Comandante de Campo",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Força Opressora",
+    "search_name": "forcaopressora",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Guerreiro",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Gatuno",
+    "search_name": "gatuno",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Infiltrador",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Improvisar",
+    "search_name": "improvisar",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Técnico",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Iniciativa Aprimorada",
+    "search_name": "iniciativaaprimorada",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Operações Especiais",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Inquebrável",
+    "search_name": "inquebravel",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Tropa de Choque",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Inspirar Confiança",
+    "search_name": "inspirarconfianca",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Comandante de Campo",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Inventário Otimizado",
+    "search_name": "inventariootimizado",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Técnico",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Máquina de Matar",
+    "search_name": "maquinadematar",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Aniquilador",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Mira de Elite",
+    "search_name": "miradeelite",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Atirador de elite",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Oficial Comandante",
+    "search_name": "oficialcomandante",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Comandante de Campo",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Paramédico",
+    "search_name": "paramedico",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Médico de campo",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Potência Máxima",
+    "search_name": "potenciamaxima",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Guerreiro",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Reanimação",
+    "search_name": "reanimacao",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Médico de campo",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Resgate",
+    "search_name": "resgate",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Médico de campo",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Revidar",
+    "search_name": "revidar",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Guerreiro",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Sempre Alerta",
+    "search_name": "semprealerta",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Operações Especiais",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Sombra Fugaz",
+    "search_name": "sombrafugaz",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Infiltrador",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Surto de Adrenalina",
+    "search_name": "surtodeadrenalina",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Operações Especiais",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Técnica Letal",
+    "search_name": "tecnicaletal",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Guerreiro",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Técnica Secreta",
+    "search_name": "tecnicasecreta",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Aniquilador",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Técnica Sublime",
+    "search_name": "tecnicasublime",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Aniquilador",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "trail_power",
+    "name": "Truque de Mestre",
+    "search_name": "truquedemestre",
+    "summary": "Habilidade de trilha liberada conforme o NEX.",
+    "requirements": {
+      "trail": "Negociador",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Alterar Destino",
+    "search_name": "alterardestino",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 4
+    },
+    "source_page": 124,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Alterar Memória",
+    "search_name": "alterarmemoria",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 3
+    },
+    "source_page": 124,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Amaldiçoar Tecnologia",
+    "search_name": "amaldicoartecnologia",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 124,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Âncora Temporal",
+    "search_name": "ancoratemporal",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 3
+    },
+    "source_page": 124,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Aprimorar Físico",
+    "search_name": "aprimorarfisico",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 2
+    },
+    "source_page": 125,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Aprimorar Mente",
+    "search_name": "aprimorarmente",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 2
+    },
+    "source_page": 125,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Arma Atroz",
+    "search_name": "armaatroz",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 125,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Armadura De Sangue",
+    "search_name": "armaduradesangue",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 125,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Canalizar O Medo",
+    "search_name": "canalizaromedo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 4
+    },
+    "source_page": 125,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Capturar o Coração",
+    "search_name": "capturarocoracao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 4
+    },
+    "source_page": 125,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Chamas Do Caos",
+    "search_name": "chamasdocaos",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 2
+    },
+    "source_page": 126,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Cicatrização",
+    "search_name": "cicatrizacao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 126,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Cinerária",
+    "search_name": "cineraria",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 1
+    },
+    "source_page": 126,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Coincidência Forçada",
+    "search_name": "coincidenciaforcada",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 126,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Compreensão Paranormal",
+    "search_name": "compreensaoparanormal",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 126,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Conhecendo O Medo",
+    "search_name": "conhecendoomedo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 4
+    },
+    "source_page": 127,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Consumir Manancial",
+    "search_name": "consumirmanancial",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 127,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Contato Paranormal",
+    "search_name": "contatoparanormal",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 3
+    },
+    "source_page": 127,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Contenção Fantasmagórica",
+    "search_name": "contencaofantasmagorica",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 2
+    },
+    "source_page": 127,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Controle Mental",
+    "search_name": "controlemental",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 4
+    },
+    "source_page": 128,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Convocação Instantânea",
+    "search_name": "convocacaoinstantanea",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 128,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Convocar o Algoz",
+    "search_name": "convocaroalgoz",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 4
+    },
+    "source_page": 128,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Corpo Adaptado",
+    "search_name": "corpoadaptado",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 128,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Decadência",
+    "search_name": "decadencia",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 129,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Definhar",
+    "search_name": "definhar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 129,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Deflagração De Energia",
+    "search_name": "deflagracaodeenergia",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 4
+    },
+    "source_page": 129,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Desacelerar Impacto",
+    "search_name": "desacelerarimpacto",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2
+    },
+    "source_page": 129,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Descarnar",
+    "search_name": "descarnar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 2
+    },
+    "source_page": 129,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Detecção De Ameaças",
+    "search_name": "deteccaodeameacas",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 2
+    },
+    "source_page": 130,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Dissipar Ritual",
+    "search_name": "dissiparritual",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 3
+    },
+    "source_page": 130,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Dissonância Acústica",
+    "search_name": "dissonanciaacustica",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 2
+    },
+    "source_page": 130,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Distorção Temporal",
+    "search_name": "distorcaotemporal",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 4
+    },
+    "source_page": 130,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Distorcer Aparência",
+    "search_name": "distorceraparencia",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 130,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Eco Espiral",
+    "search_name": "ecoespiral",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2
+    },
+    "source_page": 131,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Eletrocussão",
+    "search_name": "eletrocussao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 131,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Embaralhar",
+    "search_name": "embaralhar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 131,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Enfeitiçar",
+    "search_name": "enfeiticar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 131,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Esconder Dos Olhos",
+    "search_name": "esconderdosolhos",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 2
+    },
+    "source_page": 132,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Espirais Da Perdição",
+    "search_name": "espiraisdaperdicao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 132,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Ferver Sangue",
+    "search_name": "ferversangue",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 3
+    },
+    "source_page": 132,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Fim Inevitável",
+    "search_name": "fiminevitavel",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 4
+    },
+    "source_page": 132,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Flagelo De Sangue",
+    "search_name": "flagelodesangue",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 2
+    },
+    "source_page": 133,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Forma Monstruosa",
+    "search_name": "formamonstruosa",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 3
+    },
+    "source_page": 133,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Fortalecimento Sensorial",
+    "search_name": "fortalecimentosensorial",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 133,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Hemofagia",
+    "search_name": "hemofagia",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 2
+    },
+    "source_page": 133,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Inexistir",
+    "search_name": "inexistir",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 4
+    },
+    "source_page": 134,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Invadir Mente",
+    "search_name": "invadirmente",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 2
+    },
+    "source_page": 134,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Invólucro De Carne",
+    "search_name": "involucrodecarne",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 4
+    },
+    "source_page": 134,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Lâmina Do Medo",
+    "search_name": "laminadomedo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 4
+    },
+    "source_page": 135,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Localização",
+    "search_name": "localizacao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 2
+    },
+    "source_page": 135,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Luz",
+    "search_name": "luz",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 135,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Medo Tangível",
+    "search_name": "medotangivel",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 4
+    },
+    "source_page": 135,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Mergulho Mental",
+    "search_name": "mergulhomental",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 3
+    },
+    "source_page": 136,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Miasma Entrópico",
+    "search_name": "miasmaentropico",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2
+    },
+    "source_page": 136,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Nuvem De Cinzas",
+    "search_name": "nuvemdecinzas",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 136,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Ódio Incontrolável",
+    "search_name": "odioincontrolavel",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 136,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Ouvir os Sussurros",
+    "search_name": "ouvirossussurros",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 137,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Paradoxo",
+    "search_name": "paradoxo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2
+    },
+    "source_page": 137,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Perturbação",
+    "search_name": "perturbacao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 137,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Poeira Da Podridão",
+    "search_name": "poeiradapodridao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 3
+    },
+    "source_page": 138,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Polarização Caótica",
+    "search_name": "polarizacaocaotica",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 138,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Possessão",
+    "search_name": "possessao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 4
+    },
+    "source_page": 138,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Presença Do Medo",
+    "search_name": "presencadomedo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 4
+    },
+    "source_page": 139,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Proteção Contra Rituais",
+    "search_name": "protecaocontrarituais",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 2
+    },
+    "source_page": 139,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Purgatório",
+    "search_name": "purgatorio",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 3
+    },
+    "source_page": 139,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Rejeitar Névoa",
+    "search_name": "rejeitarnevoa",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Medo",
+      "circle": 2
+    },
+    "source_page": 139,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Salto Fantasma",
+    "search_name": "saltofantasma",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 139,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Sopro Do Caos",
+    "search_name": "soprodocaos",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 2
+    },
+    "source_page": 140,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Tecer Ilusão",
+    "search_name": "tecerilusao",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 140,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Tela De Ruído",
+    "search_name": "teladeruido",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 2
+    },
+    "source_page": 141,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Teletransporte",
+    "search_name": "teletransporte",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 4
+    },
+    "source_page": 141,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Tentáculos De Lodo",
+    "search_name": "tentaculosdelodo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 3
+    },
+    "source_page": 141,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Terceiro Olho",
+    "search_name": "terceiroolho",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 141,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Transfigurar Água",
+    "search_name": "transfiguraragua",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 142,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Transfigurar Terra",
+    "search_name": "transfigurarterra",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 142,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Transfusão Vital",
+    "search_name": "transfusaovital",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 2
+    },
+    "source_page": 142,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Velocidade Mortal",
+    "search_name": "velocidademortal",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2
+    },
+    "source_page": 142,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Vidência",
+    "search_name": "videncia",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 3
+    },
+    "source_page": 143,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Vínculo De Sangue",
+    "search_name": "vinculodesangue",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 4
+    },
+    "source_page": 143,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Vomitar Pestes",
+    "search_name": "vomitarpestes",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 3
+    },
+    "source_page": 143,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Zerar Entropia",
+    "search_name": "zerarentropia",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 3
+    },
+    "source_page": 143,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "ritual",
+    "name": "Amaldiçoar Arma",
+    "search_name": "amaldicoararma",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "elements": [
+        "Conhecimento",
+        "Energia",
+        "Morte",
+        "Sangue"
+      ],
+      "circle": 1
+    },
+    "source_page": 122,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Acrobacia",
+    "search_name": "acrobacia",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Adestramento",
+    "search_name": "adestramento",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Artes",
+    "search_name": "artes",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Atletismo",
+    "search_name": "atletismo",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Atualidades",
+    "search_name": "atualidades",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Ciências",
+    "search_name": "ciencias",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Crime",
+    "search_name": "crime",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Diplomacia",
+    "search_name": "diplomacia",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Enganação",
+    "search_name": "enganacao",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Fortitude",
+    "search_name": "fortitude",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Furtividade",
+    "search_name": "furtividade",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Iniciativa",
+    "search_name": "iniciativa",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Intimidação",
+    "search_name": "intimidacao",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Intuição",
+    "search_name": "intuicao",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Investigação",
+    "search_name": "investigacao",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Luta",
+    "search_name": "luta",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Medicina",
+    "search_name": "medicina",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Ocultismo",
+    "search_name": "ocultismo",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Percepção",
+    "search_name": "percepcao",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Pilotagem",
+    "search_name": "pilotagem",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Pontaria",
+    "search_name": "pontaria",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Profissão",
+    "search_name": "profissao",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Reflexos",
+    "search_name": "reflexos",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Religião",
+    "search_name": "religiao",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Sobrevivência",
+    "search_name": "sobrevivencia",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Tática",
+    "search_name": "tatica",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Tecnologia",
+    "search_name": "tecnologia",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_BASE",
+    "entry_type": "skill",
+    "name": "Vontade",
+    "search_name": "vontade",
+    "summary": "Perícia de Ordem Paranormal.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 41,
+    "is_homebrew": false
+  }
+]

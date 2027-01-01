@@ -17,6 +17,15 @@
 **Por quê:** escolha explícita da pessoa responsável; motivo adicional não registrado.
 **Consequências:** a aplicação atual continua sendo descrita como PHP/MySQL. Planejamento de migração, compatibilidade do banco, versão de PHP e estrutura Laravel precisa de issue própria aprovada antes de qualquer implementação.
 
+## 2026-12-13 — Classes e trilhas por personagem; Sobrevivente suplementar
+
+**Contexto:** a issue #3 monta fichas de Ordem Paranormal. A pessoa responsável definiu que uma ficha pode ter uma classe principal e, opcionalmente, de 1 a 5 estágios de Sobrevivente como classe suplementar, além de escolher recursos e trilhas.
+**Opções consideradas:** guardar a segunda classe em texto ou reaproveitar o campo de patente; manter classe e trilha em campos únicos na ficha; criar uma relação própria para as classes e suas trilhas.
+**Decisão:** usar `character_classes`, com uma linha `main` e uma linha `supplemental` opcional. Cada linha guarda sua classe e trilha; NEX e patente continuam na ficha e se aplicam à classe principal. Sem linha suplementar, a ficha tem zero estágios de Sobrevivente; quando existir, guarda de 1 a 5.
+**Por quê:** a relação evita perder a trilha da classe suplementar e evita misturar NEX, patente e estágios em campos de texto ou de outro significado.
+**Regra da Arca aprovada:** a classe principal fornece os valores iniciais e avança por NEX; cada estágio suplementar de Sobrevivente acrescenta +2 PV, +1 PE e +2 Sanidade, ou +2 PD no modo sem Sanidade. Não se soma a base inicial da classe Sobrevivente. O suplemento oficial descreve a classe Sobrevivente por estágios e a troca para outra classe, não essa combinação; a acumulação é uma regra própria do projeto.
+**Consequências:** o esquema usa FKs compostas por sistema e valida na aplicação que existe no máximo uma classe de cada papel, que a classe suplementar é Sobrevivente e que a trilha pertence à classe escolhida. Testes cobrem 0, 1 e 5 estágios, os dois modos de recursos e a rejeição de combinações inválidas. Migrações copiam classe e trilha antigas para a linha principal; o rollback para antes de classes suplementares para com uma mensagem, em vez de apagar essa informação.
+
 ## Fontes locais de regras
 
 Os seguintes PDFs ficam fora do repositório, na pasta local `D:\rpg`, e servem como referência; não devem ser copiados para o GitHub:

@@ -4,11 +4,26 @@ Repositório para RPGs de mesa desenvolvido como Trabalho de Conclusão de Curso
 
 ## Como o projeto está organizado
 
-O código versionado atualmente é um site escrito em PHP, com páginas HTML/CSS em `templates/` e `static/`, scripts PHP em `conection/` e um dump MySQL em `arca_do_aventureiro.sql`. Há conteúdo para Ordem Paranormal e Tormenta20, incluindo modelos de ficha e tabelas específicas no banco. O cabeçalho do dump informa PHP 5.4.17 e MySQL 5.6.13 como metadados do ambiente de exportação; isso não confirma quais versões estão instaladas hoje.
+O repositório mantém a aplicação PHP antiga em `templates/`, `conection/` e `static/`, além do dump `arca_do_aventureiro.sql`. A refatoração Laravel está sendo construída na raiz, com `app/`, `routes/`, `resources/` e `database/`; nesta etapa, a primeira ficha é de Ordem Paranormal. As áreas antigas e o dump são preservados enquanto a migração acontece.
 
-Não foram encontrados `composer.json`, `artisan` nem a estrutura de pastas padrão de Laravel na revisão inicial. PHP com Laravel foi escolhido pela pessoa responsável como base da futura refatoração; a aplicação atual ainda não foi migrada. A decisão e o levantamento inicial estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md).
+O novo catálogo de regras fica no banco em `catalog_entries`, separado por sistema e fonte; itens próprios ficam identificados pelo dono. As fichas guardam classes e trilhas em `character_classes`, com uma classe principal e uma classe Sobrevivente suplementar opcional. O cálculo usa os dados da classe principal e soma os ganhos aprovados dos estágios suplementares, sem misturar opções de T20.
+
+As decisões de estrutura e as regras próprias da Arca estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md). Os livros locais indicados abaixo são referências de consulta, não arquivos do projeto.
 
 Os livros locais indicados para consulta são referências das regras, não arquivos do projeto. Os dois livros-base são *Ordem Paranormal RPG — Livro de Regras v1.2* e *Tormenta20 — Livro Básico: Jogo do Ano*. *Arquivos Secretos*, *Sobrevivendo ao Horror v1.2*, *Heróis de Arton* e *Ameaças de Arton* são suplementos. Não copie os PDFs ou blocos extensos de regras para este repositório.
+
+## Rodar localmente
+
+O Laravel fica na raiz; o XAMPP fornece o MySQL. No painel do XAMPP, inicie o MySQL e crie um banco vazio chamado `arca_do_aventureiro` com codificação `utf8mb4`. Na pasta do projeto, copie `.env.example` para `.env`, ajuste usuário e senha do MySQL se forem diferentes dos padrões locais do XAMPP e rode:
+
+```powershell
+composer install
+D:\xampp\php\php.exe artisan key:generate
+D:\xampp\php\php.exe artisan migrate --seed
+D:\xampp\php\php.exe artisan serve
+```
+
+Abra `http://127.0.0.1:8000`. A aplicação usa o servidor de desenvolvimento incluído no PHP e o banco MySQL iniciado pelo XAMPP; os arquivos antigos em `templates/` continuam separados da nova ficha.
 
 ## Como contribuir
 

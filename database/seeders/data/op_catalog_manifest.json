@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "OP_BASE": {
+      "class": 3,
+      "class_power": 48,
+      "item": 77,
+      "item_modification": 38,
+      "origin": 26,
+      "paranormal_power": 22,
+      "trail": 15,
+      "trail_power": 38,
+      "ritual": 82,
+      "skill": 28
+    },
+    "OP_ARQUIVOS": {
+      "ritual": 1,
+      "general_power": 7,
+      "paranormal_power": 2,
+      "sacrifice_power": 6,
+      "item": 8
+    },
+    "OP_SOBREVIVENDO": {
+      "origin": 20,
+      "class_power": 31,
+      "trail": 12,
+      "trail_power": 42,
+      "paranormal_power": 8,
+      "item": 77,
+      "item_modification": 1,
+      "class": 1,
+      "ritual": 16,
+      "general_power": 33
+    }
+  }
+}

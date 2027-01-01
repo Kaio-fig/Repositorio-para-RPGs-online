@@ -1,0 +1,3603 @@
+[
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Amigo dos Animais",
+    "search_name": "amigodosanimais",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Adestramento e Percepção"
+    },
+    "mechanics": {
+      "starting_power": "Companheiro Animal"
+    },
+    "source_page": 7,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Astronauta",
+    "search_name": "astronauta",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ciências e Fortitude"
+    },
+    "mechanics": {
+      "starting_power": "Acostumado ao Extremo"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Chef do Outro Lado",
+    "search_name": "chefdooutrolado",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ocultismo e Profissão (cozinheiro)"
+    },
+    "mechanics": {
+      "starting_power": "Fome do Outro Lado"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Colegial",
+    "search_name": "colegial",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atualidades e Tecnologia"
+    },
+    "mechanics": {
+      "starting_power": "Poder da Amizade"
+    },
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Cosplayer",
+    "search_name": "cosplayer",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Artes e Vontade"
+    },
+    "mechanics": {
+      "starting_power": "Não é fantasia, é cosplay!"
+    },
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Diplomata",
+    "search_name": "diplomata",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atualidades e Diplomacia"
+    },
+    "mechanics": {
+      "starting_power": "Conexões"
+    },
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Explorador",
+    "search_name": "explorador",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Fortitude e Sobrevivência"
+    },
+    "mechanics": {
+      "starting_power": "Manual do Sobrevivente"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Experimento",
+    "search_name": "experimento",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atletismo e Fortitude"
+    },
+    "mechanics": {
+      "starting_power": "Mutação"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Fanático por Criaturas",
+    "search_name": "fanaticoporcriaturas",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Investigação e Ocultismo"
+    },
+    "mechanics": {
+      "starting_power": "Conhecimento Oculto"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Fotógrafo",
+    "search_name": "fotografo",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Artes e Percepção"
+    },
+    "mechanics": {
+      "starting_power": "Através da Lente"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Inventor Paranormal",
+    "search_name": "inventorparanormal",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Profissão (engenheiro) e Vontade"
+    },
+    "mechanics": {
+      "starting_power": "Invenção Paranormal"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Jovem Místico",
+    "search_name": "jovemmistico",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ocultismo e Religião"
+    },
+    "mechanics": {
+      "starting_power": "A Culpa é das Estrelas"
+    },
+    "source_page": 11,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Legista do Turno da Noite",
+    "search_name": "legistadoturnodanoite",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ciências e Medicina"
+    },
+    "mechanics": {
+      "starting_power": "Luto Habitual"
+    },
+    "source_page": 11,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Mateiro",
+    "search_name": "mateiro",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Percepção e Sobrevivência"
+    },
+    "mechanics": {
+      "starting_power": "Mapa Celeste"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Mergulhador",
+    "search_name": "mergulhador",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atletismo e Fortitude"
+    },
+    "mechanics": {
+      "starting_power": "Fôlego de Nadador"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Motorista",
+    "search_name": "motorista",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Pilotagem e Reflexos"
+    },
+    "mechanics": {
+      "starting_power": "Mãos no Volante"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Nerd Entusiasta",
+    "search_name": "nerdentusiasta",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ciências e Tecnologia"
+    },
+    "mechanics": {
+      "starting_power": "O Inteligentão"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Profetizado",
+    "search_name": "profetizado",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Vontade e mais uma à escolha"
+    },
+    "mechanics": {
+      "starting_power": "Luta ou Fuga"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Psicólogo",
+    "search_name": "psicologo",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Intuição e Profissão (psicólogo)"
+    },
+    "mechanics": {
+      "starting_power": "Terapia"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Repórter Investigativo",
+    "search_name": "reporterinvestigativo",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atualidades e Investigação"
+    },
+    "mechanics": {
+      "starting_power": "Encontrar a Verdade"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Caminho para Força",
+    "search_name": "caminhoparaforca",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Ciente das Cicatrizes",
+    "search_name": "cientedascicatrizes",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Correria Desesperada",
+    "search_name": "correriadesesperada",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Engolir o Choro",
+    "search_name": "engolirochoro",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Instinto de Fuga",
+    "search_name": "instintodefuga",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Mochileiro",
+    "search_name": "mochileiro",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Apego Angustiado",
+    "search_name": "apegoangustiado",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Paranoia Defensiva",
+    "search_name": "paranoiadefensiva",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sacrificar os Joelhos",
+    "search_name": "sacrificarosjoelhos",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sem Tempo, Irmão",
+    "search_name": "semtempoirmao",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Valentão",
+    "search_name": "valentao",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Esconderijo Desesperado",
+    "search_name": "esconderijodesesperado",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Especialista Diletante",
+    "search_name": "especialistadiletante",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Flashback",
+    "search_name": "flashback",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Leitura Fria",
+    "search_name": "leiturafria",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Mãos Firmes",
+    "search_name": "maosfirmes",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Acolher o Terror",
+    "search_name": "acolheroterror",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Contatos Oportunos",
+    "search_name": "contatosoportunos",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Disfarce Sutil",
+    "search_name": "disfarcesutil",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Plano de Fuga",
+    "search_name": "planodefuga",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Remoer Memórias",
+    "search_name": "remoermemorias",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Resistir à Pressão",
+    "search_name": "resistirapressao",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Minha Dor me Impulsiona",
+    "search_name": "minhadormeimpulsiona",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Nos Olhos do Monstro",
+    "search_name": "nosolhosdomonstro",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Olhar Sinistro",
+    "search_name": "olharsinistro",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sentido Premonitório",
+    "search_name": "sentidopremonitorio",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sincronia Paranormal",
+    "search_name": "sincroniaparanormal",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Deixe os Sussurros Guiarem",
+    "search_name": "deixeossussurrosguiarem",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Domínio Esotérico",
+    "search_name": "dominioesoterico",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Estalos Macabros",
+    "search_name": "estalosmacabros",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Traçado Conjuratório",
+    "search_name": "tracadoconjuratorio",
+    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Agente Secreto",
+    "search_name": "agentesecreto",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Caçador",
+    "search_name": "cacador",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Monstruoso",
+    "search_name": "monstruoso",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Bibliotecário",
+    "search_name": "bibliotecario",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Perseverante",
+    "search_name": "perseverante",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Muambeiro",
+    "search_name": "muambeiro",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Exorcista",
+    "search_name": "exorcista",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Possuído",
+    "search_name": "possuido",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Parapsicólogo",
+    "search_name": "parapsicologo",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Carteirada",
+    "search_name": "carteirada",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "O Sorriso",
+    "search_name": "osorriso",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Método Investigativo",
+    "search_name": "metodoinvestigativo",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Multifacetado",
+    "search_name": "multifacetado",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Rastrear o Paranormal",
+    "search_name": "rastrearoparanormal",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estudar Fraquezas",
+    "search_name": "estudarfraquezas",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Atacar das Sombras",
+    "search_name": "atacardassombras",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estudar a Presa",
+    "search_name": "estudarapresa",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Amaldiçoado",
+    "search_name": "seramaldicoado",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Macabro",
+    "search_name": "sermacabro",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 18,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Assustador",
+    "search_name": "serassustador",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Aterrorizante",
+    "search_name": "seraterrorizante",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 20,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estudante Dedicado",
+    "search_name": "estudantededicado",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Leitor Contumaz",
+    "search_name": "leitorcontumaz",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Rato de Biblioteca",
+    "search_name": "ratodebiblioteca",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "A Força do Saber",
+    "search_name": "aforcadosaber",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Soluções Improvisadas",
+    "search_name": "solucoesimprovisadas",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Fuga Obstinada",
+    "search_name": "fugaobstinada",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Determinação Inquestionável",
+    "search_name": "determinacaoinquestionavel",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Só Mais um Passo",
+    "search_name": "somaisumpasso",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Mascate",
+    "search_name": "mascate",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Olhar do Sucateiro",
+    "search_name": "olhardosucateiro",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 35,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Laboratório de Campo",
+    "search_name": "laboratoriodecampo",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Achado Conveniente",
+    "search_name": "achadoconveniente",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Revelação do Mal",
+    "search_name": "revelacaodomal",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Poder da Fé",
+    "search_name": "poderdafe",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Parareligiosidade",
+    "search_name": "parareligiosidade",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Chagas da Resistência",
+    "search_name": "chagasdaresistencia",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Poder Não Desejado",
+    "search_name": "podernaodesejado",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "As Sombras Dentro de Mim",
+    "search_name": "assombrasdentrodemim",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ele Me Ensina",
+    "search_name": "elemeensina",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Tornamo-nos Um",
+    "search_name": "tornamonosum",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estalos Hipnóticos",
+    "search_name": "estaloshipnoticos",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Palavras-chave",
+    "search_name": "palavraschave",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Reprogramação Mental",
+    "search_name": "reprogramacaomental",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "A Sanidade Está Lá Fora",
+    "search_name": "asanidadeestalafora",
+    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Absorver Conhecimento",
+    "search_name": "absorverconhecimento",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Antecipar Vitalidade",
+    "search_name": "anteciparvitalidade",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Apatia Herege",
+    "search_name": "apatiaherege",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {
+      "text": "Conhecimento 1"
+    },
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Aura de Pavor",
+    "search_name": "auradepavor",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Conexão Empática",
+    "search_name": "conexaoempatica",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {
+      "text": "Energia 1"
+    },
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 47,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Espreitar da Besta",
+    "search_name": "espreitardabesta",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Instintos Sanguinários",
+    "search_name": "instintossanguinarios",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Valer-se do Caos",
+    "search_name": "valersedocaos",
+    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 47,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pregador pneumático",
+    "search_name": "pregadorpneumatico",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Estilingue",
+    "search_name": "estilingue",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Revólver compacto",
+    "search_name": "revolvercompacto",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Balas curtas",
+    "search_name": "balascurtas",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Baioneta",
+    "search_name": "baioneta",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Faca tática",
+    "search_name": "facatatica",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Gancho de carne",
+    "search_name": "ganchodecarne",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Bastão policial",
+    "search_name": "bastaopolicial",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Picareta",
+    "search_name": "picareta",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Shuriken",
+    "search_name": "shuriken",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pistola pesada",
+    "search_name": "pistolapesada",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Espingarda de cano duplo",
+    "search_name": "espingardadecanoduplo",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Cartuchos",
+    "search_name": "cartuchos",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Amuleto sagrado",
+    "search_name": "amuletosagrado",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Celular",
+    "search_name": "celular",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 20,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Chave de fenda universal",
+    "search_name": "chavedefendauniversal",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Chaves",
+    "search_name": "chaves",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Documentos falsos",
+    "search_name": "documentosfalsos",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Manual operacional",
+    "search_name": "manualoperacional",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Notebook",
+    "search_name": "notebook",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Dinamite",
+    "search_name": "dinamite",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Explosivo plástico",
+    "search_name": "explosivoplastico",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Galão vermelho",
+    "search_name": "galaovermelho",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Granada de gás sonífero",
+    "search_name": "granadadegassonifero",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Granada de PEM",
+    "search_name": "granadadepem",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Alarme de movimento",
+    "search_name": "alarmedemovimento",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Alimento energético",
+    "search_name": "alimentoenergetico",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Aplicador de medicamentos",
+    "search_name": "aplicadordemedicamentos",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Braçadeira reforçada",
+    "search_name": "bracadeirareforcada",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Cão adestrado",
+    "search_name": "caoadestrado",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Coldre saque rápido",
+    "search_name": "coldresaquerapido",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Equipamento de escuta",
+    "search_name": "equipamentodeescuta",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Estrepes",
+    "search_name": "estrepes",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Faixa de pregos",
+    "search_name": "faixadepregos",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Isqueiro",
+    "search_name": "isqueiro",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antibiótico",
+    "search_name": "antibiotico",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antídoto",
+    "search_name": "antidoto",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antiemético",
+    "search_name": "antiemetico",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antihistamínico",
+    "search_name": "antihistaminico",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Anti-inflamatório",
+    "search_name": "antiinflamatorio",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antitérmico",
+    "search_name": "antitermico",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Broncodilatador",
+    "search_name": "broncodilatador",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Coagulante",
+    "search_name": "coagulante",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Óculos de visão noturna",
+    "search_name": "oculosdevisaonoturna",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Óculos escuros",
+    "search_name": "oculosescuros",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pá",
+    "search_name": "pa",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 7,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Paraquedas",
+    "search_name": "paraquedas",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Traje de mergulho",
+    "search_name": "trajedemergulho",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Traje espacial",
+    "search_name": "trajeespacial",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Ampliador",
+    "search_name": "catalisadorritualisticodeampliador",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Perturbador",
+    "search_name": "catalisadorritualisticodeperturbador",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Potencializador",
+    "search_name": "catalisadorritualisticodepotencializador",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Prolongador",
+    "search_name": "catalisadorritualisticodeprolongador",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Ligação Direta Infernal",
+    "search_name": "ligacaodiretainfernal",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Medidor de Condição Vertebral",
+    "search_name": "medidordecondicaovertebral",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pé de Morto",
+    "search_name": "pedemorto",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pendrive selado",
+    "search_name": "pendriveselado",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Valete da Salvação",
+    "search_name": "valetedasalvacao",
+    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Ampulheta do Tempo Sofrido",
+    "search_name": "ampulhetadotemposofrido",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Arreio Neural",
+    "search_name": "arreioneural",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Câmera Obscura",
+    "search_name": "cameraobscura",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Centrifugador Existencial",
+    "search_name": "centrifugadorexistencial",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Conector de Membros",
+    "search_name": "conectordemembros",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Dose d’A Praga",
+    "search_name": "dosedapraga",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Enxame Fantasmagórico",
+    "search_name": "enxamefantasmagorico",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Espelho Refletor",
+    "search_name": "espelhorefletor",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Fuzil Alheio",
+    "search_name": "fuzilalheio",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Injeção de Lodo",
+    "search_name": "injecaodelodo",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Instantâneo Mortal",
+    "search_name": "instantaneomortal",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Mandíbula Agonizante",
+    "search_name": "mandibulaagonizante",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "A Primeira Adaga",
+    "search_name": "aprimeiraadaga",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 69,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Munição de Lodo",
+    "search_name": "municaodelodo",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 68,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Frasco de Lodo",
+    "search_name": "frascodelodo",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 66,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Rádio Chiador",
+    "search_name": "radiochiador",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Repositório do Fracasso",
+    "search_name": "repositoriodofracasso",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Retalho Tenebroso",
+    "search_name": "retalhotenebroso",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Tablet do Saber Custoso",
+    "search_name": "tabletdosabercustoso",
+    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item_modification",
+    "name": "Carregador Rápido",
+    "search_name": "carregadorrapido",
+    "summary": "Modificação suplementar de armas de fogo, bestas e balestras.",
+    "requirements": {
+      "item_type": "firearm, crossbow"
+    },
+    "mechanics": {},
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Guardião da Tropa",
+    "search_name": "guardiaodatropa",
+    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "requirements": {
+      "text": "Ataque Especial; Casca Grossa"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Flagelo Bem Aproveitado",
+    "search_name": "flagelobemaproveitado",
+    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "requirements": {
+      "text": "Escolhido pelo Outro Lado; Poder do Flagelo"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Recuperação Flagelante",
+    "search_name": "recuperacaoflagelante",
+    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "requirements": {
+      "text": "Escolhido pelo Outro Lado; Poder do Flagelo"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Ambidestria",
+    "search_name": "ambidestria",
+    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "requirements": {
+      "text": "For 2 ou Agi 2; treinado em Luta"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Vitalidade Sofrida",
+    "search_name": "vitalidadesofrida",
+    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "requirements": {
+      "text": "Ataque Especial"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Entrada Triunfal",
+    "search_name": "entradatriunfal",
+    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "requirements": {
+      "text": "Pre 2"
+    },
+    "mechanics": {},
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Papinho Sedutor",
+    "search_name": "papinhosedutor",
+    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "requirements": {
+      "text": "Pre 2"
+    },
+    "mechanics": {},
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "paranormal_power",
+    "name": "Instrumento Elétrico de Combate",
+    "search_name": "instrumentoeletricodecombate",
+    "summary": "Poder paranormal de Arquivos Secretos; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "paranormal_power",
+    "name": "Conhecimento de Direção Precognitiva",
+    "search_name": "conhecimentodedirecaoprecognitiva",
+    "summary": "Poder paranormal de Arquivos Secretos; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Causar Culpa",
+    "search_name": "causarculpa",
+    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "requirements": {
+      "sacrifice_stigma": "Culpa"
+    },
+    "mechanics": {},
+    "source_page": 110,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Despertar Obsessão",
+    "search_name": "despertarobsessao",
+    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "requirements": {
+      "sacrifice_stigma": "Obsessão"
+    },
+    "mechanics": {},
+    "source_page": 110,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Arrogância Diabólica",
+    "search_name": "arroganciadiabolica",
+    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "requirements": {
+      "sacrifice_stigma": "Orgulho"
+    },
+    "mechanics": {},
+    "source_page": 110,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Estimular Hedonismo",
+    "search_name": "estimularhedonismo",
+    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "requirements": {
+      "sacrifice_stigma": "Prazer"
+    },
+    "mechanics": {},
+    "source_page": 111,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Fruto da Ambição",
+    "search_name": "frutodaambicao",
+    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "requirements": {
+      "sacrifice_stigma": "Desejo"
+    },
+    "mechanics": {},
+    "source_page": 111,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Ódio Suprimido",
+    "search_name": "odiosuprimido",
+    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "requirements": {
+      "sacrifice_stigma": "Ódio"
+    },
+    "mechanics": {},
+    "source_page": 111,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Paçoca",
+    "search_name": "pacoca",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "general",
+      "item_type": "general"
+    },
+    "source_page": 112,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Garra do Harpia",
+    "search_name": "garradoharpia",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "general",
+      "item_type": "weapon"
+    },
+    "source_page": 112,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Bloody Mary Batizada",
+    "search_name": "bloodymarybatizada",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "general",
+      "item_type": "general"
+    },
+    "source_page": 112,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Crânio Dominador",
+    "search_name": "craniodominador",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 113,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Gaiola do Corvo",
+    "search_name": "gaioladocorvo",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 113,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Camiseta Psikolera",
+    "search_name": "camisetapsikolera",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Dupla Obsessiva",
+    "search_name": "duplaobsessiva",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "weapon"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Armaduras dos Couraças",
+    "search_name": "armadurasdoscouracas",
+    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class",
+    "name": "Sobrevivente",
+    "search_name": "sobrevivente",
+    "summary": "Classe que a Arca permite adicionar como suplementar por até cinco estágios; a combinação com outra classe é regra própria do projeto.",
+    "requirements": {
+      "allowed_role": "supplemental",
+      "minimum_stages": 1,
+      "maximum_stages": 5,
+      "house_rule": true
+    },
+    "mechanics": {
+      "supplemental_only": true,
+      "hp_per_stage": 2,
+      "pe_per_stage": 1,
+      "sanity_per_stage": 2,
+      "pd_per_stage": 2
+    },
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Durão",
+    "search_name": "durao",
+    "summary": "Trilha da classe Sobrevivente, com habilidades liberadas nos estágios 2 e 4.",
+    "requirements": {
+      "class": "Sobrevivente",
+      "progression": "stage"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Esperto",
+    "search_name": "esperto",
+    "summary": "Trilha da classe Sobrevivente, com habilidades liberadas nos estágios 2 e 4.",
+    "requirements": {
+      "class": "Sobrevivente",
+      "progression": "stage"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Esotérico",
+    "search_name": "esoterico",
+    "summary": "Trilha da classe Sobrevivente, com habilidades liberadas nos estágios 2 e 4.",
+    "requirements": {
+      "class": "Sobrevivente",
+      "progression": "stage"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Durão",
+    "search_name": "durao",
+    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "requirements": {
+      "trail": "Durão",
+      "stage": 2
+    },
+    "mechanics": {},
+    "source_page": 32,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Pancada Forte",
+    "search_name": "pancadaforte",
+    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "requirements": {
+      "trail": "Durão",
+      "stage": 4
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Esperto",
+    "search_name": "esperto",
+    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "requirements": {
+      "trail": "Esperto",
+      "stage": 2
+    },
+    "mechanics": {},
+    "source_page": 32,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Entendido",
+    "search_name": "entendido",
+    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "requirements": {
+      "trail": "Esperto",
+      "stage": 4
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Esotérico",
+    "search_name": "esoterico",
+    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "requirements": {
+      "trail": "Esotérico",
+      "stage": 2
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Iniciado",
+    "search_name": "iniciado",
+    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "requirements": {
+      "trail": "Esotérico",
+      "stage": 4
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Esfolar",
+    "search_name": "esfolar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Sede De Adrenalina",
+    "search_name": "sededeadrenalina",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 2
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Odor Da Caçada",
+    "search_name": "odordacacada",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 3
+    },
+    "source_page": 59,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Martírio De Sangue",
+    "search_name": "martiriodesangue",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 4
+    },
+    "source_page": 59,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Apagar As Luzes",
+    "search_name": "apagarasluzes",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Língua Morta",
+    "search_name": "linguamorta",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Fedor Pútrido",
+    "search_name": "fedorputrido",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 3
+    },
+    "source_page": 61,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Singularidade Temporal",
+    "search_name": "singularidadetemporal",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 4
+    },
+    "source_page": 61,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Desfazer Sinapses",
+    "search_name": "desfazersinapses",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Aurora Da Verdade",
+    "search_name": "auroradaverdade",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 2
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Relembrar Fragmento",
+    "search_name": "relembrarfragmento",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 3
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Pronunciar Sigilo",
+    "search_name": "pronunciarsigilo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 4
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Overclock",
+    "search_name": "overclock",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Tremeluzir",
+    "search_name": "tremeluzir",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 2
+    },
+    "source_page": 64,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Mutar",
+    "search_name": "mutar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 64,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Milagre Ionizante",
+    "search_name": "milagreionizante",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 64,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Acrobático",
+    "search_name": "acrobatico",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Ás do Volante",
+    "search_name": "asdovolante",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Atlético",
+    "search_name": "atletico",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "For 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Atraente",
+    "search_name": "atraente",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Cicatrizes Reconfortantes",
+    "search_name": "cicatrizesreconfortantes",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Dedos Ágeis",
+    "search_name": "dedosageis",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Detector de Mentiras",
+    "search_name": "detectordementiras",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Especialista em Emergências",
+    "search_name": "especialistaememergencias",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Foco em Perícia",
+    "search_name": "focoempericia",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "treinado na perícia escolhida"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Inventário Organizado",
+    "search_name": "inventarioorganizado",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Informado",
+    "search_name": "informado",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Interrogador",
+    "search_name": "interrogador",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "For 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Investigador",
+    "search_name": "investigador",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Mentiroso Nato",
+    "search_name": "mentirosonato",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Pai de Pet",
+    "search_name": "paidepet",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Palavras de Devoção",
+    "search_name": "palavrasdedevocao",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Parceiro",
+    "search_name": "parceiro",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "treinado em Diplomacia, NEX 30%"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Pensamento Tático",
+    "search_name": "pensamentotatico",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Personalidade Esotérica",
+    "search_name": "personalidadeesoterica",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Persuasivo",
+    "search_name": "persuasivo",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Pesquisador Científico",
+    "search_name": "pesquisadorcientifico",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Proativo",
+    "search_name": "proativo",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Provisões de Emergência",
+    "search_name": "provisoesdeemergencia",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Racionalidade Inflexível",
+    "search_name": "racionalidadeinflexivel",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Rato de Computador",
+    "search_name": "ratodecomputador",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Resposta Rápida",
+    "search_name": "respostarapida",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Talentoso",
+    "search_name": "talentoso",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Teimosia Obstinada",
+    "search_name": "teimosiaobstinada",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Tenacidade",
+    "search_name": "tenacidade",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Vig 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Sentidos Aguçados",
+    "search_name": "sentidosagucados",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Sorrateiro",
+    "search_name": "sorrateiro",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Vitalidade Reforçada",
+    "search_name": "vitalidadereforcada",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Vig 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Vontade Inabalável",
+    "search_name": "vontadeinabalavel",
+    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  }
+]
