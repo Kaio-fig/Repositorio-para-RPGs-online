@@ -4,10 +4,11 @@ Este arquivo é a fonte única das regras da esteira. Antes de trabalhar, leia e
 
 ## Papéis
 
-Há cinco papéis: Planejador, Arquiteto, Desenvolvedor, Revisor e Testador. O Planejador escreve histórias e coordena o quadro; o Arquiteto avalia decisões estruturais; o Desenvolvedor implementa e testa; o Revisor avalia o PR sem corrigir; o Testador confere os critérios e executa os testes.
+Há seis papéis: Planejador, Arquiteto, Designer, Desenvolvedor, Revisor e Testador. O Planejador escreve histórias e coordena o quadro; o Arquiteto avalia decisões estruturais; o Designer avalia UX e identidade visual após o Arquiteto; o Desenvolvedor implementa e testa; o Revisor avalia o PR sem corrigir; o Testador confere os critérios e executa os testes.
 
 - `docs/esteira/papeis/planejador.md`
 - `docs/esteira/papeis/arquiteto.md`
+- `docs/esteira/papeis/designer.md`
 - `docs/esteira/papeis/desenvolvedor.md`
 - `docs/esteira/papeis/revisor.md`
 - `docs/esteira/papeis/testador.md`
@@ -22,12 +23,12 @@ Para mover uma issue, execute `python scripts/mover_card.py NUMERO "COLUNA"`. O 
 
 ## Fluxo de uma história
 
-1. O Planejador transforma o pedido em issue com contexto, trabalho, fora de escopo e critérios verificáveis. Antes de pedir aprovação, consulta o Arquiteto.
+1. O Planejador transforma o pedido em issue com contexto, trabalho, fora de escopo e critérios verificáveis. Antes de pedir aprovação, consulta o Arquiteto e depois o Designer. Registra na issue o parecer visual ou a ausência de impacto visual.
 2. A issue fica em `Backlog`. A pessoa responsável aprova a história e as decisões estruturais difíceis de desfazer, depois move o card para `Pronta para fazer`. Agentes não fazem esse movimento.
 3. O Desenvolvedor cria uma branch com o número da issue, como `12-validar-ficha`, e move o card para `Fazendo`.
 4. Ao concluir implementação e testes, abre um PR com `Closes #12` e move o card para `Revisão`.
-5. Revisor e Testador verificam o PR; mudanças estruturais sem decisão registrada são devolvidas.
-6. Depois de revisão e testes aprovados, o card vai para `Pronta para merge`.
+5. Revisor e Testador verificam o PR. O Designer confere a apresentação quando houver impacto visual e registra seu parecer no PR. Mudanças estruturais sem decisão registrada são devolvidas.
+6. Depois de revisão, conferência visual quando aplicável e testes aprovados, o card vai para `Pronta para merge`.
 7. Somente a pessoa responsável faz o merge. O fechamento da issue move o card para `Feita`.
 
 ## Regras permanentes
@@ -38,6 +39,7 @@ Para mover uma issue, execute `python scripts/mover_card.py NUMERO "COLUNA"`. O 
 - Decisões estruturais ficam em `docs/esteira/decisoes.md`; se mudarem a organização, atualize também a seção correspondente do README.
 - Ninguém diz que algo funciona sem executar as verificações e mostrar o resultado real.
 - Nunca inclua senhas, tokens, chaves ou dados pessoais de jogadores no código, no repositório, nas issues ou nos PRs.
+- O Designer preserva regras, dados e funcionalidades estabelecidas. O Desenvolvedor implementa os ajustes.
 - Escolha a solução mais simples que atende ao pedido. Dependências ou estrutura adicional precisam de justificativa escrita na issue.
 
 ## Estado técnico

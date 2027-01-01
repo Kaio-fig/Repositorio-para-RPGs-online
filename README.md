@@ -36,3 +36,7 @@ O quadro e a fonte da verdade do trabalho são as [issues](https://github.com/Ka
 5. Depois da revisão e dos testes, o card pode ir para `Pronta para merge`. Somente a pessoa responsável faz o merge.
 
 Os papéis, as regras e os comandos da esteira estão em [`AGENTS.md`](AGENTS.md) e `docs/esteira/papeis/`.
+
+## Avaliação visual na esteira
+
+Após o Arquiteto, o Designer avalia a experiência de uso e a identidade visual. O parecer fica na issue. Quando a interface muda, o Designer confere o resultado no PR e registra observações. O Desenvolvedor aplica os ajustes preservando as funcionalidades existentes.
