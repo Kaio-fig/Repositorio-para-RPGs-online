@@ -67,7 +67,7 @@ class CharacterController extends Controller
 
             $character->classProgressions()->create([
                 'class_entry_id' => $mainClass->id,
-                'trail_entry_id' => $mainTrail->id,
+                'trail_entry_id' => $mainTrail?->id,
                 'game_system_id' => $op->id,
                 'role' => 'main',
                 'stage_count' => null,
@@ -78,7 +78,7 @@ class CharacterController extends Controller
                     ->where('entry_type', 'class')->where('name', 'Sobrevivente')->firstOrFail();
                 $character->classProgressions()->create([
                     'class_entry_id' => $survivor->id,
-                    'trail_entry_id' => $survivorTrail->id,
+                    'trail_entry_id' => $survivorTrail?->id,
                     'game_system_id' => $op->id,
                     'role' => 'supplemental',
                     'stage_count' => $data['survivor_stages'],
@@ -183,7 +183,7 @@ class CharacterController extends Controller
                 ['character_id' => $character->id, 'role' => 'main'],
                 [
                     'class_entry_id' => $mainClass->id,
-                    'trail_entry_id' => $mainTrail->id,
+                    'trail_entry_id' => $mainTrail?->id,
                     'game_system_id' => $op->id,
                     'stage_count' => null,
                 ],
@@ -196,7 +196,7 @@ class CharacterController extends Controller
                     ['character_id' => $character->id, 'role' => 'supplemental'],
                     [
                         'class_entry_id' => $survivor->id,
-                        'trail_entry_id' => $survivorTrail->id,
+                        'trail_entry_id' => $survivorTrail?->id,
                         'game_system_id' => $op->id,
                         'stage_count' => $data['survivor_stages'],
                     ],
@@ -290,10 +290,10 @@ class CharacterController extends Controller
             'enabled_source_ids' => ['required', 'array', 'min:1'],
             'enabled_source_ids.*' => ['required', 'integer', Rule::in($validSources)],
             'class_entry_id' => ['required', 'integer'],
-            'trail_entry_id' => ['required', 'integer'],
+            'trail_entry_id' => ['nullable', 'integer', Rule::requiredIf((int) $request->input('nex') >= 10)],
             'origin_entry_id' => ['required', 'integer'],
             'survivor_stages' => ['required', 'integer', 'between:0,5'],
-            'survivor_trail_entry_id' => ['nullable', 'integer', Rule::requiredIf((int) $request->input('survivor_stages') > 0)],
+            'survivor_trail_entry_id' => ['nullable', 'integer', Rule::requiredIf((int) $request->input('survivor_stages') >= 2)],
             'power_ids' => ['nullable', 'array'],
             'power_ids.*' => ['integer'],
             'ritual_ids' => ['nullable', 'array'],
@@ -315,7 +315,7 @@ class CharacterController extends Controller
         $data['enabled_source_ids'] = $sourceIds;
 
         $ids = array_values(array_unique(array_filter(array_merge(
-            [$data['class_entry_id'], $data['trail_entry_id'], $data['origin_entry_id']],
+            [$data['class_entry_id'], $data['trail_entry_id'] ?? null, $data['origin_entry_id']],
             [$data['survivor_trail_entry_id'] ?? null],
             $data['power_ids'] ?? [],
             $data['ritual_ids'] ?? [],
@@ -341,26 +341,38 @@ class CharacterController extends Controller
         }
 
         $mainClass = $entries->get((int) $data['class_entry_id']);
-        $mainTrail = $entries->get((int) $data['trail_entry_id']);
+        $mainTrail = $entries->get((int) ($data['trail_entry_id'] ?? 0));
         $origin = $entries->get((int) $data['origin_entry_id']);
         $this->assertEntryType($mainClass, ['class'], 'class_entry_id');
-        $this->assertEntryType($mainTrail, ['trail'], 'trail_entry_id');
+        if ((int) $data['nex'] < 10 && $mainTrail) {
+            throw ValidationException::withMessages(['trail_entry_id' => 'A trilha principal é escolhida a partir de NEX 10%.']);
+        }
+        if ($mainTrail) {
+            $this->assertEntryType($mainTrail, ['trail'], 'trail_entry_id');
+        }
         $this->assertEntryType($origin, ['origin'], 'origin_entry_id');
         if ($mainClass->name === 'Sobrevivente') {
             throw ValidationException::withMessages(['class_entry_id' => 'Sobrevivente só pode ser usado como classe suplementar nesta ficha.']);
         }
-        $this->assertTrailForClass($mainTrail, $mainClass, 'trail_entry_id');
+        if ($mainTrail) {
+            $this->assertTrailForClass($mainTrail, $mainClass, 'trail_entry_id');
+        }
 
         $stages = (int) $data['survivor_stages'];
-        $survivorTrail = $stages > 0 ? $entries->get((int) $data['survivor_trail_entry_id']) : null;
+        $survivorTrail = $entries->get((int) ($data['survivor_trail_entry_id'] ?? 0));
+        if ($stages < 2 && $survivorTrail) {
+            throw ValidationException::withMessages(['survivor_trail_entry_id' => 'A trilha de Sobrevivente é escolhida a partir do estágio 2.']);
+        }
         if ($stages > 0) {
             $survivorClass = CatalogEntry::where('game_system_id', $op->id)
                 ->where('entry_type', 'class')->where('name', 'Sobrevivente')->first();
             if (! $survivorClass || ! in_array((int) $survivorClass->rule_source_id, $sourceIds, true)) {
                 throw ValidationException::withMessages(['survivor_stages' => 'Habilite a fonte Sobrevivendo ao Horror para usar estágios de Sobrevivente.']);
             }
-            $this->assertEntryType($survivorTrail, ['trail'], 'survivor_trail_entry_id');
-            $this->assertTrailForClass($survivorTrail, $survivorClass, 'survivor_trail_entry_id');
+            if ($survivorTrail) {
+                $this->assertEntryType($survivorTrail, ['trail'], 'survivor_trail_entry_id');
+                $this->assertTrailForClass($survivorTrail, $survivorClass, 'survivor_trail_entry_id');
+            }
         }
 
         $powers = $this->entriesOfType($entries, $data['power_ids'] ?? [], ['class_power', 'trail_power', 'general_power', 'paranormal_power', 'sacrifice_power'], 'power_ids');

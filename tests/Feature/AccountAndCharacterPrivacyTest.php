@@ -248,7 +248,7 @@ class AccountAndCharacterPrivacyTest extends TestCase
             'enabled_source_ids' => $sources,
             'class_entry_id' => $entry('class', 'Combatente')->id,
             'trail_entry_id' => $entry('trail', 'Aniquilador')->id,
-            'survivor_stages' => 1,
+            'survivor_stages' => 2,
             'survivor_trail_entry_id' => $entry('trail', 'Durão')->id,
             'origin_entry_id' => $entry('origin', 'Acadêmico')->id,
             'power_ids' => [$entry('class_power', 'Armamento Pesado')->id],
@@ -263,7 +263,15 @@ class AccountAndCharacterPrivacyTest extends TestCase
 
         $invalidPowerPayload = $payload;
         $invalidPowerPayload['nex'] = 5;
+        unset($invalidPowerPayload['trail_entry_id']);
         $this->post(route('characters.store'), $invalidPowerPayload)->assertSessionHasErrors('power_ids');
+        $lockedTrail = $payload;
+        $lockedTrail['survivor_stages'] = 1;
+        $this->post(route('characters.store'), $lockedTrail)->assertSessionHasErrors('survivor_trail_entry_id');
+        unset($lockedTrail['survivor_trail_entry_id']);
+        $lockedTrail['name'] = 'Sobrevivente sem trilha';
+        $this->post(route('characters.store'), $lockedTrail)->assertSessionHasNoErrors();
+        $this->assertDatabaseHas('character_classes', ['role' => 'supplemental', 'stage_count' => 1, 'trail_entry_id' => null]);
         $invalidGeneralPower = $payload;
         $invalidGeneralPower['power_ids'] = [$entry('general_power', 'Acrobático')->id];
         $invalidGeneralPower['agility'] = 0;
@@ -294,7 +302,7 @@ class AccountAndCharacterPrivacyTest extends TestCase
             'role' => 'supplemental',
             'class_entry_id' => $entry('class', 'Sobrevivente')->id,
             'trail_entry_id' => $entry('trail', 'Durão')->id,
-            'stage_count' => 1,
+            'stage_count' => 2,
         ]);
         $this->assertDatabaseHas('character_item_modifications', [
             'entry_id' => $entry('item_modification', 'Alongada')->id,
@@ -348,7 +356,6 @@ class AccountAndCharacterPrivacyTest extends TestCase
             'nex' => 5, 'rank' => 'Recruta', 'strength' => 1, 'agility' => 1, 'intellect' => 1,
             'vigor' => 1, 'presence' => 1, 'enabled_source_ids' => $sourceIds,
             'class_entry_id' => $entry('class', 'Combatente')->id,
-            'trail_entry_id' => $entry('trail', 'Aniquilador')->id,
             'origin_entry_id' => $entry('origin', 'Acadêmico')->id,
             'survivor_stages' => 0, 'item_ids' => [$item->id],
         ];

@@ -74,7 +74,7 @@
                 </select>
             </label>
             <label>Trilha principal
-                <select name="trail_entry_id" id="main-trail" required>
+                <select name="trail_entry_id" id="main-trail">
                     <option value="">Escolha uma trilha</option>
                     @foreach ($trails as $entry)
                         <option value="{{ $entry->id }}" data-class="{{ $entry->requirements['class'] ?? '' }}" data-source-id="{{ $entry->rule_source_id }}" {{ (int) old('trail_entry_id', $mainTrailId) === $entry->id ? 'selected' : '' }}>{{ $entry->name }} — {{ $entry->source?->name }}, p. {{ $entry->source_page }}</option>
@@ -219,9 +219,15 @@
         [...mainTrail.options].forEach(option => { if (option.value) option.hidden = option.dataset.class !== mainName; });
         [...survivorTrail.options].forEach(option => { if (option.value) option.hidden = option.dataset.class !== 'Sobrevivente'; });
         const hasStages = Number(survivorStages.value) > 0;
+        const mainUnlocked = Number(document.getElementById('nex').value) >= 10;
+        mainTrail.disabled = !mainUnlocked;
+        mainTrail.required = mainUnlocked;
+        if (!mainUnlocked) mainTrail.value = '';
         survivorTrailField.hidden = !hasStages;
-        survivorTrail.required = hasStages;
-        survivorTrail.disabled = !hasStages;
+        const survivorUnlocked = Number(survivorStages.value) >= 2;
+        survivorTrail.required = survivorUnlocked;
+        survivorTrail.disabled = !survivorUnlocked;
+        if (!survivorUnlocked) survivorTrail.value = '';
     }
     function filterRequirements() {
         const mainName = classSelect.selectedOptions[0]?.dataset.className || '';

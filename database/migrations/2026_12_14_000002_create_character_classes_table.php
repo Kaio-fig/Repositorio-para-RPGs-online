@@ -9,6 +9,10 @@ return new class extends Migration
 {
     public function up(): void
     {
+        if (DB::table('characters')->whereNull('class_entry_id')->whereNotNull('trail_entry_id')->exists()) {
+            throw new RuntimeException('Migração interrompida: há trilhas antigas sem classe associada. Corrija esses registros antes de migrar.');
+        }
+
         Schema::create('character_classes', function (Blueprint $table) {
             $table->unsignedBigInteger('character_id');
             $table->unsignedBigInteger('class_entry_id');
