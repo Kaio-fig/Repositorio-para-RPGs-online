@@ -1,5 +1,9 @@
 @extends('layouts.app')
 
+@push('styles')
+    <link rel="stylesheet" href="{{ asset('css/sheet-builder.css') }}">
+@endpush
+
 @php
     $editing = (bool) $character;
     $selectedSources = array_map('intval', old('enabled_source_ids', $selectedSourceIds));
@@ -18,7 +22,7 @@
 
 @section('content')
 <div class="page-heading">
-    <div><p class="eyebrow">Ordem Paranormal</p><h1>{{ $editing ? 'Editar ficha' : 'Nova ficha' }}</h1><p class="muted">Escolha o conjunto de regras e monte sua ficha com opções do catálogo.</p></div>
+    <div><p class="eyebrow">Ordem Paranormal</p><h1>{{ $editing ? 'Editar ficha' : 'Nova ficha' }}</h1></div>
 </div>
 
 @if ($errors->any())
@@ -28,9 +32,24 @@
 <form method="post" action="{{ $editing ? route('characters.update', $character) : route('characters.store') }}" class="builder-form">
     @csrf
     @if ($editing) @method('PUT') @endif
+    <div class="sheet-layout">
+        <aside class="sheet-sidebar panel">
+            <div class="sheet-portrait" aria-hidden="true"><span id="sheet-initial">{{ mb_strtoupper(mb_substr(old('name', $character?->name ?? '?'), 0, 1)) }}</span></div>
+            <label class="sheet-name">Nome do personagem<input name="name" value="{{ old('name', $character?->name) }}" maxlength="100" required></label>
+            <p class="sheet-class" id="sheet-class">Escolha uma classe</p>
+            <div class="sheet-resources" aria-live="polite"><h2>Recursos</h2><div id="resource-preview-value">Escolha uma classe.</div></div>
+        </aside>
+        <div class="sheet-main">
+            <nav class="sheet-tabs" aria-label="Seções da ficha" role="tablist">
+                <button type="button" role="tab" id="tab-button-ficha" aria-controls="tab-ficha" data-sheet-tab="ficha">Ficha</button>
+                <button type="button" role="tab" id="tab-button-poderes" aria-controls="tab-poderes" data-sheet-tab="poderes">Poderes</button>
+                <button type="button" role="tab" id="tab-button-rituais" aria-controls="tab-rituais" data-sheet-tab="rituais">Rituais</button>
+                <button type="button" role="tab" id="tab-button-equipamento" aria-controls="tab-equipamento" data-sheet-tab="equipamento">Equipamento</button>
+            </nav>
+            <div id="tab-ficha" role="tabpanel" aria-labelledby="tab-button-ficha">
     <section class="panel form-section">
-        <p class="eyebrow">1 · Perfil da ficha</p><h2>Escolha as regras</h2>
-        <p class="muted">O livro-base é obrigatório. Suplementos marcados podem fornecer opções para esta ficha.</p>
+        <h2>Regras e progressão</h2>
+        <details class="rule-sources"><summary>Fontes de regras</summary>
         <div class="source-grid">
             @foreach ($sources as $source)
                 <label class="source-choice" data-source-check="{{ $source->id }}">
@@ -39,8 +58,8 @@
                 </label>
             @endforeach
         </div>
+        </details>
         <div class="form-grid three-columns">
-            <label>Nome do personagem<input name="name" value="{{ old('name', $character?->name) }}" maxlength="100" required></label>
             <label>Progressão
                 <select name="progression_mode" id="progression-mode">
                     <option value="nex_patente" {{ old('progression_mode', $character?->progression_mode ?? 'nex_patente') === 'nex_patente' ? 'selected' : '' }}>NEX e patente</option>
@@ -63,7 +82,7 @@
     </section>
 
     <section class="panel form-section">
-        <p class="eyebrow">2 · Personagem</p><h2>Classe, trilha e atributos</h2>
+        <h2>Classe e atributos</h2>
         <div class="form-grid three-columns">
             <label>Classe principal
                 <select name="class_entry_id" id="main-class" required>
@@ -111,13 +130,10 @@
                 <label>{{ $label }}<input type="number" name="{{ $key }}" value="{{ old($key, $character?->$key ?? 1) }}" min="0" max="5" required></label>
             @endforeach
         </div>
-        <div class="resource-preview" aria-live="polite"><strong>Recursos máximos previstos</strong><span id="resource-preview-value">Escolha uma classe para calcular.</span></div>
     </section>
 
-    <section class="panel form-section">
-        <p class="eyebrow">3 · Poderes e rituais</p><h2>Escolha opções do catálogo</h2>
-        <div class="choice-group">
-            <h3>Perícias treinadas</h3>
+        <details class="choice-group choice-fold">
+            <summary>Perícias treinadas</summary>
             <div class="choice-list">
                 @foreach ($skills as $entry)
                     <label class="catalog-choice" data-source-id="{{ $entry->rule_source_id }}">
@@ -126,23 +142,31 @@
                     </label>
                 @endforeach
             </div>
-        </div>
-        <p class="muted">Os requisitos são conferidos novamente ao salvar. A busca abaixo filtra por nome.</p>
+        </details>
+            </div>
+            <div id="tab-poderes" role="tabpanel" aria-labelledby="tab-button-poderes">
+    <section class="panel form-section">
+        <h2>Poderes e habilidades</h2>
         @foreach ($powerLabels as $type => $label)
-            <div class="choice-group">
-                <div class="choice-heading"><h3>{{ $label }}</h3><input type="search" class="choice-search" placeholder="Buscar {{ mb_strtolower($label) }}" aria-label="Buscar {{ $label }}"></div>
+            <details class="choice-group choice-fold">
+                <summary>{{ $label }}</summary>
+                <div class="choice-heading"><input type="search" class="choice-search" placeholder="Buscar" aria-label="Buscar {{ $label }}"></div>
                 <div class="choice-list">
                     @foreach ($powers->where('entry_type', $type) as $entry)
                         <label class="catalog-choice" data-source-id="{{ $entry->rule_source_id }}" data-choice-text="{{ mb_strtolower($entry->name.' '.$entry->source?->name) }}" data-requirements="{{ json_encode($entry->requirements ?? [], JSON_HEX_APOS | JSON_HEX_QUOT) }}">
                             <input type="checkbox" name="power_ids[]" value="{{ $entry->id }}" {{ in_array((int) $entry->id, $selectedPowers, true) ? 'checked' : '' }}>
-                            <span><strong>{{ $entry->name }}</strong><small>{{ $entry->summary }} · {{ $entry->source?->name }}, p. {{ $entry->source_page }}@if ($entry->requirements) · Requisitos: {{ collect($entry->requirements)->map(fn ($value, $key) => is_array($value) ? $key : $key.': '.$value)->implode(', ') }}@endif</small></span>
+                            <span><strong>{{ $entry->name }}</strong><small>{{ $entry->source?->name }}, p. {{ $entry->source_page }}@if (!empty($entry->requirements['nex'])) · NEX {{ $entry->requirements['nex'] }}%@endif</small></span>
                         </label>
                     @endforeach
                 </div>
-            </div>
+            </details>
         @endforeach
+    </section>
+            </div>
+            <div id="tab-rituais" role="tabpanel" aria-labelledby="tab-button-rituais">
+    <section class="panel form-section"><h2>Rituais</h2>
         <div class="choice-group">
-            <div class="choice-heading"><h3>Rituais</h3><input type="search" class="choice-search" placeholder="Buscar ritual" aria-label="Buscar ritual"></div>
+            <div class="choice-heading"><input type="search" class="choice-search" placeholder="Buscar ritual" aria-label="Buscar ritual"></div>
             <div class="choice-list">
                 @foreach ($rituals as $entry)
                     <label class="catalog-choice" data-source-id="{{ $entry->rule_source_id }}" data-choice-text="{{ mb_strtolower($entry->name.' '.$entry->source?->name) }}" data-requirements="{{ json_encode($entry->requirements ?? [], JSON_HEX_APOS | JSON_HEX_QUOT) }}">
@@ -153,10 +177,11 @@
             </div>
         </div>
     </section>
-
+            </div>
+            <div id="tab-equipamento" role="tabpanel" aria-labelledby="tab-button-equipamento">
     <section class="panel form-section">
-        <p class="eyebrow">4 · Itens e modificações</p><h2>Monte seu equipamento</h2>
-        <p class="muted">Marque um item para habilitar suas modificações compatíveis. <a class="text-link" href="{{ route('homebrew-items.create') }}">Criar item próprio</a></p>
+        <h2>Equipamento</h2>
+        <p class="equipment-help"><a class="text-link" href="{{ route('homebrew-items.create') }}">+ Criar item próprio</a></p>
         <div class="choice-heading"><input type="search" class="choice-search" placeholder="Buscar item" aria-label="Buscar item"></div>
         <div class="choice-list equipment-list">
             @foreach ($items as $entry)
@@ -188,11 +213,74 @@
         </div>
     </section>
 
+            </div>
+        </div>
+    </div>
     <div class="form-actions"><a class="button button-quiet" href="{{ $editing ? route('characters.show', $character) : route('characters.index') }}">Cancelar</a><button class="button" type="submit">{{ $editing ? 'Salvar ficha' : 'Salvar personagem' }}</button></div>
 </form>
 
 <script>
 (() => {
+    const form = document.querySelector('.builder-form');
+    const tabs = [...form.querySelectorAll('[data-sheet-tab]')];
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+    function activateTab(index, focus = false) {
+        tabs.forEach((tab, i) => {
+            tab.setAttribute('aria-selected', String(i === index));
+            tab.tabIndex = i === index ? 0 : -1;
+            panels[i].hidden = i !== index;
+        });
+        if (focus) tabs[index].focus();
+    }
+    tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activateTab(index));
+        tab.addEventListener('keydown', event => {
+            let next = index;
+            if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+            else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+            else if (event.key === 'Home') next = 0;
+            else if (event.key === 'End') next = tabs.length - 1;
+            else return;
+            event.preventDefault();
+            activateTab(next, true);
+        });
+    });
+    const errorFields = @json($errors->keys());
+    const errorTab = errorFields.some(field => field.startsWith('power_ids')) ? 1
+        : errorFields.some(field => field.startsWith('ritual_ids')) ? 2
+        : errorFields.some(field => field.startsWith('item_')) ? 3 : 0;
+    activateTab(errorTab);
+    form.querySelectorAll('.choice-fold').forEach(group => {
+        const summary = group.querySelector('summary');
+        const badge = document.createElement('span');
+        badge.className = 'selection-count';
+        summary.append(badge);
+        const updateCount = () => {
+            const count = group.querySelectorAll('input[type="checkbox"]:checked').length;
+            badge.textContent = count ? String(count) : '';
+            badge.hidden = !count;
+        };
+        group.addEventListener('change', updateCount);
+        updateCount();
+    });
+    form.noValidate = true;
+    form.addEventListener('submit', event => {
+        const invalid = form.querySelector(':invalid');
+        if (!invalid) return;
+        event.preventDefault();
+        const index = panels.findIndex(panel => panel.contains(invalid));
+        if (index >= 0) activateTab(index);
+        const details = invalid.closest('details');
+        if (details) details.open = true;
+        invalid.focus();
+        invalid.reportValidity();
+    });
+    const nameInput = form.querySelector('[name="name"]');
+    const updateInitial = () => {
+        document.getElementById('sheet-initial').textContent = nameInput.value.trim().charAt(0).toLocaleUpperCase('pt-BR') || '?';
+    };
+    nameInput.addEventListener('input', updateInitial);
+    updateInitial();
     const sourceBoxes = [...document.querySelectorAll('[data-source-check] input')];
     const sourceEnabled = id => sourceBoxes.some(box => box.checked && Number(box.value) === Number(id));
     const classSelect = document.getElementById('main-class');
@@ -244,7 +332,7 @@
         const circleNex = {1: 5, 2: 25, 3: 55, 4: 85};
         document.querySelectorAll('[data-choice-text]').forEach(card => {
             const requirements = JSON.parse(card.dataset.requirements || '{}');
-            let eligible = card.dataset.sourceAllowed !== 'false' && card.dataset.searchMatch !== 'false';
+            let eligible = card.dataset.sourceAllowed !== 'false';
             if (requirements.class === 'Sobrevivente' && stages === 0) eligible = false;
             else if (requirements.class && requirements.class !== 'Sobrevivente' && requirements.class !== mainName) eligible = false;
             if (requirements.trail && !selectedTrails.includes(requirements.trail)) eligible = false;
@@ -255,7 +343,7 @@
             if (attributeRequirement && attributeValues[attributeRequirement[1]] < Number(attributeRequirement[2])) eligible = false;
             const checkbox = card.querySelector('input[type="checkbox"]');
             if (!eligible && checkbox.checked) checkbox.checked = false;
-            card.hidden = !eligible;
+            card.hidden = !eligible || card.dataset.searchMatch === 'false';
         });
     }
     document.querySelectorAll('.choice-search').forEach(input => input.addEventListener('input', () => {
@@ -277,6 +365,7 @@
     function updatePreview() {
         const option = classOption();
         const output = document.getElementById('resource-preview-value');
+        document.getElementById('sheet-class').textContent = option?.dataset.className || 'Escolha uma classe';
         if (!option?.dataset.mechanics) { output.textContent = 'Escolha uma classe para calcular.'; return; }
         const rules = JSON.parse(option.dataset.mechanics);
         const nex = Number(document.getElementById('nex').value);

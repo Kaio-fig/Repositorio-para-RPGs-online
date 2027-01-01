@@ -6,6 +6,7 @@
     <title>@yield('title', 'Arca do Aventureiro')</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <link rel="stylesheet" href="{{ asset('css/characters.css') }}">
+    @stack('styles')
 </head>
 <body>
     <header class="topbar">
