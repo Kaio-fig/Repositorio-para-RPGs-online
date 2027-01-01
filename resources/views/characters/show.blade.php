@@ -1,5 +1,9 @@
 @extends('layouts.app')
 
+@push('styles')
+    <link rel="stylesheet" href="{{ asset('css/sheet-builder.css') }}">
+@endpush
+
 @php
     $mainClass = $character->classProgressions->firstWhere('role', 'main');
     $supplementalClass = $character->classProgressions->firstWhere('role', 'supplemental');
@@ -10,11 +14,8 @@
 @section('content')
 <div class="page-heading"><div><p class="eyebrow">{{ $character->gameSystem?->name }} · NEX {{ $character->nex }}%</p><h1>{{ $character->name }}</h1><p class="muted">{{ $mainClass?->classEntry?->name }}{{ $mainClass?->trailEntry ? ' · '.$mainClass->trailEntry->name : '' }}{{ $supplementalClass ? ' · '.$supplementalClass->classEntry?->name.($supplementalClass->trailEntry ? ' · '.$supplementalClass->trailEntry->name : '').': '.$supplementalClass->stage_count.' estágio(s)' : '' }}</p></div><a class="button" href="{{ route('characters.edit', $character) }}">Editar ficha</a></div>
 
-<section class="panel form-section"><p class="eyebrow">Recursos máximos calculados</p><div class="stat-grid">
-    <div><small>PV</small><strong>{{ $maxima['hp'] ?? '—' }}</strong></div>
-    @if (isset($maxima['pe']))<div><small>PE</small><strong>{{ $maxima['pe'] }}</strong></div><div><small>Sanidade</small><strong>{{ $maxima['sanity'] }}</strong></div>@endif
-    @if (isset($maxima['pd']))<div><small>PD</small><strong>{{ $maxima['pd'] }}</strong></div>@endif
-</div>
+<section class="panel form-section"><h2>Recursos máximos</h2>
+    @include('characters.resource-meters', ['mode' => $character->resource_mode, 'values' => $maxima])
 <div class="attribute-grid compact-attributes">@foreach (['strength' => 'Força', 'agility' => 'Agilidade', 'intellect' => 'Intelecto', 'vigor' => 'Vigor', 'presence' => 'Presença'] as $key => $label)<div><small>{{ $label }}</small><strong>{{ $character->$key }}</strong></div>@endforeach</div>
 <p class="muted">{{ $character->resource_mode === 'pd' ? 'Modo Vida e PD' : 'Modo Vida, PE e Sanidade' }} · {{ $character->progression_mode === 'nex_only' ? 'NEX como único nível' : 'NEX e patente'.($character->rank ? ' · '.$character->rank : '') }}</p></section>
 

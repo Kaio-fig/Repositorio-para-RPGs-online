@@ -39,7 +39,10 @@
             <div class="sheet-portrait" aria-hidden="true"><span id="sheet-initial">{{ mb_strtoupper(mb_substr(old('name', $character?->name ?? '?'), 0, 1)) }}</span></div>
             <label class="sheet-name">Nome do personagem<input name="name" value="{{ old('name', $character?->name) }}" maxlength="100" required></label>
             <p class="sheet-class" id="sheet-class">Escolha uma classe</p>
-            <div class="sheet-resources" aria-live="polite"><h2>Recursos</h2><div id="resource-preview-value">Escolha uma classe.</div></div>
+            <section class="sheet-resources" aria-labelledby="resources-title">
+                <h2 id="resources-title">Recursos</h2>
+                @include('characters.resource-meters', ['preview' => true, 'mode' => old('resource_mode', $character?->resource_mode ?? 'standard'), 'values' => []])
+            </section>
         </aside>
         <div class="sheet-main">
             <nav class="sheet-tabs" aria-label="Seções da ficha" role="tablist">
@@ -368,7 +371,19 @@
         const option = classOption();
         const output = document.getElementById('resource-preview-value');
         document.getElementById('sheet-class').textContent = option?.dataset.className || 'Escolha uma classe';
-        if (!option?.dataset.mechanics) { output.textContent = 'Escolha uma classe para calcular.'; return; }
+        const mode = document.getElementById('resource-mode').value;
+        const meters = Object.fromEntries([...output.querySelectorAll('[data-resource]')].map(meter => [meter.dataset.resource, meter]));
+        const setMeter = (key, value, visible) => {
+            meters[key].hidden = !visible;
+            meters[key].querySelector('.resource-value').textContent = value ?? '—';
+        };
+        if (!option?.value || !option.dataset.mechanics) {
+            setMeter('health', null, true);
+            setMeter('pe', null, mode !== 'pd');
+            setMeter('sanity', null, mode !== 'pd');
+            setMeter('pd', null, mode === 'pd');
+            return;
+        }
         const rules = JSON.parse(option.dataset.mechanics);
         const nex = Number(document.getElementById('nex').value);
         const vigor = Number(document.querySelector('[name="vigor"]').value);
@@ -376,14 +391,18 @@
         const stages = Number(survivorStages.value);
         const advances = Math.floor(nex / 5) - 1 + (nex === 99 ? 1 : 0);
         const hp = Number(rules.hp_initial) + vigor + advances * (Number(rules.hp_per_nex) + vigor) + stages * 2;
-        const mode = document.getElementById('resource-mode').value;
+        setMeter('health', hp, true);
         if (mode === 'pd') {
             const pd = Number(rules.pd_initial) + presence + advances * (Number(rules.pd_per_nex) + presence) + stages * 2;
-            output.textContent = `PV ${hp} · PD ${pd}`;
+            setMeter('pd', pd, true);
+            setMeter('pe', null, false);
+            setMeter('sanity', null, false);
         } else {
             const pe = Number(rules.pe_initial) + presence + advances * (Number(rules.pe_per_nex) + presence) + stages;
             const sanity = Number(rules.sanity_initial) + advances * Number(rules.sanity_per_nex) + stages * 2;
-            output.textContent = `PV ${hp} · PE ${pe} · Sanidade ${sanity}`;
+            setMeter('pe', pe, true);
+            setMeter('sanity', sanity, true);
+            setMeter('pd', null, false);
         }
     }
     document.querySelectorAll('#main-class,#nex,#resource-mode,#survivor-stages,[name="vigor"],[name="presence"]').forEach(node => node.addEventListener('input', updatePreview));
