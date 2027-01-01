@@ -18,6 +18,9 @@ Que problema ou necessidade esta história resolve?
 ## Decisão técnica (Arquiteto)
 Muda a estrutura? Se sim, registre a decisão/recomendação. Se não, escreva: “Não muda a estrutura do projeto.”
 
+## Parecer visual (Designer)
+Após o parecer do Arquiteto, registre a recomendação visual ou “Sem impacto visual”.
+
 ## Critérios de aceite
 - [ ]
 

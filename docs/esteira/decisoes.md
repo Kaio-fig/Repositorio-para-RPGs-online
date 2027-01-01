@@ -38,3 +38,13 @@ Os seguintes PDFs ficam fora do repositório, na pasta local `D:\rpg`, e servem 
 - *Ameaças de Arton* (`toaz.info-t20-ameaas-de-arton-pr_2bdca755925eee4ef19c521a3611bb85.pdf`): suplemento de Tormenta20.
 
 Use os livros para compreender e implementar regras em histórias futuras, sem transcrever trechos extensos. Registre a fonte e a edição necessária na issue correspondente.
+
+## 2027-01-01 — Designer na esteira
+
+**Contexto:** a pessoa responsável aprovou a avaliação contínua da experiência de uso e da identidade visual após o parecer do Arquiteto.
+
+**Opções consideradas:** manter a avaliação visual eventual ou documentar um papel consultivo na esteira existente.
+
+**Decisão:** incluir o Designer após o Arquiteto no planejamento e na conferência visual do PR quando houver impacto na interface.
+
+**Consequências:** o parecer e os critérios visuais ficam na issue e as observações de revisão ficam no PR. O Desenvolvedor aplica os ajustes, preservando funcionalidades. Histórias sem impacto visual registram uma frase. O quadro e as ferramentas permanecem os mesmos.
