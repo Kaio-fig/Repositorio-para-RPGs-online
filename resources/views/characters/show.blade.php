@@ -9,6 +9,8 @@
     $supplementalClass = $character->classProgressions->firstWhere('role', 'supplemental');
 @endphp
 
+@section('system-code', $character->gameSystem?->code ?? 'OP')
+
 @section('title', $character->name . ' — Arca do Aventureiro')
 
 @section('content')
@@ -21,7 +23,7 @@
 
 <div class="two-column-content">
     <section class="panel"><p class="eyebrow">Origem</p><h2>{{ $character->origin?->name ?? '—' }}</h2></section>
-    <section class="panel"><p class="eyebrow">Fontes habilitadas</p><ul class="plain-list">@foreach ($character->ruleSources as $source)<li>{{ $source->is_core ? 'Ordem Paranormal' : (str_contains($source->name, 'Sobrevivendo') ? 'Sobrevivendo ao Horror' : 'Arquivos Secretos') }}</li>@endforeach</ul></section>
+    <section class="panel"><p class="eyebrow">Fontes habilitadas</p><ul class="plain-list">@foreach ($character->ruleSources as $source)<li>{{ $source->display_name }}</li>@endforeach</ul></section>
 </div>
 
 <section class="panel form-section"><p class="eyebrow">Perícias</p><h2>Perícias treinadas</h2><p>{{ $character->skills->pluck('name')->implode(', ') ?: 'Nenhuma selecionada.' }}</p></section>

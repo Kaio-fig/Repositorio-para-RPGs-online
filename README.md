@@ -4,9 +4,9 @@ Repositório para RPGs de mesa desenvolvido como Trabalho de Conclusão de Curso
 
 ## Como o projeto está organizado
 
-O repositório mantém a aplicação PHP antiga em `templates/`, `conection/` e `static/`, além do dump `arca_do_aventureiro.sql`. A refatoração Laravel está sendo construída na raiz, com `app/`, `routes/`, `resources/` e `database/`; nesta etapa, a primeira ficha é de Ordem Paranormal. As áreas antigas e o dump são preservados enquanto a migração acontece.
+O repositório mantém a aplicação PHP antiga em `templates/`, `conection/` e `static/`, além do dump `arca_do_aventureiro.sql`. A refatoração Laravel está sendo construída na raiz, com `app/`, `routes/`, `resources/` e `database/`; a ficha de Ordem Paranormal está disponível e a seleção de sistemas prepara a ficha de Tormenta20. As áreas antigas e o dump são preservados enquanto a migração acontece.
 
-O novo catálogo de regras fica no banco em `catalog_entries`, separado por sistema e fonte; itens próprios ficam identificados pelo dono. As fichas guardam classes e trilhas em `character_classes`, com uma classe principal e uma classe Sobrevivente suplementar opcional. O cálculo usa os dados da classe principal e soma os ganhos aprovados dos estágios suplementares, sem misturar opções de T20.
+O novo catálogo de regras fica no banco em `catalog_entries`, separado por sistema e fonte; itens próprios ficam identificados pelo dono. As fichas guardam classes e trilhas em `character_classes`, com uma classe principal e uma classe Sobrevivente suplementar opcional. O cálculo usa os dados da classe principal e soma os ganhos aprovados dos estágios suplementares, sem misturar opções de T20. O catálogo permite selecionar o sistema; a ficha T20 será implementada na história #8.
 
 As decisões de estrutura e as regras próprias da Arca estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md). Os livros locais indicados para consulta são referências das regras, não arquivos do projeto. Os dois livros-base são *Ordem Paranormal RPG — Livro de Regras v1.2* e *Tormenta20 — Livro Básico: Jogo do Ano*. *Arquivos Secretos*, *Sobrevivendo ao Horror v1.2*, *Heróis de Arton* e *Ameaças de Arton* são suplementos. Não copie os PDFs ou blocos extensos de regras para este repositório.
 

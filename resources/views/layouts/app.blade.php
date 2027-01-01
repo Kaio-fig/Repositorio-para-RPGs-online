@@ -8,13 +8,14 @@
     <link rel="stylesheet" href="{{ asset('css/characters.css') }}">
     @stack('styles')
 </head>
-<body>
+@php($activeSystem = trim($__env->yieldContent('system-code', 'OP')))
+<body data-system="{{ $activeSystem }}">
     <header class="topbar">
         <a class="brand" href="{{ route('characters.index') }}">Arca do Aventureiro</a>
         @auth
             <div class="topbar-actions">
                 <a href="{{ route('characters.index') }}">Personagens</a>
-                <a href="{{ route('catalog.index') }}">Catálogo</a>
+                <a href="{{ route('catalog.index', ['system' => $activeSystem]) }}">Catálogo</a>
                 <span>{{ auth()->user()->nome_usuario }}</span>
                 <form method="post" action="{{ route('logout') }}">@csrf<button class="button button-quiet">Sair</button></form>
             </div>

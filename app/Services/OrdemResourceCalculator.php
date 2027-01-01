@@ -4,7 +4,7 @@ namespace App\Services;
 
 use InvalidArgumentException;
 
-class CharacterResourceCalculator
+class OrdemResourceCalculator
 {
     /** @return array<string, int> */
     public function calculate(
