@@ -304,7 +304,7 @@
     "entry_type": "class_power",
     "name": "Caminho para Força",
     "search_name": "caminhoparaforca",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Reforça a ação de sacrifício durante perseguições.",
     "requirements": {
       "class": "Combatente"
     },
@@ -317,7 +317,7 @@
     "entry_type": "class_power",
     "name": "Ciente das Cicatrizes",
     "search_name": "cientedascicatrizes",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a identificar pistas deixadas por armas.",
     "requirements": {
       "class": "Combatente"
     },
@@ -330,7 +330,7 @@
     "entry_type": "class_power",
     "name": "Correria Desesperada",
     "search_name": "correriadesesperada",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Melhora as chances de escapar de uma perseguição.",
     "requirements": {
       "class": "Combatente"
     },
@@ -343,7 +343,7 @@
     "entry_type": "class_power",
     "name": "Engolir o Choro",
     "search_name": "engolirochoro",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ignora penalidades de condições ao fugir e se esconder.",
     "requirements": {
       "class": "Combatente"
     },
@@ -356,7 +356,7 @@
     "entry_type": "class_power",
     "name": "Instinto de Fuga",
     "search_name": "instintodefuga",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a perceber quando é hora de fugir.",
     "requirements": {
       "class": "Combatente"
     },
@@ -369,7 +369,7 @@
     "entry_type": "class_power",
     "name": "Mochileiro",
     "search_name": "mochileiro",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Aumenta a capacidade de carga.",
     "requirements": {
       "class": "Combatente"
     },
@@ -382,7 +382,7 @@
     "entry_type": "class_power",
     "name": "Apego Angustiado",
     "search_name": "apegoangustiado",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a resistir à inconsciência.",
     "requirements": {
       "class": "Combatente"
     },
@@ -395,7 +395,7 @@
     "entry_type": "class_power",
     "name": "Paranoia Defensiva",
     "search_name": "paranoiadefensiva",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite preparar uma defesa antecipada.",
     "requirements": {
       "class": "Combatente"
     },
@@ -408,7 +408,7 @@
     "entry_type": "class_power",
     "name": "Sacrificar os Joelhos",
     "search_name": "sacrificarosjoelhos",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a fugir ao custo de se ferir.",
     "requirements": {
       "class": "Combatente"
     },
@@ -421,7 +421,7 @@
     "entry_type": "class_power",
     "name": "Sem Tempo, Irmão",
     "search_name": "semtempoirmao",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Acelera ações durante investigações.",
     "requirements": {
       "class": "Combatente"
     },
@@ -434,7 +434,7 @@
     "entry_type": "class_power",
     "name": "Valentão",
     "search_name": "valentao",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite usar Força em certos testes de intimidação.",
     "requirements": {
       "class": "Combatente"
     },
@@ -447,7 +447,7 @@
     "entry_type": "class_power",
     "name": "Esconderijo Desesperado",
     "search_name": "esconderijodesesperado",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Melhora a capacidade de se esconder em perigo.",
     "requirements": {
       "class": "Especialista"
     },
@@ -460,7 +460,7 @@
     "entry_type": "class_power",
     "name": "Especialista Diletante",
     "search_name": "especialistadiletante",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite aprender um poder de outra classe.",
     "requirements": {
       "class": "Especialista"
     },
@@ -473,7 +473,7 @@
     "entry_type": "class_power",
     "name": "Flashback",
     "search_name": "flashback",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Recupera uma habilidade ligada a uma memória traumática.",
     "requirements": {
       "class": "Especialista"
     },
@@ -486,7 +486,7 @@
     "entry_type": "class_power",
     "name": "Leitura Fria",
     "search_name": "leiturafria",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a interpretar as reações de outra pessoa.",
     "requirements": {
       "class": "Especialista"
     },
@@ -499,7 +499,7 @@
     "entry_type": "class_power",
     "name": "Mãos Firmes",
     "search_name": "maosfirmes",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a agir com precisão durante uma fuga.",
     "requirements": {
       "class": "Especialista"
     },
@@ -512,7 +512,7 @@
     "entry_type": "class_power",
     "name": "Acolher o Terror",
     "search_name": "acolheroterror",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite se entregar ao medo para obter seus benefícios.",
     "requirements": {
       "class": "Especialista"
     },
@@ -525,7 +525,7 @@
     "entry_type": "class_power",
     "name": "Contatos Oportunos",
     "search_name": "contatosoportunos",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite recorrer a contatos durante um interlúdio.",
     "requirements": {
       "class": "Especialista"
     },
@@ -538,7 +538,7 @@
     "entry_type": "class_power",
     "name": "Disfarce Sutil",
     "search_name": "disfarcesutil",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Facilita disfarces feitos com Enganação.",
     "requirements": {
       "class": "Especialista"
     },
@@ -551,7 +551,7 @@
     "entry_type": "class_power",
     "name": "Plano de Fuga",
     "search_name": "planodefuga",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a planejar e executar uma fuga.",
     "requirements": {
       "class": "Especialista"
     },
@@ -564,7 +564,7 @@
     "entry_type": "class_power",
     "name": "Remoer Memórias",
     "search_name": "remoermemorias",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Usa lembranças para melhorar testes mentais.",
     "requirements": {
       "class": "Especialista"
     },
@@ -577,7 +577,7 @@
     "entry_type": "class_power",
     "name": "Resistir à Pressão",
     "search_name": "resistirapressao",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ajuda a coordenar esforços em uma investigação.",
     "requirements": {
       "class": "Especialista"
     },
@@ -590,7 +590,7 @@
     "entry_type": "class_power",
     "name": "Minha Dor me Impulsiona",
     "search_name": "minhadormeimpulsiona",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Usa ferimentos para melhorar testes físicos.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -603,7 +603,7 @@
     "entry_type": "class_power",
     "name": "Nos Olhos do Monstro",
     "search_name": "nosolhosdomonstro",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite encarar uma criatura para ganhar bônus contra ela.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -616,7 +616,7 @@
     "entry_type": "class_power",
     "name": "Olhar Sinistro",
     "search_name": "olharsinistro",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite usar Presença em testes de Ocultismo.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -629,7 +629,7 @@
     "entry_type": "class_power",
     "name": "Sentido Premonitório",
     "search_name": "sentidopremonitorio",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Ativa uma percepção antecipada de perigo.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -642,7 +642,7 @@
     "entry_type": "class_power",
     "name": "Sincronia Paranormal",
     "search_name": "sincroniaparanormal",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Estabelece uma ligação mental com aliados conhecidos.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -655,7 +655,7 @@
     "entry_type": "class_power",
     "name": "Deixe os Sussurros Guiarem",
     "search_name": "deixeossussurrosguiarem",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Usa os sussurros paranormais para obter orientação.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -668,7 +668,7 @@
     "entry_type": "class_power",
     "name": "Domínio Esotérico",
     "search_name": "dominioesoterico",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Permite combinar propriedades de catalisadores ritualísticos.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -681,7 +681,7 @@
     "entry_type": "class_power",
     "name": "Estalos Macabros",
     "search_name": "estalosmacabros",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Usa objetos amaldiçoados para atrapalhar adversários.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -694,7 +694,7 @@
     "entry_type": "class_power",
     "name": "Traçado Conjuratório",
     "search_name": "tracadoconjuratorio",
-    "summary": "Poder de classe do suplemento; requisitos detalhados ficam vinculados à fonte.",
+    "summary": "Reforça rituais com símbolos de proteção.",
     "requirements": {
       "class": "Ocultista"
     },
@@ -824,7 +824,7 @@
     "entry_type": "trail_power",
     "name": "Carteirada",
     "search_name": "carteirada",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Melhora Diplomacia ou Enganação.",
     "requirements": {
       "trail": "Agente Secreto",
       "nex": 10
@@ -838,7 +838,7 @@
     "entry_type": "trail_power",
     "name": "O Sorriso",
     "search_name": "osorriso",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite repetir testes sociais e acalmar a si mesmo.",
     "requirements": {
       "trail": "Agente Secreto",
       "nex": 40
@@ -852,7 +852,7 @@
     "entry_type": "trail_power",
     "name": "Método Investigativo",
     "search_name": "metodoinvestigativo",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aumenta o tempo disponível em investigações e evita eventos.",
     "requirements": {
       "trail": "Agente Secreto",
       "nex": 65
@@ -866,7 +866,7 @@
     "entry_type": "trail_power",
     "name": "Multifacetado",
     "search_name": "multifacetado",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aprimora o uso de identidades e disfarces.",
     "requirements": {
       "trail": "Agente Secreto",
       "nex": 99
@@ -880,7 +880,7 @@
     "entry_type": "trail_power",
     "name": "Rastrear o Paranormal",
     "search_name": "rastrearoparanormal",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Ajuda a seguir rastros de criaturas paranormais.",
     "requirements": {
       "trail": "Caçador",
       "nex": 10
@@ -894,7 +894,7 @@
     "entry_type": "trail_power",
     "name": "Estudar Fraquezas",
     "search_name": "estudarfraquezas",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite investigar a fraqueza de uma criatura.",
     "requirements": {
       "trail": "Caçador",
       "nex": 40
@@ -908,7 +908,7 @@
     "entry_type": "trail_power",
     "name": "Atacar das Sombras",
     "search_name": "atacardassombras",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Reduz penalidades ao se mover furtivamente.",
     "requirements": {
       "trail": "Caçador",
       "nex": 65
@@ -922,7 +922,7 @@
     "entry_type": "trail_power",
     "name": "Estudar a Presa",
     "search_name": "estudarapresa",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aprofunda o estudo das fraquezas de uma criatura.",
     "requirements": {
       "trail": "Caçador",
       "nex": 99
@@ -936,7 +936,7 @@
     "entry_type": "trail_power",
     "name": "Ser Amaldiçoado",
     "search_name": "seramaldicoado",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Concede resistência ligada à entidade escolhida.",
     "requirements": {
       "trail": "Monstruoso",
       "nex": 10
@@ -950,7 +950,7 @@
     "entry_type": "trail_power",
     "name": "Ser Macabro",
     "search_name": "sermacabro",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aumenta os benefícios da transformação paranormal.",
     "requirements": {
       "trail": "Monstruoso",
       "nex": 40
@@ -964,7 +964,7 @@
     "entry_type": "trail_power",
     "name": "Ser Assustador",
     "search_name": "serassustador",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aprofunda a resistência concedida pela entidade.",
     "requirements": {
       "trail": "Monstruoso",
       "nex": 65
@@ -978,7 +978,7 @@
     "entry_type": "trail_power",
     "name": "Ser Aterrorizante",
     "search_name": "seraterrorizante",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Amplia os benefícios da transformação final.",
     "requirements": {
       "trail": "Monstruoso",
       "nex": 99
@@ -992,7 +992,7 @@
     "entry_type": "trail_power",
     "name": "Estudante Dedicado",
     "search_name": "estudantededicado",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Melhora o estudo e a consulta de livros.",
     "requirements": {
       "trail": "Bibliotecário",
       "nex": 10
@@ -1006,7 +1006,7 @@
     "entry_type": "trail_power",
     "name": "Leitor Contumaz",
     "search_name": "leitorcontumaz",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aprimora os benefícios de ler durante o interlúdio.",
     "requirements": {
       "trail": "Bibliotecário",
       "nex": 40
@@ -1020,7 +1020,7 @@
     "entry_type": "trail_power",
     "name": "Rato de Biblioteca",
     "search_name": "ratodebiblioteca",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Facilita investigar em ambientes com livros.",
     "requirements": {
       "trail": "Bibliotecário",
       "nex": 65
@@ -1034,7 +1034,7 @@
     "entry_type": "trail_power",
     "name": "A Força do Saber",
     "search_name": "aforcadosaber",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aumenta Intelecto e pontos de esforço.",
     "requirements": {
       "trail": "Bibliotecário",
       "nex": 99
@@ -1048,7 +1048,7 @@
     "entry_type": "trail_power",
     "name": "Soluções Improvisadas",
     "search_name": "solucoesimprovisadas",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite melhorar testes por meio de improvisação.",
     "requirements": {
       "trail": "Perseverante",
       "nex": 10
@@ -1062,7 +1062,7 @@
     "entry_type": "trail_power",
     "name": "Fuga Obstinada",
     "search_name": "fugaobstinada",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Melhora testes para escapar de perseguidores.",
     "requirements": {
       "trail": "Perseverante",
       "nex": 40
@@ -1076,7 +1076,7 @@
     "entry_type": "trail_power",
     "name": "Determinação Inquestionável",
     "search_name": "determinacaoinquestionavel",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Ajuda a perseverar diante de condições adversas.",
     "requirements": {
       "trail": "Perseverante",
       "nex": 65
@@ -1090,7 +1090,7 @@
     "entry_type": "trail_power",
     "name": "Só Mais um Passo",
     "search_name": "somaisumpasso",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite resistir a dano que o deixaria morrendo.",
     "requirements": {
       "trail": "Perseverante",
       "nex": 99
@@ -1104,7 +1104,7 @@
     "entry_type": "trail_power",
     "name": "Mascate",
     "search_name": "mascate",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Concede treinamento em uma profissão útil.",
     "requirements": {
       "trail": "Muambeiro",
       "nex": 10
@@ -1118,7 +1118,7 @@
     "entry_type": "trail_power",
     "name": "Olhar do Sucateiro",
     "search_name": "olhardosucateiro",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Ajuda a encontrar e aproveitar materiais descartados.",
     "requirements": {
       "trail": "Muambeiro",
       "nex": 40
@@ -1132,7 +1132,7 @@
     "entry_type": "trail_power",
     "name": "Laboratório de Campo",
     "search_name": "laboratoriodecampo",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite fabricar e reparar itens paranormais em campo.",
     "requirements": {
       "trail": "Muambeiro",
       "nex": 65
@@ -1146,7 +1146,7 @@
     "entry_type": "trail_power",
     "name": "Achado Conveniente",
     "search_name": "achadoconveniente",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite improvisar um item útil temporariamente.",
     "requirements": {
       "trail": "Muambeiro",
       "nex": 99
@@ -1160,7 +1160,7 @@
     "entry_type": "trail_power",
     "name": "Revelação do Mal",
     "search_name": "revelacaodomal",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Melhora a perícia Religião.",
     "requirements": {
       "trail": "Exorcista",
       "nex": 10
@@ -1174,7 +1174,7 @@
     "entry_type": "trail_power",
     "name": "Poder da Fé",
     "search_name": "poderdafe",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aprimora Religião e suas defesas mentais.",
     "requirements": {
       "trail": "Exorcista",
       "nex": 40
@@ -1188,7 +1188,7 @@
     "entry_type": "trail_power",
     "name": "Parareligiosidade",
     "search_name": "parareligiosidade",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aumenta o dano de rituais contra criaturas paranormais.",
     "requirements": {
       "trail": "Exorcista",
       "nex": 65
@@ -1202,7 +1202,7 @@
     "entry_type": "trail_power",
     "name": "Chagas da Resistência",
     "search_name": "chagasdaresistencia",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite gastar vida para evitar chegar a zero de Sanidade.",
     "requirements": {
       "trail": "Exorcista",
       "nex": 99
@@ -1216,7 +1216,7 @@
     "entry_type": "trail_power",
     "name": "Poder Não Desejado",
     "search_name": "podernaodesejado",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Concede poder paranormal com uma escolha vinculada à entidade.",
     "requirements": {
       "trail": "Possuído",
       "nex": 10
@@ -1230,7 +1230,7 @@
     "entry_type": "trail_power",
     "name": "As Sombras Dentro de Mim",
     "search_name": "assombrasdentrodemim",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Aumenta a recuperação dos pontos do possuído.",
     "requirements": {
       "trail": "Possuído",
       "nex": 40
@@ -1244,7 +1244,7 @@
     "entry_type": "trail_power",
     "name": "Ele Me Ensina",
     "search_name": "elemeensina",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite escolher entre novos benefícios paranormais.",
     "requirements": {
       "trail": "Possuído",
       "nex": 65
@@ -1258,7 +1258,7 @@
     "entry_type": "trail_power",
     "name": "Tornamo-nos Um",
     "search_name": "tornamonosum",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Concede um benefício ligado à afinidade elemental.",
     "requirements": {
       "trail": "Possuído",
       "nex": 99
@@ -1272,7 +1272,7 @@
     "entry_type": "trail_power",
     "name": "Estalos Hipnóticos",
     "search_name": "estaloshipnoticos",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Ajuda a acalmar a si mesmo e aliados.",
     "requirements": {
       "trail": "Parapsicólogo",
       "nex": 10
@@ -1286,7 +1286,7 @@
     "entry_type": "trail_power",
     "name": "Palavras-chave",
     "search_name": "palavraschave",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite recuperar Sanidade ao acalmar alguém.",
     "requirements": {
       "trail": "Parapsicólogo",
       "nex": 40
@@ -1300,7 +1300,7 @@
     "entry_type": "trail_power",
     "name": "Reprogramação Mental",
     "search_name": "reprogramacaomental",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite conceder temporariamente um poder a outra pessoa.",
     "requirements": {
       "trail": "Parapsicólogo",
       "nex": 65
@@ -1314,7 +1314,7 @@
     "entry_type": "trail_power",
     "name": "A Sanidade Está Lá Fora",
     "search_name": "asanidadeestalafora",
-    "summary": "Habilidade de trilha liberada no NEX indicado.",
+    "summary": "Permite remover condições mentais ou de medo.",
     "requirements": {
       "trail": "Parapsicólogo",
       "nex": 99
@@ -1328,7 +1328,7 @@
     "entry_type": "paranormal_power",
     "name": "Absorver Conhecimento",
     "search_name": "absorverconhecimento",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Permite obter informações por uma conexão paranormal.",
     "requirements": {},
     "mechanics": {
       "element": "Conhecimento"
@@ -1341,7 +1341,7 @@
     "entry_type": "paranormal_power",
     "name": "Antecipar Vitalidade",
     "search_name": "anteciparvitalidade",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Usa vitalidade futura para ajudar no presente.",
     "requirements": {},
     "mechanics": {
       "element": "Morte"
@@ -1354,7 +1354,7 @@
     "entry_type": "paranormal_power",
     "name": "Apatia Herege",
     "search_name": "apatiaherege",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Reduz o impacto emocional do conhecimento paranormal.",
     "requirements": {
       "text": "Conhecimento 1"
     },
@@ -1369,7 +1369,7 @@
     "entry_type": "paranormal_power",
     "name": "Aura de Pavor",
     "search_name": "auradepavor",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Projeta uma presença paranormal que inspira medo.",
     "requirements": {},
     "mechanics": {
       "element": "Morte"
@@ -1382,7 +1382,7 @@
     "entry_type": "paranormal_power",
     "name": "Conexão Empática",
     "search_name": "conexaoempatica",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Permite interagir com objetos tecnológicos energizados.",
     "requirements": {
       "text": "Energia 1"
     },
@@ -1397,7 +1397,7 @@
     "entry_type": "paranormal_power",
     "name": "Espreitar da Besta",
     "search_name": "espreitardabesta",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Aprimora o movimento e os sentidos de maneira animalesca.",
     "requirements": {},
     "mechanics": {
       "element": "Sangue"
@@ -1410,7 +1410,7 @@
     "entry_type": "paranormal_power",
     "name": "Instintos Sanguinários",
     "search_name": "instintossanguinarios",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Desperta instintos físicos ligados ao Sangue.",
     "requirements": {},
     "mechanics": {
       "element": "Sangue"
@@ -1423,7 +1423,7 @@
     "entry_type": "paranormal_power",
     "name": "Valer-se do Caos",
     "search_name": "valersedocaos",
-    "summary": "Poder paranormal suplementar; consulte a página indicada para o efeito completo.",
+    "summary": "Manipula o caos para obter poder com risco pessoal.",
     "requirements": {},
     "mechanics": {
       "element": "Energia"
@@ -1436,7 +1436,7 @@
     "entry_type": "item",
     "name": "Pregador pneumático",
     "search_name": "pregadorpneumatico",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Dispara pregos usando pressão.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1449,7 +1449,7 @@
     "entry_type": "item",
     "name": "Estilingue",
     "search_name": "estilingue",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Arremessa projéteis usando Agilidade.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1462,7 +1462,7 @@
     "entry_type": "item",
     "name": "Revólver compacto",
     "search_name": "revolvercompacto",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Arma de fogo compacta.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1475,7 +1475,7 @@
     "entry_type": "item",
     "name": "Balas curtas",
     "search_name": "balascurtas",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Munição para armas que usam balas curtas.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1488,7 +1488,7 @@
     "entry_type": "item",
     "name": "Baioneta",
     "search_name": "baioneta",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Pode ser fixada a uma arma de fogo de duas mãos.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1501,7 +1501,7 @@
     "entry_type": "item",
     "name": "Faca tática",
     "search_name": "facatatica",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Arma leve para ataques corpo a corpo.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1514,7 +1514,7 @@
     "entry_type": "item",
     "name": "Gancho de carne",
     "search_name": "ganchodecarne",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Arma de combate corpo a corpo.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1527,7 +1527,7 @@
     "entry_type": "item",
     "name": "Bastão policial",
     "search_name": "bastaopolicial",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a aparar ataques ao usar uma esquiva.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1540,7 +1540,7 @@
     "entry_type": "item",
     "name": "Picareta",
     "search_name": "picareta",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Arma corpo a corpo de perfuração.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1553,7 +1553,7 @@
     "entry_type": "item",
     "name": "Shuriken",
     "search_name": "shuriken",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Arma leve de arremesso.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1566,7 +1566,7 @@
     "entry_type": "item",
     "name": "Pistola pesada",
     "search_name": "pistolapesada",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Arma de fogo de alto impacto.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1579,7 +1579,7 @@
     "entry_type": "item",
     "name": "Espingarda de cano duplo",
     "search_name": "espingardadecanoduplo",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Permite disparar os dois canos de uma vez.",
     "requirements": {},
     "mechanics": {
       "item_type": "weapon"
@@ -1592,7 +1592,7 @@
     "entry_type": "item",
     "name": "Cartuchos",
     "search_name": "cartuchos",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Munição para armas que usam cartuchos.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1605,7 +1605,7 @@
     "entry_type": "item",
     "name": "Amuleto sagrado",
     "search_name": "amuletosagrado",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Serve como símbolo de fé.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1618,7 +1618,7 @@
     "entry_type": "item",
     "name": "Celular",
     "search_name": "celular",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Permite comunicação e acesso a informações.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1631,7 +1631,7 @@
     "entry_type": "item",
     "name": "Chave de fenda universal",
     "search_name": "chavedefendauniversal",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a executar tarefas que exigem ferramentas.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1644,7 +1644,7 @@
     "entry_type": "item",
     "name": "Chaves",
     "search_name": "chaves",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Permitem abrir fechaduras correspondentes.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1657,7 +1657,7 @@
     "entry_type": "item",
     "name": "Documentos falsos",
     "search_name": "documentosfalsos",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajudam a sustentar uma identidade falsa.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1670,7 +1670,7 @@
     "entry_type": "item",
     "name": "Manual operacional",
     "search_name": "manualoperacional",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a consultar informações de uma área.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1683,7 +1683,7 @@
     "entry_type": "item",
     "name": "Notebook",
     "search_name": "notebook",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Permite operar programas e acessar sistemas.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1696,7 +1696,7 @@
     "entry_type": "item",
     "name": "Dinamite",
     "search_name": "dinamite",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Explode e causa dano em área.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1709,7 +1709,7 @@
     "entry_type": "item",
     "name": "Explosivo plástico",
     "search_name": "explosivoplastico",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Explode e causa dano em área.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1722,7 +1722,7 @@
     "entry_type": "item",
     "name": "Galão vermelho",
     "search_name": "galaovermelho",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Transporta combustível.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1735,7 +1735,7 @@
     "entry_type": "item",
     "name": "Granada de gás sonífero",
     "search_name": "granadadegassonifero",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Libera gás que pode adormecer alvos.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1748,7 +1748,7 @@
     "entry_type": "item",
     "name": "Granada de PEM",
     "search_name": "granadadepem",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Interfere em aparelhos eletrônicos.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1761,7 +1761,7 @@
     "entry_type": "item",
     "name": "Alarme de movimento",
     "search_name": "alarmedemovimento",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Avisa quando detecta movimento.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1774,7 +1774,7 @@
     "entry_type": "item",
     "name": "Alimento energético",
     "search_name": "alimentoenergetico",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a recuperar esforço.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1787,7 +1787,7 @@
     "entry_type": "item",
     "name": "Aplicador de medicamentos",
     "search_name": "aplicadordemedicamentos",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Facilita administrar medicamentos.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1800,7 +1800,7 @@
     "entry_type": "item",
     "name": "Braçadeira reforçada",
     "search_name": "bracadeirareforcada",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Oferece proteção adicional.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1813,7 +1813,7 @@
     "entry_type": "item",
     "name": "Cão adestrado",
     "search_name": "caoadestrado",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Acompanha o personagem e auxilia em tarefas.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1826,7 +1826,7 @@
     "entry_type": "item",
     "name": "Coldre saque rápido",
     "search_name": "coldresaquerapido",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Facilita sacar a arma guardada.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1839,7 +1839,7 @@
     "entry_type": "item",
     "name": "Equipamento de escuta",
     "search_name": "equipamentodeescuta",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a ouvir conversas à distância.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1852,7 +1852,7 @@
     "entry_type": "item",
     "name": "Estrepes",
     "search_name": "estrepes",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Dificultam a passagem pelo terreno.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1865,7 +1865,7 @@
     "entry_type": "item",
     "name": "Faixa de pregos",
     "search_name": "faixadepregos",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Pode danificar pneus de veículos.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1878,7 +1878,7 @@
     "entry_type": "item",
     "name": "Isqueiro",
     "search_name": "isqueiro",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Produz uma pequena chama.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1891,7 +1891,7 @@
     "entry_type": "item",
     "name": "Antibiótico",
     "search_name": "antibiotico",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a combater infecções.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1904,7 +1904,7 @@
     "entry_type": "item",
     "name": "Antídoto",
     "search_name": "antidoto",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a combater venenos.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1917,7 +1917,7 @@
     "entry_type": "item",
     "name": "Antiemético",
     "search_name": "antiemetico",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a conter náusea.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1930,7 +1930,7 @@
     "entry_type": "item",
     "name": "Antihistamínico",
     "search_name": "antihistaminico",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a aliviar reações alérgicas.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1943,7 +1943,7 @@
     "entry_type": "item",
     "name": "Anti-inflamatório",
     "search_name": "antiinflamatorio",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a reduzir inflamação.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1956,7 +1956,7 @@
     "entry_type": "item",
     "name": "Antitérmico",
     "search_name": "antitermico",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a reduzir febre.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1969,7 +1969,7 @@
     "entry_type": "item",
     "name": "Broncodilatador",
     "search_name": "broncodilatador",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a aliviar dificuldades respiratórias.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1982,7 +1982,7 @@
     "entry_type": "item",
     "name": "Coagulante",
     "search_name": "coagulante",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a conter sangramentos.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -1995,7 +1995,7 @@
     "entry_type": "item",
     "name": "Óculos de visão noturna",
     "search_name": "oculosdevisaonoturna",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Permitem enxergar com pouca luz.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2008,7 +2008,7 @@
     "entry_type": "item",
     "name": "Óculos escuros",
     "search_name": "oculosescuros",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Protegem os olhos da luminosidade.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2021,7 +2021,7 @@
     "entry_type": "item",
     "name": "Pá",
     "search_name": "pa",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Ajuda a escavar.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2034,7 +2034,7 @@
     "entry_type": "item",
     "name": "Paraquedas",
     "search_name": "paraquedas",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Desacelera uma queda.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2047,7 +2047,7 @@
     "entry_type": "item",
     "name": "Traje de mergulho",
     "search_name": "trajedemergulho",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Permite atuar debaixo d'água com equipamento adequado.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2060,7 +2060,7 @@
     "entry_type": "item",
     "name": "Traje espacial",
     "search_name": "trajeespacial",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Protege em ambientes sem atmosfera.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2073,7 +2073,7 @@
     "entry_type": "item",
     "name": "Catalisador ritualístico de Ampliador",
     "search_name": "catalisadorritualisticodeampliador",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Catalisador que amplia o alcance de um ritual.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2086,7 +2086,7 @@
     "entry_type": "item",
     "name": "Catalisador ritualístico de Perturbador",
     "search_name": "catalisadorritualisticodeperturbador",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Catalisador que dificulta resistir a um ritual.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2099,7 +2099,7 @@
     "entry_type": "item",
     "name": "Catalisador ritualístico de Potencializador",
     "search_name": "catalisadorritualisticodepotencializador",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Catalisador que potencializa um ritual.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2112,7 +2112,7 @@
     "entry_type": "item",
     "name": "Catalisador ritualístico de Prolongador",
     "search_name": "catalisadorritualisticodeprolongador",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Catalisador que estende a duração de um ritual.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2125,7 +2125,7 @@
     "entry_type": "item",
     "name": "Ligação Direta Infernal",
     "search_name": "ligacaodiretainfernal",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Conecta dispositivos por fios paranormais.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2138,7 +2138,7 @@
     "entry_type": "item",
     "name": "Medidor de Condição Vertebral",
     "search_name": "medidordecondicaovertebral",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Detecta condições físicas por sinais paranormais.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2151,7 +2151,7 @@
     "entry_type": "item",
     "name": "Pé de Morto",
     "search_name": "pedemorto",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Botas amaldiçoadas ligadas à Morte.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2164,7 +2164,7 @@
     "entry_type": "item",
     "name": "Pendrive selado",
     "search_name": "pendriveselado",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Protege seus dados contra invasões.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2177,7 +2177,7 @@
     "entry_type": "item",
     "name": "Valete da Salvação",
     "search_name": "valetedasalvacao",
-    "summary": "Equipamento listado na tabela suplementar; consulte a fonte para categoria e efeito.",
+    "summary": "Carta paranormal ligada ao Conhecimento.",
     "requirements": {},
     "mechanics": {
       "item_type": "general"
@@ -2190,7 +2190,7 @@
     "entry_type": "item",
     "name": "Ampulheta do Tempo Sofrido",
     "search_name": "ampulhetadotemposofrido",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Manipula o tempo ao girar a ampulheta.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2204,7 +2204,7 @@
     "entry_type": "item",
     "name": "Arreio Neural",
     "search_name": "arreioneural",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Estimula o cérebro por meio de correntes.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2218,7 +2218,7 @@
     "entry_type": "item",
     "name": "Câmera Obscura",
     "search_name": "cameraobscura",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Registra manifestações paranormais em imagens.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2232,7 +2232,7 @@
     "entry_type": "item",
     "name": "Centrifugador Existencial",
     "search_name": "centrifugadorexistencial",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Divide você em possibilidades ao ser ativado.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2246,7 +2246,7 @@
     "entry_type": "item",
     "name": "Conector de Membros",
     "search_name": "conectordemembros",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Permite reconectar membros decepados.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2260,7 +2260,7 @@
     "entry_type": "item",
     "name": "Dose d’A Praga",
     "search_name": "dosedapraga",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Concede temporariamente poderes ligados ao Sangue.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2274,7 +2274,7 @@
     "entry_type": "item",
     "name": "Enxame Fantasmagórico",
     "search_name": "enxamefantasmagorico",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Manto paranormal composto de insetos.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2288,7 +2288,7 @@
     "entry_type": "item",
     "name": "Espelho Refletor",
     "search_name": "espelhorefletor",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Permite observar além do seu ângulo de visão.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2302,7 +2302,7 @@
     "entry_type": "item",
     "name": "Fuzil Alheio",
     "search_name": "fuzilalheio",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Arma paranormal de origem alienígena.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2316,7 +2316,7 @@
     "entry_type": "item",
     "name": "Injeção de Lodo",
     "search_name": "injecaodelodo",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Injeta Lodo e altera resistências do alvo.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2330,7 +2330,7 @@
     "entry_type": "item",
     "name": "Instantâneo Mortal",
     "search_name": "instantaneomortal",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Fotografia paranormal ligada aos últimos momentos de uma vida.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2344,7 +2344,7 @@
     "entry_type": "item",
     "name": "Mandíbula Agonizante",
     "search_name": "mandibulaagonizante",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Emite gritos paranormais quando ativada.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2358,7 +2358,7 @@
     "entry_type": "item",
     "name": "A Primeira Adaga",
     "search_name": "aprimeiraadaga",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Adaga amaldiçoada ligada ao Medo.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2372,7 +2372,7 @@
     "entry_type": "item",
     "name": "Munição de Lodo",
     "search_name": "municaodelodo",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Munição produzida com o Lodo da Morte.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2386,7 +2386,7 @@
     "entry_type": "item",
     "name": "Frasco de Lodo",
     "search_name": "frascodelodo",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Recipiente paranormal de Lodo da Morte.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2400,7 +2400,7 @@
     "entry_type": "item",
     "name": "Rádio Chiador",
     "search_name": "radiochiador",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Gravador paranormal de vozes em agonia.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2414,7 +2414,7 @@
     "entry_type": "item",
     "name": "Repositório do Fracasso",
     "search_name": "repositoriodofracasso",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Acumula cargas a partir de falhas de criaturas paranormais.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2428,7 +2428,7 @@
     "entry_type": "item",
     "name": "Retalho Tenebroso",
     "search_name": "retalhotenebroso",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Ao ser usado como máscara, concede faro e visão no escuro.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2442,7 +2442,7 @@
     "entry_type": "item",
     "name": "Tablet do Saber Custoso",
     "search_name": "tabletdosabercustoso",
-    "summary": "Item amaldiçoado catalogado por elemento e categoria; consulte a página indicada.",
+    "summary": "Dispositivo paranormal ligado ao Conhecimento.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2469,7 +2469,7 @@
     "entry_type": "general_power",
     "name": "Guardião da Tropa",
     "search_name": "guardiaodatropa",
-    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "summary": "Permite receber um ataque ou habilidade no lugar de um aliado.",
     "requirements": {
       "text": "Ataque Especial; Casca Grossa"
     },
@@ -2482,7 +2482,7 @@
     "entry_type": "general_power",
     "name": "Flagelo Bem Aproveitado",
     "search_name": "flagelobemaproveitado",
-    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "summary": "Melhora a troca de pontos de vida por esforço.",
     "requirements": {
       "text": "Escolhido pelo Outro Lado; Poder do Flagelo"
     },
@@ -2495,7 +2495,7 @@
     "entry_type": "general_power",
     "name": "Recuperação Flagelante",
     "search_name": "recuperacaoflagelante",
-    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "summary": "Permite recuperar vida gasta com Poder do Flagelo.",
     "requirements": {
       "text": "Escolhido pelo Outro Lado; Poder do Flagelo"
     },
@@ -2508,7 +2508,7 @@
     "entry_type": "general_power",
     "name": "Ambidestria",
     "search_name": "ambidestria",
-    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "summary": "Permite atacar com duas armas mediante seus requisitos.",
     "requirements": {
       "text": "For 2 ou Agi 2; treinado em Luta"
     },
@@ -2521,7 +2521,7 @@
     "entry_type": "general_power",
     "name": "Vitalidade Sofrida",
     "search_name": "vitalidadesofrida",
-    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "summary": "Aumenta seus pontos de vida iniciais e por avanço.",
     "requirements": {
       "text": "Ataque Especial"
     },
@@ -2534,7 +2534,7 @@
     "entry_type": "general_power",
     "name": "Entrada Triunfal",
     "search_name": "entradatriunfal",
-    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "summary": "Melhora o primeiro teste após anunciar sua chegada.",
     "requirements": {
       "text": "Pre 2"
     },
@@ -2547,7 +2547,7 @@
     "entry_type": "general_power",
     "name": "Papinho Sedutor",
     "search_name": "papinhosedutor",
-    "summary": "Poder geral de Arquivos Secretos; requisitos e efeito completo estão na fonte.",
+    "summary": "Melhora testes para seduzir alguém.",
     "requirements": {
       "text": "Pre 2"
     },
@@ -2560,7 +2560,7 @@
     "entry_type": "paranormal_power",
     "name": "Instrumento Elétrico de Combate",
     "search_name": "instrumentoeletricodecombate",
-    "summary": "Poder paranormal de Arquivos Secretos; consulte a fonte para o efeito completo.",
+    "summary": "Transforma um instrumento musical em arma de Energia.",
     "requirements": {},
     "mechanics": {
       "element": "Energia"
@@ -2573,7 +2573,7 @@
     "entry_type": "paranormal_power",
     "name": "Conhecimento de Direção Precognitiva",
     "search_name": "conhecimentodedirecaoprecognitiva",
-    "summary": "Poder paranormal de Arquivos Secretos; consulte a fonte para o efeito completo.",
+    "summary": "Melhora a orientação e a localização de destinos.",
     "requirements": {},
     "mechanics": {
       "element": "Conhecimento"
@@ -2586,7 +2586,7 @@
     "entry_type": "sacrifice_power",
     "name": "Causar Culpa",
     "search_name": "causarculpa",
-    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "summary": "Inspira culpa no alvo.",
     "requirements": {
       "sacrifice_stigma": "Culpa"
     },
@@ -2599,7 +2599,7 @@
     "entry_type": "sacrifice_power",
     "name": "Despertar Obsessão",
     "search_name": "despertarobsessao",
-    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "summary": "Desperta uma obsessão no alvo.",
     "requirements": {
       "sacrifice_stigma": "Obsessão"
     },
@@ -2612,7 +2612,7 @@
     "entry_type": "sacrifice_power",
     "name": "Arrogância Diabólica",
     "search_name": "arroganciadiabolica",
-    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "summary": "Impõe uma presença arrogante e ameaçadora.",
     "requirements": {
       "sacrifice_stigma": "Orgulho"
     },
@@ -2625,7 +2625,7 @@
     "entry_type": "sacrifice_power",
     "name": "Estimular Hedonismo",
     "search_name": "estimularhedonismo",
-    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "summary": "Envolve o alvo em prazer e reduz sua capacidade de reagir.",
     "requirements": {
       "sacrifice_stigma": "Prazer"
     },
@@ -2638,7 +2638,7 @@
     "entry_type": "sacrifice_power",
     "name": "Fruto da Ambição",
     "search_name": "frutodaambicao",
-    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "summary": "Explora a ambição do alvo.",
     "requirements": {
       "sacrifice_stigma": "Desejo"
     },
@@ -2651,7 +2651,7 @@
     "entry_type": "sacrifice_power",
     "name": "Ódio Suprimido",
     "search_name": "odiosuprimido",
-    "summary": "Poder de sacrifício especial do suplemento; disponível somente com o estigma indicado.",
+    "summary": "Interfere no ódio do alvo.",
     "requirements": {
       "sacrifice_stigma": "Ódio"
     },
@@ -2664,7 +2664,7 @@
     "entry_type": "item",
     "name": "Paçoca",
     "search_name": "pacoca",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Em situações especiais, pode recuperar PV, PE e Sanidade.",
     "requirements": {},
     "mechanics": {
       "item_family": "general",
@@ -2678,7 +2678,7 @@
     "entry_type": "item",
     "name": "Garra do Harpia",
     "search_name": "garradoharpia",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Arma estratégica feita de um rastelo.",
     "requirements": {},
     "mechanics": {
       "item_family": "general",
@@ -2692,7 +2692,7 @@
     "entry_type": "item",
     "name": "Bloody Mary Batizada",
     "search_name": "bloodymarybatizada",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Bebida paranormal que pode aliviar condições físicas.",
     "requirements": {},
     "mechanics": {
       "item_family": "general",
@@ -2706,7 +2706,7 @@
     "entry_type": "item",
     "name": "Crânio Dominador",
     "search_name": "craniodominador",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Invoca correntes para imobilizar alvos.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2720,7 +2720,7 @@
     "entry_type": "item",
     "name": "Gaiola do Corvo",
     "search_name": "gaioladocorvo",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Possui um efeito paranormal ligado à liberdade e prisão.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2734,7 +2734,7 @@
     "entry_type": "item",
     "name": "Camiseta Psikolera",
     "search_name": "camisetapsikolera",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Aumenta o dano enquanto você está machucado.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2748,7 +2748,7 @@
     "entry_type": "item",
     "name": "Dupla Obsessiva",
     "search_name": "duplaobsessiva",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Par de armas amaldiçoadas ligadas ao Sangue.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2762,7 +2762,7 @@
     "entry_type": "item",
     "name": "Armaduras dos Couraças",
     "search_name": "armadurasdoscouracas",
-    "summary": "Equipamento de Arquivos Secretos; categoria e detalhes ficam registrados na fonte indicada.",
+    "summary": "Proteção pesada amaldiçoada que aumenta a Defesa com o uso.",
     "requirements": {},
     "mechanics": {
       "item_family": "cursed",
@@ -2840,7 +2840,7 @@
     "entry_type": "trail_power",
     "name": "Durão",
     "search_name": "durao",
-    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "summary": "Aumenta seus pontos de vida.",
     "requirements": {
       "trail": "Durão",
       "stage": 2
@@ -2854,7 +2854,7 @@
     "entry_type": "trail_power",
     "name": "Pancada Forte",
     "search_name": "pancadaforte",
-    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "summary": "Permite gastar PE para melhorar ataques.",
     "requirements": {
       "trail": "Durão",
       "stage": 4
@@ -2868,7 +2868,7 @@
     "entry_type": "trail_power",
     "name": "Esperto",
     "search_name": "esperto",
-    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "summary": "Concede treinamento em uma perícia adicional.",
     "requirements": {
       "trail": "Esperto",
       "stage": 2
@@ -2882,7 +2882,7 @@
     "entry_type": "trail_power",
     "name": "Entendido",
     "search_name": "entendido",
-    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "summary": "Melhora o uso de duas perícias treinadas.",
     "requirements": {
       "trail": "Esperto",
       "stage": 4
@@ -2896,7 +2896,7 @@
     "entry_type": "trail_power",
     "name": "Esotérico",
     "search_name": "esoterico",
-    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "summary": "Permite sentir energias paranormais próximas.",
     "requirements": {
       "trail": "Esotérico",
       "stage": 2
@@ -2910,7 +2910,7 @@
     "entry_type": "trail_power",
     "name": "Iniciado",
     "search_name": "iniciado",
-    "summary": "Habilidade da trilha de Sobrevivente liberada no estágio indicado.",
+    "summary": "Concede um ritual de primeiro círculo.",
     "requirements": {
       "trail": "Esotérico",
       "stage": 4
@@ -3180,7 +3180,7 @@
     "entry_type": "general_power",
     "name": "Acrobático",
     "search_name": "acrobatico",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Facilita acrobacias e investidas em terreno difícil.",
     "requirements": {
       "text": "Agi 1"
     },
@@ -3193,7 +3193,7 @@
     "entry_type": "general_power",
     "name": "Ás do Volante",
     "search_name": "asdovolante",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora a pilotagem e ajuda a proteger veículos.",
     "requirements": {
       "text": "Agi 1"
     },
@@ -3206,7 +3206,7 @@
     "entry_type": "general_power",
     "name": "Atlético",
     "search_name": "atletico",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora Atletismo e aumenta o deslocamento.",
     "requirements": {
       "text": "For 1"
     },
@@ -3219,7 +3219,7 @@
     "entry_type": "general_power",
     "name": "Atraente",
     "search_name": "atraente",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora testes sociais contra quem se sente atraído por você.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3232,7 +3232,7 @@
     "entry_type": "general_power",
     "name": "Cicatrizes Reconfortantes",
     "search_name": "cicatrizesreconfortantes",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Permite converter dano mental de medo em perda de vida.",
     "requirements": {},
     "mechanics": {},
     "source_page": 43,
@@ -3243,7 +3243,7 @@
     "entry_type": "general_power",
     "name": "Dedos Ágeis",
     "search_name": "dedosageis",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora Crime e acelera ações dessa perícia.",
     "requirements": {
       "text": "Agi 1"
     },
@@ -3256,7 +3256,7 @@
     "entry_type": "general_power",
     "name": "Detector de Mentiras",
     "search_name": "detectordementiras",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora Intuição e dificulta mentiras contra você.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3269,7 +3269,7 @@
     "entry_type": "general_power",
     "name": "Especialista em Emergências",
     "search_name": "especialistaememergencias",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora Medicina e agiliza o uso de medicamentos.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3282,7 +3282,7 @@
     "entry_type": "general_power",
     "name": "Foco em Perícia",
     "search_name": "focoempericia",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora os testes de uma perícia escolhida.",
     "requirements": {
       "text": "treinado na perícia escolhida"
     },
@@ -3295,7 +3295,7 @@
     "entry_type": "general_power",
     "name": "Inventário Organizado",
     "search_name": "inventarioorganizado",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aumenta sua capacidade de carga.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3308,7 +3308,7 @@
     "entry_type": "general_power",
     "name": "Informado",
     "search_name": "informado",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora testes de conhecimento e investigação.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3321,7 +3321,7 @@
     "entry_type": "general_power",
     "name": "Interrogador",
     "search_name": "interrogador",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Usa a força para pressionar durante interrogatórios.",
     "requirements": {
       "text": "For 1"
     },
@@ -3334,7 +3334,7 @@
     "entry_type": "general_power",
     "name": "Investigador",
     "search_name": "investigador",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aprimora a busca e interpretação de pistas.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3347,7 +3347,7 @@
     "entry_type": "general_power",
     "name": "Mentiroso Nato",
     "search_name": "mentirosonato",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora sua capacidade de enganar.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3360,7 +3360,7 @@
     "entry_type": "general_power",
     "name": "Pai de Pet",
     "search_name": "paidepet",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Concede um companheiro animal.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3373,7 +3373,7 @@
     "entry_type": "general_power",
     "name": "Palavras de Devoção",
     "search_name": "palavrasdedevocao",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aprimora testes ligados à fé.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3386,7 +3386,7 @@
     "entry_type": "general_power",
     "name": "Parceiro",
     "search_name": "parceiro",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Permite contar com a ajuda de um aliado.",
     "requirements": {
       "text": "treinado em Diplomacia, NEX 30%"
     },
@@ -3399,7 +3399,7 @@
     "entry_type": "general_power",
     "name": "Pensamento Tático",
     "search_name": "pensamentotatico",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora decisões e ações táticas.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3412,7 +3412,7 @@
     "entry_type": "general_power",
     "name": "Personalidade Esotérica",
     "search_name": "personalidadeesoterica",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Usa conhecimento esotérico para influenciar pessoas.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3425,7 +3425,7 @@
     "entry_type": "general_power",
     "name": "Persuasivo",
     "search_name": "persuasivo",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora sua capacidade de convencer.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3438,7 +3438,7 @@
     "entry_type": "general_power",
     "name": "Pesquisador Científico",
     "search_name": "pesquisadorcientifico",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aprimora pesquisas e testes científicos.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3451,7 +3451,7 @@
     "entry_type": "general_power",
     "name": "Proativo",
     "search_name": "proativo",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora sua capacidade de agir rapidamente.",
     "requirements": {
       "text": "Agi 1"
     },
@@ -3464,7 +3464,7 @@
     "entry_type": "general_power",
     "name": "Provisões de Emergência",
     "search_name": "provisoesdeemergencia",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Permite encontrar suprimentos úteis em campo.",
     "requirements": {},
     "mechanics": {},
     "source_page": 45,
@@ -3475,7 +3475,7 @@
     "entry_type": "general_power",
     "name": "Racionalidade Inflexível",
     "search_name": "racionalidadeinflexivel",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Fortalece sua resistência mental pela lógica.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3488,7 +3488,7 @@
     "entry_type": "general_power",
     "name": "Rato de Computador",
     "search_name": "ratodecomputador",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aprimora o uso de Tecnologia.",
     "requirements": {
       "text": "Int 1"
     },
@@ -3501,7 +3501,7 @@
     "entry_type": "general_power",
     "name": "Resposta Rápida",
     "search_name": "respostarapida",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Ajuda a reagir rapidamente a ameaças.",
     "requirements": {
       "text": "Agi 1"
     },
@@ -3514,7 +3514,7 @@
     "entry_type": "general_power",
     "name": "Talentoso",
     "search_name": "talentoso",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aprimora perícias ligadas à sua Presença.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3527,7 +3527,7 @@
     "entry_type": "general_power",
     "name": "Teimosia Obstinada",
     "search_name": "teimosiaobstinada",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora a resistência ao insistir em uma ação.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3540,7 +3540,7 @@
     "entry_type": "general_power",
     "name": "Tenacidade",
     "search_name": "tenacidade",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Fortalece sua resistência física.",
     "requirements": {
       "text": "Vig 1"
     },
@@ -3553,7 +3553,7 @@
     "entry_type": "general_power",
     "name": "Sentidos Aguçados",
     "search_name": "sentidosagucados",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora a percepção do ambiente.",
     "requirements": {
       "text": "Pre 1"
     },
@@ -3566,7 +3566,7 @@
     "entry_type": "general_power",
     "name": "Sorrateiro",
     "search_name": "sorrateiro",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aprimora deslocamentos furtivos.",
     "requirements": {
       "text": "Agi 1"
     },
@@ -3579,7 +3579,7 @@
     "entry_type": "general_power",
     "name": "Vitalidade Reforçada",
     "search_name": "vitalidadereforcada",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Aumenta seus pontos de vida.",
     "requirements": {
       "text": "Vig 1"
     },
@@ -3592,7 +3592,7 @@
     "entry_type": "general_power",
     "name": "Vontade Inabalável",
     "search_name": "vontadeinabalavel",
-    "summary": "Poder geral do suplemento; consulte a fonte para o efeito completo.",
+    "summary": "Melhora sua resistência mental.",
     "requirements": {
       "text": "Pre 1"
     },

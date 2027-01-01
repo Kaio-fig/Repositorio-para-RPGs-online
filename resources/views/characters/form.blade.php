@@ -11,6 +11,8 @@
     $selectedRituals = array_map('intval', old('ritual_ids', $selectedRitualIds));
     $selectedSkills = array_map('intval', old('skill_ids', $selectedSkillIds));
     $selectedItems = array_map('intval', old('item_ids', $selectedItemIds));
+    $sourceLabel = fn ($source) => $source?->is_core ? 'Ordem Paranormal'
+        : (str_contains($source?->name ?? '', 'Sobrevivendo') ? 'Sobrevivendo ao Horror' : 'Arquivos Secretos');
     $powerLabels = [
         'class_power' => 'Poder de classe', 'trail_power' => 'Habilidade de trilha',
         'general_power' => 'Poder geral', 'paranormal_power' => 'Poder paranormal',
@@ -54,7 +56,7 @@
             @foreach ($sources as $source)
                 <label class="source-choice" data-source-check="{{ $source->id }}">
                     <input type="checkbox" name="enabled_source_ids[]" value="{{ $source->id }}" {{ in_array((int) $source->id, $selectedSources, true) ? 'checked' : '' }} {{ $source->is_core ? 'data-core-source' : '' }}>
-                    <span><strong>{{ $source->name }}</strong><small>{{ $source->edition }}{{ $source->is_core ? ' · obrigatório' : '' }}</small></span>
+                    <span><strong>{{ $sourceLabel($source) }}</strong></span>
                 </label>
             @endforeach
         </div>
@@ -88,7 +90,7 @@
                 <select name="class_entry_id" id="main-class" required>
                     <option value="">Escolha uma classe</option>
                     @foreach ($mainClasses as $entry)
-                        <option value="{{ $entry->id }}" data-class-name="{{ $entry->name }}" data-source-id="{{ $entry->rule_source_id }}" data-mechanics="{{ json_encode($entry->mechanics, JSON_HEX_APOS | JSON_HEX_QUOT) }}" {{ (int) old('class_entry_id', $mainClassId) === $entry->id ? 'selected' : '' }}>{{ $entry->name }} — {{ $entry->source?->name }}, p. {{ $entry->source_page }}</option>
+                        <option value="{{ $entry->id }}" data-class-name="{{ $entry->name }}" data-source-id="{{ $entry->rule_source_id }}" data-mechanics="{{ json_encode($entry->mechanics, JSON_HEX_APOS | JSON_HEX_QUOT) }}" {{ (int) old('class_entry_id', $mainClassId) === $entry->id ? 'selected' : '' }}>{{ $entry->name }}</option>
                     @endforeach
                 </select>
             </label>
@@ -96,7 +98,7 @@
                 <select name="trail_entry_id" id="main-trail">
                     <option value="">Escolha uma trilha</option>
                     @foreach ($trails as $entry)
-                        <option value="{{ $entry->id }}" data-class="{{ $entry->requirements['class'] ?? '' }}" data-source-id="{{ $entry->rule_source_id }}" {{ (int) old('trail_entry_id', $mainTrailId) === $entry->id ? 'selected' : '' }}>{{ $entry->name }} — {{ $entry->source?->name }}, p. {{ $entry->source_page }}</option>
+                        <option value="{{ $entry->id }}" data-class="{{ $entry->requirements['class'] ?? '' }}" data-source-id="{{ $entry->rule_source_id }}" {{ (int) old('trail_entry_id', $mainTrailId) === $entry->id ? 'selected' : '' }}>{{ $entry->name }}</option>
                     @endforeach
                 </select>
             </label>
@@ -111,7 +113,7 @@
                     <option value="">Escolha uma trilha suplementar</option>
                     @foreach ($trails as $entry)
                         @if (($entry->requirements['class'] ?? '') === 'Sobrevivente')
-                            <option value="{{ $entry->id }}" data-class="Sobrevivente" data-source-id="{{ $entry->rule_source_id }}" {{ (int) old('survivor_trail_entry_id', $survivorTrailId) === $entry->id ? 'selected' : '' }}>{{ $entry->name }} — {{ $entry->source?->name }}, p. {{ $entry->source_page }}</option>
+                            <option value="{{ $entry->id }}" data-class="Sobrevivente" data-source-id="{{ $entry->rule_source_id }}" {{ (int) old('survivor_trail_entry_id', $survivorTrailId) === $entry->id ? 'selected' : '' }}>{{ $entry->name }}</option>
                         @endif
                     @endforeach
                 </select>
@@ -120,7 +122,7 @@
                 <select name="origin_entry_id" required>
                     <option value="">Escolha uma origem</option>
                     @foreach ($origins as $entry)
-                        <option value="{{ $entry->id }}" data-source-id="{{ $entry->rule_source_id }}" {{ (int) old('origin_entry_id', $character?->origin_entry_id) === $entry->id ? 'selected' : '' }}>{{ $entry->name }} — {{ $entry->source?->name }}, p. {{ $entry->source_page }}</option>
+                        <option value="{{ $entry->id }}" data-source-id="{{ $entry->rule_source_id }}" {{ (int) old('origin_entry_id', $character?->origin_entry_id) === $entry->id ? 'selected' : '' }}>{{ $entry->name }}</option>
                     @endforeach
                 </select>
             </label>
@@ -155,7 +157,7 @@
                     @foreach ($powers->where('entry_type', $type) as $entry)
                         <label class="catalog-choice" data-source-id="{{ $entry->rule_source_id }}" data-choice-text="{{ mb_strtolower($entry->name.' '.$entry->source?->name) }}" data-requirements="{{ json_encode($entry->requirements ?? [], JSON_HEX_APOS | JSON_HEX_QUOT) }}">
                             <input type="checkbox" name="power_ids[]" value="{{ $entry->id }}" {{ in_array((int) $entry->id, $selectedPowers, true) ? 'checked' : '' }}>
-                            <span><strong>{{ $entry->name }}</strong><small>{{ $entry->source?->name }}, p. {{ $entry->source_page }}@if (!empty($entry->requirements['nex'])) · NEX {{ $entry->requirements['nex'] }}%@endif</small></span>
+                            <span><strong>{{ $entry->name }}</strong>@if ($entry->summary)<small class="choice-description">{{ $entry->summary }}</small>@endif</span>
                         </label>
                     @endforeach
                 </div>
@@ -171,7 +173,7 @@
                 @foreach ($rituals as $entry)
                     <label class="catalog-choice" data-source-id="{{ $entry->rule_source_id }}" data-choice-text="{{ mb_strtolower($entry->name.' '.$entry->source?->name) }}" data-requirements="{{ json_encode($entry->requirements ?? [], JSON_HEX_APOS | JSON_HEX_QUOT) }}">
                         <input type="checkbox" name="ritual_ids[]" value="{{ $entry->id }}" {{ in_array((int) $entry->id, $selectedRituals, true) ? 'checked' : '' }}>
-                        <span><strong>{{ $entry->name }}</strong><small>{{ $entry->mechanics['element'] ?? 'Elemento não informado' }} · {{ $entry->mechanics['circle'] ?? '?' }}º círculo · {{ $entry->source?->name }}, p. {{ $entry->source_page }}</small></span>
+                        <span><strong>{{ $entry->name }}</strong><small>{{ $entry->mechanics['element'] ?? 'Elemento não informado' }} · {{ $entry->mechanics['circle'] ?? '?' }}º círculo</small></span>
                     </label>
                 @endforeach
             </div>
@@ -200,11 +202,11 @@
                     });
                 @endphp
                 <details class="equipment-card" data-source-id="{{ $entry->rule_source_id ?? '' }}" @if ($entry->is_homebrew) data-homebrew="true" @endif data-choice-text="{{ mb_strtolower($entry->name.' '.$entry->source?->name) }}">
-                    <summary><label class="catalog-choice"><input type="checkbox" name="item_ids[]" value="{{ $entry->id }}" {{ in_array((int) $entry->id, $selectedItems, true) ? 'checked' : '' }}><span><strong>{{ $entry->name }}</strong><small>{{ $entry->is_homebrew ? 'Homebrew próprio' : $entry->source?->name.', p. '.$entry->source_page }} · {{ $entry->mechanics['item_type'] ?? 'item' }}</small></span></label></summary>
+                    <summary><label class="catalog-choice"><input type="checkbox" name="item_ids[]" value="{{ $entry->id }}" {{ in_array((int) $entry->id, $selectedItems, true) ? 'checked' : '' }}><span><strong>{{ $entry->name }}</strong>@if ($entry->summary)<small class="choice-description">{{ $entry->summary }}</small>@endif</span></label></summary>
                     @if ($compatibleMods->isNotEmpty())
                         <div class="modification-list"><strong>Modificações possíveis para este item</strong>
                             @foreach ($compatibleMods as $modification)
-                                <label data-source-id="{{ $modification->rule_source_id }}"><input type="checkbox" name="item_modifications[{{ $entry->id }}][]" value="{{ $modification->id }}" {{ in_array((int) $modification->id, array_map('intval', $itemModsSelected), true) ? 'checked' : '' }}><span>{{ $modification->name }} <small>({{ $modification->source?->name }}, p. {{ $modification->source_page }})</small></span></label>
+                                <label data-source-id="{{ $modification->rule_source_id }}"><input type="checkbox" name="item_modifications[{{ $entry->id }}][]" value="{{ $modification->id }}" {{ in_array((int) $modification->id, array_map('intval', $itemModsSelected), true) ? 'checked' : '' }}><span>{{ $modification->name }}</span></label>
                             @endforeach
                         </div>
                     @endif
