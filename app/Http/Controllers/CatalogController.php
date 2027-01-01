@@ -19,16 +19,17 @@ class CatalogController extends Controller
 
     public function index(Request $request): View
     {
-        $op = GameSystem::where('code', 'OP')->firstOrFail();
-        $sources = RuleSource::where('game_system_id', $op->id)->orderBy('name')->get();
+        $system = GameSystem::forCode($request->query('system', 'OP'));
+        $systems = GameSystem::whereIn('code', GameSystem::CODES)->orderBy('code')->get();
+        $sources = RuleSource::where('game_system_id', $system->id)->orderBy('name')->get();
         $filters = $request->validate([
             'q' => ['nullable', 'string', 'max:80'],
             'type' => ['nullable', Rule::in(self::TYPES)],
-            'source' => ['nullable', 'integer', Rule::exists('rule_sources', 'id')->where('game_system_id', $op->id)],
+            'source' => ['nullable', 'integer', Rule::exists('rule_sources', 'id')->where('game_system_id', $system->id)],
         ]);
 
         $entries = CatalogEntry::with('source')
-            ->where('game_system_id', $op->id)
+            ->where('game_system_id', $system->id)
             ->where(function ($query) {
                 $query->whereNull('owner_id')->orWhere('owner_id', auth()->id());
             })
@@ -44,6 +45,8 @@ class CatalogController extends Controller
             ->withQueryString();
 
         return view('catalog.index', [
+            'system' => $system,
+            'systems' => $systems,
             'entries' => $entries,
             'sources' => $sources,
             'types' => self::TYPES,

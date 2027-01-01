@@ -13,6 +13,16 @@ class RuleSource extends Model
         return ['is_core' => 'boolean'];
     }
 
+    public function getDisplayNameAttribute(): string
+    {
+        return match (true) {
+            str_starts_with($this->name, 'Ordem Paranormal') => 'Ordem Paranormal',
+            str_contains($this->name, 'Sobrevivendo') => 'Sobrevivendo ao Horror',
+            str_contains($this->name, 'Arquivos Secretos') => 'Arquivos Secretos',
+            default => $this->name,
+        };
+    }
+
     public function gameSystem()
     {
         return $this->belongsTo(GameSystem::class);

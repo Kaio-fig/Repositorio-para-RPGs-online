@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @php
-    $sourceLabel = fn ($source) => $source?->is_core ? 'Ordem Paranormal' : (str_contains($source?->name ?? '', 'Sobrevivendo') ? 'Sobrevivendo ao Horror' : 'Arquivos Secretos');
+    $sourceLabel = fn ($source) => $source?->display_name ?? 'Fonte';
     $labels = [
         'class' => 'Classes', 'origin' => 'Origens', 'trail' => 'Trilhas',
         'class_power' => 'Poderes de classe', 'trail_power' => 'Poderes de trilha',
@@ -11,12 +11,16 @@
     ];
 @endphp
 
+@section('system-code', $system->code)
+
 @section('title', 'Catálogo — Arca do Aventureiro')
 
 @section('content')
-<div class="page-heading"><div><p class="eyebrow">Ordem Paranormal</p><h1>Catálogo de regras</h1></div><a class="button" href="{{ route('characters.create') }}">Montar personagem</a></div>
+<div class="page-heading"><div><p class="eyebrow">{{ $system->name }}</p><h1>Catálogo de regras</h1></div><a class="button" href="{{ route('characters.create', ['system' => $system->code]) }}">Montar personagem</a></div>
 
+@include('partials.system-picker', ['destination' => 'catalog.index'])
 <form method="get" action="{{ route('catalog.index') }}" class="panel search-panel">
+    <input type="hidden" name="system" value="{{ $system->code }}">
     <label>Buscar nome<input type="search" name="q" value="{{ $filters['q'] ?? '' }}" maxlength="80" placeholder="Ex.: Combatente, ritual, trilha"></label>
     <label>Tipo<select name="type"><option value="">Todos os tipos</option>@foreach ($types as $type)<option value="{{ $type }}" {{ ($filters['type'] ?? '') === $type ? 'selected' : '' }}>{{ $labels[$type] ?? $type }}</option>@endforeach</select></label>
     <label>Fonte<select name="source"><option value="">Todos os livros</option>@foreach ($sources as $source)<option value="{{ $source->id }}" {{ (string) ($filters['source'] ?? '') === (string) $source->id ? 'selected' : '' }}>{{ $sourceLabel($source) }}</option>@endforeach</select></label>

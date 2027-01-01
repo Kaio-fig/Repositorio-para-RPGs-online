@@ -2,11 +2,11 @@
 
 namespace Tests\Unit;
 
-use App\Services\CharacterResourceCalculator;
+use App\Services\OrdemResourceCalculator;
 use InvalidArgumentException;
 use PHPUnit\Framework\TestCase;
 
-class CharacterResourceCalculatorTest extends TestCase
+class OrdemResourceCalculatorTest extends TestCase
 {
     private const COMBATANT = [
         'hp_initial' => 20,
@@ -21,7 +21,7 @@ class CharacterResourceCalculatorTest extends TestCase
 
     public function test_it_calculates_initial_and_advanced_pe_and_sanity(): void
     {
-        $calculator = new CharacterResourceCalculator();
+        $calculator = new OrdemResourceCalculator();
 
         self::assertSame(
             ['hp' => 21, 'pe' => 3, 'sanity' => 12],
@@ -37,13 +37,13 @@ class CharacterResourceCalculatorTest extends TestCase
     {
         self::assertSame(
             ['hp' => 26, 'pd' => 11],
-            (new CharacterResourceCalculator())->calculate(self::COMBATANT, 10, 1, 1, 'pd'),
+            (new OrdemResourceCalculator())->calculate(self::COMBATANT, 10, 1, 1, 'pd'),
         );
     }
 
     public function test_it_adds_supplementary_survivor_stages_without_a_second_initial_pool(): void
     {
-        $calculator = new CharacterResourceCalculator();
+        $calculator = new OrdemResourceCalculator();
 
         self::assertSame(
             ['hp' => 23, 'pe' => 4, 'sanity' => 14],
@@ -61,7 +61,7 @@ class CharacterResourceCalculatorTest extends TestCase
 
     public function test_it_applies_the_final_99_percent_advance(): void
     {
-        $values = (new CharacterResourceCalculator())->calculate(self::COMBATANT, 99, 1, 1, 'pe_sanidade');
+        $values = (new OrdemResourceCalculator())->calculate(self::COMBATANT, 99, 1, 1, 'pe_sanidade');
 
         self::assertSame(21 + 19 * 5, $values['hp']);
         self::assertSame(3 + 19 * 3, $values['pe']);
@@ -70,7 +70,7 @@ class CharacterResourceCalculatorTest extends TestCase
 
     public function test_it_rejects_invalid_nex(): void
     {
-        $calculator = new CharacterResourceCalculator();
+        $calculator = new OrdemResourceCalculator();
 
         $this->expectException(InvalidArgumentException::class);
         $calculator->calculate(self::COMBATANT, 7, 1, 1, 'pe_sanidade');
@@ -79,12 +79,12 @@ class CharacterResourceCalculatorTest extends TestCase
     public function test_it_rejects_more_than_five_survivor_stages(): void
     {
         $this->expectException(InvalidArgumentException::class);
-        (new CharacterResourceCalculator())->calculate(self::COMBATANT, 5, 1, 1, 'pd', 6);
+        (new OrdemResourceCalculator())->calculate(self::COMBATANT, 5, 1, 1, 'pd', 6);
     }
 
     public function test_it_rejects_an_unknown_resource_mode(): void
     {
         $this->expectException(InvalidArgumentException::class);
-        (new CharacterResourceCalculator())->calculate(self::COMBATANT, 5, 1, 1, 'unknown');
+        (new OrdemResourceCalculator())->calculate(self::COMBATANT, 5, 1, 1, 'unknown');
     }
 }

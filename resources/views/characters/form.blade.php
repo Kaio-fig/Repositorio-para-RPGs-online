@@ -11,8 +11,7 @@
     $selectedRituals = array_map('intval', old('ritual_ids', $selectedRitualIds));
     $selectedSkills = array_map('intval', old('skill_ids', $selectedSkillIds));
     $selectedItems = array_map('intval', old('item_ids', $selectedItemIds));
-    $sourceLabel = fn ($source) => $source?->is_core ? 'Ordem Paranormal'
-        : (str_contains($source?->name ?? '', 'Sobrevivendo') ? 'Sobrevivendo ao Horror' : 'Arquivos Secretos');
+    $sourceLabel = fn ($source) => $source?->display_name ?? 'Fonte';
     $powerLabels = [
         'class_power' => 'Poder de classe', 'trail_power' => 'Habilidade de trilha',
         'general_power' => 'Poder geral', 'paranormal_power' => 'Poder paranormal',
@@ -20,11 +19,13 @@
     ];
 @endphp
 
+@section('system-code', $system->code)
+
 @section('title', ($editing ? 'Editar ficha' : 'Nova ficha') . ' — Arca do Aventureiro')
 
 @section('content')
 <div class="page-heading">
-    <div><p class="eyebrow">Ordem Paranormal</p><h1>{{ $editing ? 'Editar ficha' : 'Nova ficha' }}</h1></div>
+    <div><p class="eyebrow">{{ $system->name }}</p><h1>{{ $editing ? 'Editar ficha' : 'Nova ficha' }}</h1></div>
 </div>
 
 @if ($errors->any())
@@ -33,6 +34,10 @@
 
 <form method="post" action="{{ $editing ? route('characters.update', $character) : route('characters.store') }}" class="builder-form">
     @csrf
+    <input type="hidden" name="system" value="{{ $system->code }}">
+    @unless ($editing)
+        @include('partials.system-picker', ['destination' => 'characters.create'])
+    @endunless
     @if ($editing) @method('PUT') @endif
     <div class="sheet-layout">
         <aside class="sheet-sidebar panel">
@@ -227,6 +232,32 @@
 <script>
 (() => {
     const form = document.querySelector('.builder-form');
+    let dirty = false;
+    form.addEventListener('input', () => { dirty = true; });
+    form.addEventListener('change', () => { dirty = true; });
+    form.querySelectorAll('[data-switch-system]').forEach(link => {
+        link.addEventListener('click', event => {
+            if (link.dataset.switchSystem === @json($system->code)) {
+                event.preventDefault();
+                return;
+            }
+            if (dirty && !window.confirm('Trocar de sistema descarta as escolhas específicas desta ficha. Continuar?')) {
+                event.preventDefault();
+                return;
+            }
+            try {
+                sessionStorage.setItem('arca-new-character-name', form.querySelector('[name="name"]').value);
+            } catch (_) {}
+        });
+    });
+    const nameField = form.querySelector('[name="name"]');
+    @unless ($editing)
+    try {
+        const draftName = sessionStorage.getItem('arca-new-character-name');
+        if (draftName !== null && !nameField.value) nameField.value = draftName;
+        sessionStorage.removeItem('arca-new-character-name');
+    } catch (_) {}
+    @endunless
     const tabs = [...form.querySelectorAll('[data-sheet-tab]')];
     const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
     function activateTab(index, focus = false) {

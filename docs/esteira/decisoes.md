@@ -48,3 +48,13 @@ Use os livros para compreender e implementar regras em histórias futuras, sem t
 **Decisão:** incluir o Designer após o Arquiteto no planejamento e na conferência visual do PR quando houver impacto na interface.
 
 **Consequências:** o parecer e os critérios visuais ficam na issue e as observações de revisão ficam no PR. O Desenvolvedor aplica os ajustes, preservando funcionalidades. Histórias sem impacto visual registram uma frase. O quadro e as ferramentas permanecem os mesmos.
+
+## 2027-01-01 — Seleção e isolamento de sistemas
+
+**Contexto:** a issue #7 separa o acesso a Ordem e Tormenta20 antes da implementação da ficha T20.
+
+**Opções consideradas:** bancos e aplicações separados ou catálogo comum com regras específicas por sistema.
+
+**Decisão:** manter Laravel e o banco existentes, usando GameSystem, RuleSource e CatalogEntry para identificar o sistema. A seleção e as consultas comuns usam o código do sistema; as regras de Ordem continuam específicas. A ficha T20 será implementada na história #8.
+
+**Consequências:** entradas e fontes são filtradas por sistema e fichas existentes mantêm seus dados. A interface identifica o sistema por nome e cor.
