@@ -50,12 +50,12 @@ class GameSystemSelectionTest extends TestCase
     {
         $this->seed(GameCatalogSeeder::class);
         $this->actingAs(User::factory()->create());
-        $this->get(route('characters.create', ['system' => 'OP']))->assertOk()->assertSee('NEX');
+        $this->get(route('characters.create', ['system' => 'OP']))->assertOk()->assertSee('NEX')->assertSee('data-catalog-picker="Rituais"', false)->assertSee('data-catalog-picker="Equipamento"', false);
         $this->get(route('characters.create', ['system' => 'T20']))
-            ->assertOk()->assertSee('Ficha em preparação')->assertDontSee('name="nex"', false);
+            ->assertOk()->assertSee('Nova ficha')->assertSee('data-catalog-picker="Magias conhecidas"', false)->assertSee('data-catalog-picker="Equipamento"', false)->assertSee('name="level"', false)->assertDontSee('name="nex"', false);
         $this->get(route('characters.create', ['system' => 'INVALID']))->assertNotFound();
         $this->get(route('catalog.index', ['system' => 'INVALID']))->assertNotFound();
-        $this->post(route('characters.store'), ['system' => 'T20'])->assertSessionHasErrors('system');
+        $this->post(route('characters.store'), ['system' => 'T20'])->assertSessionHasErrors('name');
         $this->assertDatabaseCount('characters', 0);
     }
 }

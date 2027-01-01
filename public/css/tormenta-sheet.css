@@ -1,0 +1,49 @@
+.t20-sheet .t20-sidebar, .t20-show .panel { border-color: #aa6c55; }
+.t20-sheet .t20-sidebar label, .t20-sheet .form-grid label, .t20-attributes label { display: grid; gap: .45rem; }
+.t20-sheet input:not([type=checkbox]), .t20-sheet select { width: 100%; min-width: 0; padding: .7rem; border: 1px solid #885343; border-radius: .55rem; background: #25171c; color: #fff0df; font: inherit; }
+.t20-resources, .t20-attributes, .t20-options { display: grid; gap: .65rem; }
+.t20-resources { grid-template-columns: repeat(2, minmax(0,1fr)); margin: 1.2rem 0; }
+.t20-resources > div, .t20-show .t20-attributes > div { display: grid; gap: .2rem; padding: .8rem; border: 1px solid #9f5c47; border-radius: .65rem; background: #3d2428; }
+.t20-resources > div:first-child { background: #482127; border-color: #b26054; }
+.t20-resources strong { font-family: Georgia, serif; font-size: clamp(1.4rem, 3vw, 2rem); color: #ffdcad; }
+.t20-resources small, .t20-choice small { color: #d9b8a6; }
+.t20-attributes { grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); }
+.t20-options { grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); }
+.t20-choice { display: flex; align-items: center; gap: .55rem; padding: .65rem; border: 1px solid #825244; border-radius: .55rem; cursor: pointer; }
+.t20-choice:has(input:checked) { border-color: #e1a46a; background: #50302b; }
+.t20-choice input { accent-color: #db9d65; flex: none; }
+.t20-sheet fieldset { border: 1px solid #825244; border-radius: .6rem; margin: 1rem 0 0; }
+.t20-group summary { cursor: pointer; font-family: Georgia, serif; font-size: 1.3rem; color: #f3cb9b; }
+.t20-group[hidden], .t20-choice[hidden], #t20-human[hidden], #t20-path-label[hidden] { display: none !important; }
+.t20-show { display: grid; gap: 1rem; }
+@media(max-width: 540px) { .t20-options { grid-template-columns: 1fr; } }
+
+/* Superfícies e controles da ficha de Tormenta20. */
+.builder-form.t20-sheet {
+    --ink: #faeadb;
+    --muted: #d4bdb0;
+    --line: #825849;
+    --accent: #e3a36d;
+    --accent-deep: #ffdbad;
+    --wash: #48292b;
+    --paper: #302027;
+    color-scheme: dark;
+}
+.builder-form.t20-sheet .panel { background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+.builder-form.t20-sheet .form-grid label, .builder-form.t20-sheet .muted { color: var(--muted); }
+.builder-form.t20-sheet .form-grid input, .builder-form.t20-sheet .form-grid select,
+.builder-form.t20-sheet .t20-sidebar input, .builder-form.t20-sheet .t20-attributes input {
+    background: #25171c; color: var(--ink); border: 1px solid var(--line);
+}
+.builder-form.t20-sheet .t20-choice { color: var(--ink); }
+.builder-form.t20-sheet .t20-choice:has(input:checked) { background: var(--wash); }
+.builder-form.t20-sheet input[type=checkbox] { background: #25171c; border-color: #c79073; }
+.builder-form.t20-sheet input[type=checkbox]:checked { background: #a75d3d; border-color: #f0bb83; }
+.builder-form.t20-sheet .button { color: #291b18; }
+.builder-form.t20-sheet .t20-group summary { color: var(--accent-deep); }
+.builder-form.t20-sheet .t20-choice .power-summary { display: none; font-size: .78rem; line-height: 1.4; }
+.builder-form.t20-sheet .t20-choice:has(input:checked) .power-summary { display: block; }
+@media(max-width: 760px) {
+    .builder-form.t20-sheet .t20-sidebar { display: block; }
+    .builder-form.t20-sheet .sheet-sidebar { position: static; }
+}

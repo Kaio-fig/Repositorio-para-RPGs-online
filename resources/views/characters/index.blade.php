@@ -12,7 +12,7 @@
 @else
     <div class="card-grid">
         @foreach ($characters as $character)
-            <article class="panel character-card"><p class="eyebrow">{{ $character->gameSystem?->name }}</p><h2>{{ $character->name }}</h2><p>NEX {{ $character->nex }}%</p><a class="text-link" href="{{ route('characters.show', $character) }}">Abrir ficha →</a></article>
+            <article class="panel character-card"><p class="eyebrow">{{ $character->gameSystem?->name }}</p><h2>{{ $character->name }}</h2><p>{{ $character->gameSystem?->code === 'T20' ? 'Nível '.($character->tormentaDetails?->level ?? '—') : 'NEX '.$character->nex.'%' }}</p><a class="text-link" href="{{ route('characters.show', $character) }}">Abrir ficha →</a></article>
         @endforeach
     </div>
 @endif

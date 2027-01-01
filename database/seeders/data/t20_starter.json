@@ -1,0 +1,1246 @@
+[
+  {
+    "entry_type": "race",
+    "name": "Humano",
+    "source_page": 19,
+    "summary": "Distribua três bônus de atributo e escolha benefícios versáteis.",
+    "mechanics": {
+      "flexible_bonuses": 3,
+      "bonuses": {},
+      "benefits": 2,
+      "max_power_benefits": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "race",
+    "name": "Elfo",
+    "source_page": 22,
+    "summary": "Recebe mana adicional por nível e sentidos aguçados.",
+    "mechanics": {
+      "bonuses": {
+        "intelligence": 2,
+        "dexterity": 1,
+        "constitution": -1
+      },
+      "mana_per_level": 1,
+      "skill_bonus": {
+        "Misticismo": 2,
+        "Percepção": 2
+      }
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Guerreiro",
+    "source_page": 65,
+    "summary": "Combatente especializado em armas e ataques.",
+    "mechanics": {
+      "hp_initial": 20,
+      "hp_per_level": 5,
+      "mana_per_level": 3,
+      "skill_groups": [
+        [
+          "Luta",
+          "Pontaria"
+        ],
+        [
+          "Fortitude"
+        ]
+      ],
+      "skill_pool": [
+        "Adestramento",
+        "Atletismo",
+        "Cavalgar",
+        "Guerra",
+        "Iniciativa",
+        "Intimidação",
+        "Luta",
+        "Ofício",
+        "Percepção",
+        "Pontaria",
+        "Reflexos"
+      ],
+      "skill_count": 2
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Arcanista",
+    "source_page": 37,
+    "summary": "Conjurador arcano. A ficha inicial oferece o caminho do Mago.",
+    "mechanics": {
+      "hp_initial": 8,
+      "hp_per_level": 2,
+      "mana_per_level": 6,
+      "casting": "mago",
+      "skill_groups": [
+        [
+          "Misticismo"
+        ],
+        [
+          "Vontade"
+        ]
+      ],
+      "skill_pool": [
+        "Conhecimento",
+        "Diplomacia",
+        "Enganação",
+        "Guerra",
+        "Iniciativa",
+        "Intimidação",
+        "Intuição",
+        "Investigação",
+        "Nobreza",
+        "Ofício",
+        "Percepção"
+      ],
+      "skill_count": 2
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "origin",
+    "name": "Estudioso",
+    "source_page": 90,
+    "summary": "Escolha dois benefícios entre as perícias e poderes da origem.",
+    "mechanics": {
+      "benefits": [
+        "Conhecimento",
+        "Guerra",
+        "Misticismo",
+        "Aparência Inofensiva",
+        "Palpite Fundamentado"
+      ]
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "origin",
+    "name": "Soldado",
+    "source_page": 94,
+    "summary": "Escolha dois benefícios entre as perícias e poderes da origem.",
+    "mechanics": {
+      "benefits": [
+        "Fortitude",
+        "Guerra",
+        "Luta",
+        "Pontaria",
+        "Influência Militar"
+      ]
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Acrobacia",
+    "source_page": 115,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Adestramento",
+    "source_page": 115,
+    "summary": null,
+    "mechanics": {
+      "attribute": "charisma"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Atletismo",
+    "source_page": 116,
+    "summary": null,
+    "mechanics": {
+      "attribute": "strength"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Atuação",
+    "source_page": 116,
+    "summary": null,
+    "mechanics": {
+      "attribute": "charisma"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Cavalgar",
+    "source_page": 116,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Conhecimento",
+    "source_page": 117,
+    "summary": null,
+    "mechanics": {
+      "attribute": "intelligence"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Cura",
+    "source_page": 117,
+    "summary": null,
+    "mechanics": {
+      "attribute": "wisdom"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Diplomacia",
+    "source_page": 118,
+    "summary": null,
+    "mechanics": {
+      "attribute": "charisma"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Enganação",
+    "source_page": 118,
+    "summary": null,
+    "mechanics": {
+      "attribute": "charisma"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Fortitude",
+    "source_page": 119,
+    "summary": null,
+    "mechanics": {
+      "attribute": "constitution"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Furtividade",
+    "source_page": 119,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Guerra",
+    "source_page": 119,
+    "summary": null,
+    "mechanics": {
+      "attribute": "intelligence"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Iniciativa",
+    "source_page": 119,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Intimidação",
+    "source_page": 120,
+    "summary": null,
+    "mechanics": {
+      "attribute": "charisma"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Intuição",
+    "source_page": 120,
+    "summary": null,
+    "mechanics": {
+      "attribute": "wisdom"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Investigação",
+    "source_page": 120,
+    "summary": null,
+    "mechanics": {
+      "attribute": "intelligence"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Jogatina",
+    "source_page": 120,
+    "summary": null,
+    "mechanics": {
+      "attribute": "charisma"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Ladinagem",
+    "source_page": 120,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Luta",
+    "source_page": 121,
+    "summary": null,
+    "mechanics": {
+      "attribute": "strength"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Misticismo",
+    "source_page": 121,
+    "summary": null,
+    "mechanics": {
+      "attribute": "intelligence"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Nobreza",
+    "source_page": 121,
+    "summary": null,
+    "mechanics": {
+      "attribute": "intelligence"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Ofício",
+    "source_page": 121,
+    "summary": null,
+    "mechanics": {
+      "attribute": "intelligence"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Percepção",
+    "source_page": 122,
+    "summary": null,
+    "mechanics": {
+      "attribute": "wisdom"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Pilotagem",
+    "source_page": 122,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Pontaria",
+    "source_page": 122,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Reflexos",
+    "source_page": 122,
+    "summary": null,
+    "mechanics": {
+      "attribute": "dexterity"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Religião",
+    "source_page": 122,
+    "summary": null,
+    "mechanics": {
+      "attribute": "wisdom"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Sobrevivência",
+    "source_page": 123,
+    "summary": null,
+    "mechanics": {
+      "attribute": "wisdom"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "skill",
+    "name": "Vontade",
+    "source_page": 123,
+    "summary": null,
+    "mechanics": {
+      "attribute": "wisdom"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ataque Poderoso",
+    "source_page": 124,
+    "summary": "Aceita uma penalidade no ataque corpo a corpo para aumentar o dano.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Reflexos de Combate",
+    "source_page": 129,
+    "summary": "Concede uma ação de movimento extra no primeiro turno do combate.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Vitalidade",
+    "source_page": 129,
+    "summary": "Aumenta os PV por nível e melhora testes de Fortitude.",
+    "mechanics": {
+      "hp_per_level": 1
+    },
+    "requirements": {
+      "attribute": "constitution",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Vontade de Ferro",
+    "source_page": 131,
+    "summary": "Aumenta os PM a cada dois níveis e melhora testes de Vontade.",
+    "mechanics": {
+      "mana_per_two_levels": 1
+    },
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Aparência Inofensiva",
+    "source_page": 130,
+    "summary": "Pode fazer a primeira criatura inteligente que o atacar perder a ação.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Palpite Fundamentado",
+    "source_page": 90,
+    "summary": "Gasta PM para usar Conhecimento no lugar de certas perícias.",
+    "mechanics": {},
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estoico",
+    "source_page": 94,
+    "summary": "Melhora as condições de descanso.",
+    "mechanics": {},
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Influência Militar",
+    "source_page": 94,
+    "summary": "Facilita conseguir hospedagem e informações em bases militares.",
+    "mechanics": {},
+    "requirements": {}
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ambidestria",
+    "source_page": 65,
+    "summary": "Permite combater com duas armas, com penalidade nos ataques.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 2,
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arqueiro",
+    "source_page": 65,
+    "summary": "Adiciona Sabedoria ao dano de ataques à distância dentro do limite de nível.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1,
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arcano de Batalha",
+    "source_page": 38,
+    "summary": "Adiciona Inteligência ao dano de magias arcanas.",
+    "mechanics": {},
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "spell",
+    "name": "Adaga Mental",
+    "source_page": 178,
+    "summary": "Projeta uma adaga de energia mental.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Alarme",
+    "source_page": 178,
+    "summary": "Avisa quando uma área protegida é invadida.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Amedrontar",
+    "source_page": 179,
+    "summary": "Provoca medo no alvo.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Área Escorregadia",
+    "source_page": 180,
+    "summary": "Torna uma área escorregadia.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Armadura Arcana",
+    "source_page": 181,
+    "summary": "Cria proteção mágica que aumenta a Defesa.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Concentração de Combate",
+    "source_page": 185,
+    "summary": "Permite rolar novamente um teste de ataque.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Conjurar Monstro",
+    "source_page": 185,
+    "summary": "Invoca uma criatura para ajudar no combate.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Criar Ilusão",
+    "source_page": 189,
+    "summary": "Cria uma ilusão visual ou sonora.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Disfarce Ilusório",
+    "source_page": 191,
+    "summary": "Altera a aparência do alvo por ilusão.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Enfeitiçar",
+    "source_page": 191,
+    "summary": "Encanta uma criatura para torná-la amistosa.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Explosão de Chamas",
+    "source_page": 193,
+    "summary": "Produz uma explosão de fogo.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Imagem Espelhada",
+    "source_page": 195,
+    "summary": "Cria duplicatas ilusórias que dificultam ataques.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Leque Cromático",
+    "source_page": 196,
+    "summary": "Um cone de cores afeta criaturas na área.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Primor Atlético",
+    "source_page": 201,
+    "summary": "Melhora deslocamento e testes atléticos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Queda Suave",
+    "source_page": 202,
+    "summary": "Reduz a velocidade de uma queda.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Raio do Enfraquecimento",
+    "source_page": 202,
+    "summary": "Enfraquece a criatura atingida.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Seta Infalível de Talude",
+    "source_page": 206,
+    "summary": "Dispara projéteis mágicos que atingem o alvo.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Sono",
+    "source_page": 207,
+    "summary": "Faz criaturas na área adormecerem.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Teia",
+    "source_page": 208,
+    "summary": "Cria fios pegajosos que prendem criaturas.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Toque Chocante",
+    "source_page": 209,
+    "summary": "Causa dano elétrico com um toque.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Tranca Arcana",
+    "source_page": 209,
+    "summary": "Protege magicamente um objeto que pode ser fechado.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Vitalidade Fantasma",
+    "source_page": 211,
+    "summary": "Concede pontos de vida temporários.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Alterar Tamanho",
+    "source_page": 179,
+    "summary": "Altera o tamanho de uma criatura.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Bola de Fogo",
+    "source_page": 182,
+    "summary": "Explode em fogo numa área.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Campo de Força",
+    "source_page": 183,
+    "summary": "Cria uma proteção que absorve dano.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Invisibilidade",
+    "source_page": 195,
+    "summary": "Torna o alvo invisível.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Velocidade",
+    "source_page": 210,
+    "summary": "Acelera o alvo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Teletransporte",
+    "source_page": 208,
+    "summary": "Transporta o alvo a outro lugar.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Voo",
+    "source_page": 211,
+    "summary": "Permite ao alvo voar.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Campo Antimagia",
+    "source_page": 183,
+    "summary": "Suprime efeitos mágicos numa área.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Desintegrar",
+    "source_page": 190,
+    "summary": "Desintegra o alvo atingido pela magia.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Chuva de Meteoros",
+    "source_page": 183,
+    "summary": "Invoca meteoros sobre uma área.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Desejo",
+    "source_page": 190,
+    "summary": "Permite alterar a realidade dentro dos limites da magia.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Adaga",
+    "source_page": 146,
+    "summary": "Arma leve de lâmina curta.",
+    "mechanics": {
+      "item_type": "equipment"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada Curta",
+    "source_page": 148,
+    "summary": "Espada leve de lâmina curta.",
+    "mechanics": {
+      "item_type": "equipment"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada Longa",
+    "source_page": 148,
+    "summary": "Espada de dois gumes.",
+    "mechanics": {
+      "item_type": "equipment"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arco Curto",
+    "source_page": 146,
+    "summary": "Arma de disparo de curto porte.",
+    "mechanics": {
+      "item_type": "equipment"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Couro",
+    "source_page": 154,
+    "summary": "Proteção leve feita de couro.",
+    "mechanics": {
+      "item_type": "equipment"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo Leve",
+    "source_page": 154,
+    "summary": "Escudo de proteção leve.",
+    "mechanics": {
+      "item_type": "equipment"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Acuidade com Arma",
+    "source_page": 124,
+    "summary": "Permite usar Destreza com armas leves ou de arremesso.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Combate Defensivo",
+    "source_page": 125,
+    "summary": "Troca precisão por Defesa ao atacar.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Empunhadura Poderosa",
+    "source_page": 125,
+    "summary": "Reduz a penalidade de usar armas maiores.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 3
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Esquiva",
+    "source_page": 125,
+    "summary": "Melhora a Defesa e os testes de Reflexos.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Arremesso",
+    "source_page": 125,
+    "summary": "Facilita sacar armas de arremesso e aumenta seu dano.",
+    "mechanics": {},
+    "requirements": {
+      "trained": "Pontaria"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Disparo",
+    "source_page": 125,
+    "summary": "Adiciona Destreza ao dano de armas de disparo.",
+    "mechanics": {},
+    "requirements": {
+      "trained": "Pontaria"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Arma Longa",
+    "source_page": 125,
+    "summary": "Melhora ataques com armas alongadas e permite atingir alvos adjacentes.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 1,
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Duas Armas",
+    "source_page": 125,
+    "summary": "Permite atacar com duas armas, com penalidade.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 2,
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Duas Mãos",
+    "source_page": 128,
+    "summary": "Aumenta o dano de certas armas usadas com duas mãos.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 2,
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Uma Arma",
+    "source_page": 128,
+    "summary": "Melhora a Defesa e os ataques com uma mão livre.",
+    "mechanics": {},
+    "requirements": {
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo Desarmado",
+    "source_page": 128,
+    "summary": "Aumenta o dano dos ataques desarmados.",
+    "mechanics": {},
+    "requirements": {
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Finta Aprimorada",
+    "source_page": 128,
+    "summary": "Melhora a finta e permite realizá-la como movimento.",
+    "mechanics": {},
+    "requirements": {
+      "trained": "Enganação"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ginete",
+    "source_page": 128,
+    "summary": "Facilita cavalgar e agir montado.",
+    "mechanics": {},
+    "requirements": {
+      "trained": "Cavalgar"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Presença Aterradora",
+    "source_page": 128,
+    "summary": "Permite assustar vários inimigos com gasto de PM.",
+    "mechanics": {},
+    "requirements": {
+      "trained": "Intimidação"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Atlético",
+    "source_page": 130,
+    "summary": "Melhora Atletismo e aumenta o deslocamento.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 2
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Atraente",
+    "source_page": 130,
+    "summary": "Melhora perícias sociais contra criaturas atraídas por você.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Comandar",
+    "source_page": 130,
+    "summary": "Gasta PM para melhorar os testes de perícia dos aliados.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Costas Largas",
+    "source_page": 130,
+    "summary": "Aumenta a capacidade de carga e de itens vestidos.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "constitution",
+      "minimum": 1,
+      "also_attribute": "strength",
+      "also_minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Inventário Organizado",
+    "source_page": 130,
+    "summary": "Melhora a capacidade de carga e reduz o espaço de itens pequenos.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Investigador",
+    "source_page": 130,
+    "summary": "Melhora Investigação e permite somar Inteligência à Intuição.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Lobo Solitário",
+    "source_page": 130,
+    "summary": "Melhora testes e Defesa quando está sem aliados próximos.",
+    "mechanics": {},
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Medicina",
+    "source_page": 130,
+    "summary": "Permite recuperar PV de uma criatura com um teste de Cura.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1,
+      "trained": "Cura"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Sentidos Aguçados",
+    "source_page": 130,
+    "summary": "Melhora a percepção e reduz os efeitos de inimigos ocultos.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1,
+      "trained": "Percepção"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Sortudo",
+    "source_page": 131,
+    "summary": "Gasta PM para repetir um teste.",
+    "mechanics": {},
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Surto Heroico",
+    "source_page": 131,
+    "summary": "Gasta PM para realizar uma ação adicional.",
+    "mechanics": {},
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Torcida",
+    "source_page": 131,
+    "summary": "Melhora testes e Defesa quando há torcida a seu favor.",
+    "mechanics": {},
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  }
+]

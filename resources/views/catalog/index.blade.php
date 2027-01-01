@@ -3,7 +3,7 @@
 @php
     $sourceLabel = fn ($source) => $source?->display_name ?? 'Fonte';
     $labels = [
-        'class' => 'Classes', 'origin' => 'Origens', 'trail' => 'Trilhas',
+        'race' => 'Raças', 'spell' => 'Magias', 'class' => 'Classes', 'origin' => 'Origens', 'trail' => 'Trilhas',
         'class_power' => 'Poderes de classe', 'trail_power' => 'Poderes de trilha',
         'general_power' => 'Poderes gerais', 'paranormal_power' => 'Poderes paranormais',
         'sacrifice_power' => 'Poderes especiais', 'ritual' => 'Rituais',
