@@ -18,7 +18,7 @@ class CharacterController extends Controller
     public function index(): View
     {
         return view('characters.index', [
-            'characters' => auth()->user()->characters()->with(['gameSystem', 'classProgressions.classEntry', 'classProgressions.trailEntry'])->latest()->get(),
+            'characters' => auth()->user()->characters()->with(['gameSystem', 'tormentaDetails', 'classProgressions.classEntry', 'classProgressions.trailEntry'])->latest()->get(),
         ]);
     }
 
@@ -27,8 +27,8 @@ class CharacterController extends Controller
         $system = GameSystem::forCode($request->query('system', 'OP'));
         $systems = GameSystem::whereIn('code', GameSystem::CODES)->orderBy('code')->get();
 
-        if ($system->code !== 'OP') {
-            return view('characters.system-pending', compact('system', 'systems'));
+        if ($system->code === 'T20') {
+            return app(TormentaCharacterController::class)->create();
         }
 
         return view('characters.form', $this->formData() + compact('system', 'systems'));
@@ -36,6 +36,9 @@ class CharacterController extends Controller
 
     public function store(Request $request, OrdemResourceCalculator $calculator, OrdemCharacterValidator $validator): RedirectResponse
     {
+        if ($request->input('system') === 'T20') {
+            return app(TormentaCharacterController::class)->store($request, app(\App\Services\TormentaCharacterValidator::class), app(\App\Services\TormentaResourceCalculator::class));
+        }
         [$data, $op, $entries, $sources, $mainClass, $mainTrail, $origin, $powers, $rituals, $items, $itemModifications, $survivorTrail] =
             $validator->validate($request);
 
@@ -124,6 +127,9 @@ class CharacterController extends Controller
             'gameSystem', 'origin.source', 'classProgressions.classEntry.source',
             'classProgressions.trailEntry.source', 'powers.source', 'rituals.source', 'items.entry.source',
         ])->findOrFail($characterId);
+        if ($character->gameSystem?->code === 'T20') {
+            return app(TormentaCharacterController::class)->show($characterId, app(\App\Services\TormentaResourceCalculator::class));
+        }
         $mainClass = $character->classProgressions->firstWhere('role', 'main')?->classEntry;
         $stages = (int) ($character->classProgressions->firstWhere('role', 'supplemental')?->stage_count ?? 0);
         $maxima = $mainClass
@@ -141,6 +147,9 @@ class CharacterController extends Controller
         ])->findOrFail($characterId);
 
         $system = $character->gameSystem;
+        if ($system?->code === 'T20') {
+            return app(TormentaCharacterController::class)->edit($characterId);
+        }
         abort_unless($system?->code === 'OP', 404);
 
         return view('characters.form', $this->formData($character) + [
@@ -152,6 +161,9 @@ class CharacterController extends Controller
     public function update(Request $request, int $characterId, OrdemResourceCalculator $calculator, OrdemCharacterValidator $validator): RedirectResponse
     {
         $character = auth()->user()->characters()->with(['classProgressions', 'gameSystem'])->findOrFail($characterId);
+        if ($character->gameSystem?->code === 'T20') {
+            return app(TormentaCharacterController::class)->update($request, $characterId, app(\App\Services\TormentaCharacterValidator::class), app(\App\Services\TormentaResourceCalculator::class));
+        }
         abort_unless($character->gameSystem?->code === 'OP', 404);
         [$data, $op, $entries, $sources, $mainClass, $mainTrail, $origin, $powers, $rituals, $items, $itemModifications, $survivorTrail] =
             $validator->validate($request);

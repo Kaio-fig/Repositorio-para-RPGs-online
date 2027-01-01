@@ -57,6 +57,17 @@ class Character extends Model
             ->withPivot(['game_system_id', 'selection_type']);
     }
 
+    public function tormentaDetails()
+    {
+        return $this->hasOne(CharacterTormentaDetail::class);
+    }
+
+    public function spells()
+    {
+        return $this->belongsToMany(CatalogEntry::class, 'character_spells', 'character_id', 'entry_id')
+            ->withPivot('game_system_id');
+    }
+
     public function rituals()
     {
         return $this->belongsToMany(CatalogEntry::class, 'character_rituals', 'character_id', 'entry_id')

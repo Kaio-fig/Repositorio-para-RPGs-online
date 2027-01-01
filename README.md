@@ -4,9 +4,9 @@ Repositório para RPGs de mesa desenvolvido como Trabalho de Conclusão de Curso
 
 ## Como o projeto está organizado
 
-O repositório mantém a aplicação PHP antiga em `templates/`, `conection/` e `static/`, além do dump `arca_do_aventureiro.sql`. A refatoração Laravel está sendo construída na raiz, com `app/`, `routes/`, `resources/` e `database/`; a ficha de Ordem Paranormal está disponível e a seleção de sistemas prepara a ficha de Tormenta20. As áreas antigas e o dump são preservados enquanto a migração acontece.
+O repositório mantém a aplicação PHP antiga em `templates/`, `conection/` e `static/`, além do dump `arca_do_aventureiro.sql`. A refatoração Laravel está sendo construída na raiz, com `app/`, `routes/`, `resources/` e `database/`; a ficha de Ordem Paranormal está disponível e a seleção de sistemas também abre a ficha de Tormenta20. As áreas antigas e o dump são preservados enquanto a migração acontece.
 
-O novo catálogo de regras fica no banco em `catalog_entries`, separado por sistema e fonte; itens próprios ficam identificados pelo dono. As fichas guardam classes e trilhas em `character_classes`, com uma classe principal e uma classe Sobrevivente suplementar opcional. O cálculo usa os dados da classe principal e soma os ganhos aprovados dos estágios suplementares, sem misturar opções de T20. O catálogo permite selecionar o sistema; a ficha T20 será implementada na história #8.
+O novo catálogo de regras fica no banco em `catalog_entries`, separado por sistema e fonte; itens próprios ficam identificados pelo dono. As fichas guardam classes e trilhas em `character_classes`, com uma classe principal e uma classe Sobrevivente suplementar opcional. O cálculo usa os dados da classe principal e soma os ganhos aprovados dos estágios suplementares, sem misturar opções de T20. O catálogo permite selecionar o sistema. A ficha T20 usa nível de 1 a 20, atributos, raça, classe, origem, perícias, poderes, magias e itens. PV e PM são calculados pelas regras específicas de T20, sem reutilizar NEX.
 
 As decisões de estrutura e as regras próprias da Arca estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md). Os livros locais indicados para consulta são referências das regras, não arquivos do projeto. Os dois livros-base são *Ordem Paranormal RPG — Livro de Regras v1.2* e *Tormenta20 — Livro Básico: Jogo do Ano*. *Arquivos Secretos*, *Sobrevivendo ao Horror v1.2*, *Heróis de Arton* e *Ameaças de Arton* são suplementos. Não copie os PDFs ou blocos extensos de regras para este repositório.
 
@@ -40,3 +40,11 @@ Os papéis, as regras e os comandos da esteira estão em [`AGENTS.md`](AGENTS.md
 ## Avaliação visual na esteira
 
 Após o Arquiteto, o Designer avalia a experiência de uso e a identidade visual. O parecer fica na issue. Quando a interface muda, o Designer confere o resultado no PR e registra observações. O Desenvolvedor aplica os ajustes preservando as funcionalidades existentes.
+
+## Ficha inicial de Tormenta20
+
+Em Personagens, escolha Criar ficha e selecione Tormenta20. Distribua os atributos, escolha as opções de raça, classe e origem e preencha as escolhas indicadas. A prévia de PV e PM é recalculada no servidor ao salvar. A edição preserva os recursos atuais até o máximo novo.
+
+O catálogo inicial usa Humano, Elfo, Guerreiro, Arcanista pelo caminho do Mago, Estudioso e Soldado, além de uma seleção de poderes, magias arcanas e equipamentos. As histórias seguintes ampliam o catálogo. As páginas de referência são as páginas impressas de *Tormenta20 — Livro Básico: Jogo do Ano*, registradas em cada entrada. A ficha não implementa ainda outros caminhos de Arcanista, classes, divindades ou as regras integrais dos suplementos.
+
+Em uma instalação existente, faça backup do banco e execute `php artisan migrate` e `php artisan db:seed` na raiz do projeto. Os dados de fichas existentes são preservados. Use o servidor Laravel em `http://127.0.0.1:8000` para testar.

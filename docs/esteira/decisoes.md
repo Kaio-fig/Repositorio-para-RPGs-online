@@ -58,3 +58,14 @@ Use os livros para compreender e implementar regras em histórias futuras, sem t
 **Decisão:** manter Laravel e o banco existentes, usando GameSystem, RuleSource e CatalogEntry para identificar o sistema. A seleção e as consultas comuns usam o código do sistema; as regras de Ordem continuam específicas. A ficha T20 será implementada na história #8.
 
 **Consequências:** entradas e fontes são filtradas por sistema e fichas existentes mantêm seus dados. A interface identifica o sistema por nome e cor.
+
+
+## 2027-01-01 — Ficha inicial de Tormenta20
+
+**Contexto:** a história #8 cria fichas próprias de T20 sem confundir nível com NEX.
+
+**Opções consideradas:** criar outro banco ou manter o catálogo comum com dados específicos da ficha T20.
+
+**Decisão:** manter o catálogo comum e guardar nível, atributos, escolhas e mana em `character_t20_details`. Magias conhecidas ficam em `character_spells`. O campo NEX passa a aceitar ausência para fichas T20. A decisão foi aprovada no planejamento da história.
+
+**Consequências:** fichas de Ordem mantêm seus campos. A ficha T20 valida sistema, classe, atributos, poderes e círculos no servidor. O catálogo inicial e suas páginas ficam em `database/seeders/data/t20_starter.json`, com cobertura ampliada nas histórias seguintes. A interface usa vermelho e bronze e identifica o sistema pelo nome.

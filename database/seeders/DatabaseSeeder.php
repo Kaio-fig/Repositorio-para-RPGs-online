@@ -8,6 +8,6 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        $this->call(GameCatalogSeeder::class);
+        $this->call([GameCatalogSeeder::class, TormentaCatalogSeeder::class]);
     }
 }
