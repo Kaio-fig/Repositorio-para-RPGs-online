@@ -1,0 +1,3603 @@
+[
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Amigo dos Animais",
+    "search_name": "amigodosanimais",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Adestramento e Percepção"
+    },
+    "mechanics": {
+      "starting_power": "Companheiro Animal"
+    },
+    "source_page": 7,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Astronauta",
+    "search_name": "astronauta",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ciências e Fortitude"
+    },
+    "mechanics": {
+      "starting_power": "Acostumado ao Extremo"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Chef do Outro Lado",
+    "search_name": "chefdooutrolado",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ocultismo e Profissão (cozinheiro)"
+    },
+    "mechanics": {
+      "starting_power": "Fome do Outro Lado"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Colegial",
+    "search_name": "colegial",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atualidades e Tecnologia"
+    },
+    "mechanics": {
+      "starting_power": "Poder da Amizade"
+    },
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Cosplayer",
+    "search_name": "cosplayer",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Artes e Vontade"
+    },
+    "mechanics": {
+      "starting_power": "Não é fantasia, é cosplay!"
+    },
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Diplomata",
+    "search_name": "diplomata",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atualidades e Diplomacia"
+    },
+    "mechanics": {
+      "starting_power": "Conexões"
+    },
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Explorador",
+    "search_name": "explorador",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Fortitude e Sobrevivência"
+    },
+    "mechanics": {
+      "starting_power": "Manual do Sobrevivente"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Experimento",
+    "search_name": "experimento",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atletismo e Fortitude"
+    },
+    "mechanics": {
+      "starting_power": "Mutação"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Fanático por Criaturas",
+    "search_name": "fanaticoporcriaturas",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Investigação e Ocultismo"
+    },
+    "mechanics": {
+      "starting_power": "Conhecimento Oculto"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Fotógrafo",
+    "search_name": "fotografo",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Artes e Percepção"
+    },
+    "mechanics": {
+      "starting_power": "Através da Lente"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Inventor Paranormal",
+    "search_name": "inventorparanormal",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Profissão (engenheiro) e Vontade"
+    },
+    "mechanics": {
+      "starting_power": "Invenção Paranormal"
+    },
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Jovem Místico",
+    "search_name": "jovemmistico",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ocultismo e Religião"
+    },
+    "mechanics": {
+      "starting_power": "A Culpa é das Estrelas"
+    },
+    "source_page": 11,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Legista do Turno da Noite",
+    "search_name": "legistadoturnodanoite",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ciências e Medicina"
+    },
+    "mechanics": {
+      "starting_power": "Luto Habitual"
+    },
+    "source_page": 11,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Mateiro",
+    "search_name": "mateiro",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Percepção e Sobrevivência"
+    },
+    "mechanics": {
+      "starting_power": "Mapa Celeste"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Mergulhador",
+    "search_name": "mergulhador",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atletismo e Fortitude"
+    },
+    "mechanics": {
+      "starting_power": "Fôlego de Nadador"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Motorista",
+    "search_name": "motorista",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Pilotagem e Reflexos"
+    },
+    "mechanics": {
+      "starting_power": "Mãos no Volante"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Nerd Entusiasta",
+    "search_name": "nerdentusiasta",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Ciências e Tecnologia"
+    },
+    "mechanics": {
+      "starting_power": "O Inteligentão"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Profetizado",
+    "search_name": "profetizado",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Vontade e mais uma à escolha"
+    },
+    "mechanics": {
+      "starting_power": "Luta ou Fuga"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Psicólogo",
+    "search_name": "psicologo",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Intuição e Profissão (psicólogo)"
+    },
+    "mechanics": {
+      "starting_power": "Terapia"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "origin",
+    "name": "Repórter Investigativo",
+    "search_name": "reporterinvestigativo",
+    "summary": "Origem suplementar que define perícias e um poder inicial.",
+    "requirements": {
+      "skills": "Atualidades e Investigação"
+    },
+    "mechanics": {
+      "starting_power": "Encontrar a Verdade"
+    },
+    "source_page": 12,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Caminho para Força",
+    "search_name": "caminhoparaforca",
+    "summary": "Reforça a ação de sacrifício durante perseguições.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Ciente das Cicatrizes",
+    "search_name": "cientedascicatrizes",
+    "summary": "Ajuda a identificar pistas deixadas por armas.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Correria Desesperada",
+    "search_name": "correriadesesperada",
+    "summary": "Melhora as chances de escapar de uma perseguição.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Engolir o Choro",
+    "search_name": "engolirochoro",
+    "summary": "Ignora penalidades de condições ao fugir e se esconder.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Instinto de Fuga",
+    "search_name": "instintodefuga",
+    "summary": "Ajuda a perceber quando é hora de fugir.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Mochileiro",
+    "search_name": "mochileiro",
+    "summary": "Aumenta a capacidade de carga.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Apego Angustiado",
+    "search_name": "apegoangustiado",
+    "summary": "Ajuda a resistir à inconsciência.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 14,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Paranoia Defensiva",
+    "search_name": "paranoiadefensiva",
+    "summary": "Permite preparar uma defesa antecipada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sacrificar os Joelhos",
+    "search_name": "sacrificarosjoelhos",
+    "summary": "Ajuda a fugir ao custo de se ferir.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sem Tempo, Irmão",
+    "search_name": "semtempoirmao",
+    "summary": "Acelera ações durante investigações.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Valentão",
+    "search_name": "valentao",
+    "summary": "Permite usar Força em certos testes de intimidação.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Esconderijo Desesperado",
+    "search_name": "esconderijodesesperado",
+    "summary": "Melhora a capacidade de se esconder em perigo.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Especialista Diletante",
+    "search_name": "especialistadiletante",
+    "summary": "Permite aprender um poder de outra classe.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Flashback",
+    "search_name": "flashback",
+    "summary": "Recupera uma habilidade ligada a uma memória traumática.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Leitura Fria",
+    "search_name": "leiturafria",
+    "summary": "Ajuda a interpretar as reações de outra pessoa.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Mãos Firmes",
+    "search_name": "maosfirmes",
+    "summary": "Ajuda a agir com precisão durante uma fuga.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Acolher o Terror",
+    "search_name": "acolheroterror",
+    "summary": "Permite se entregar ao medo para obter seus benefícios.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Contatos Oportunos",
+    "search_name": "contatosoportunos",
+    "summary": "Permite recorrer a contatos durante um interlúdio.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Disfarce Sutil",
+    "search_name": "disfarcesutil",
+    "summary": "Facilita disfarces feitos com Enganação.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 22,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Plano de Fuga",
+    "search_name": "planodefuga",
+    "summary": "Ajuda a planejar e executar uma fuga.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Remoer Memórias",
+    "search_name": "remoermemorias",
+    "summary": "Usa lembranças para melhorar testes mentais.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Resistir à Pressão",
+    "search_name": "resistirapressao",
+    "summary": "Ajuda a coordenar esforços em uma investigação.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Minha Dor me Impulsiona",
+    "search_name": "minhadormeimpulsiona",
+    "summary": "Usa ferimentos para melhorar testes físicos.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Nos Olhos do Monstro",
+    "search_name": "nosolhosdomonstro",
+    "summary": "Permite encarar uma criatura para ganhar bônus contra ela.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Olhar Sinistro",
+    "search_name": "olharsinistro",
+    "summary": "Permite usar Presença em testes de Ocultismo.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sentido Premonitório",
+    "search_name": "sentidopremonitorio",
+    "summary": "Ativa uma percepção antecipada de perigo.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Sincronia Paranormal",
+    "search_name": "sincroniaparanormal",
+    "summary": "Estabelece uma ligação mental com aliados conhecidos.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Deixe os Sussurros Guiarem",
+    "search_name": "deixeossussurrosguiarem",
+    "summary": "Usa os sussurros paranormais para obter orientação.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Domínio Esotérico",
+    "search_name": "dominioesoterico",
+    "summary": "Permite combinar propriedades de catalisadores ritualísticos.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Estalos Macabros",
+    "search_name": "estalosmacabros",
+    "summary": "Usa objetos amaldiçoados para atrapalhar adversários.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 26,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class_power",
+    "name": "Traçado Conjuratório",
+    "search_name": "tracadoconjuratorio",
+    "summary": "Reforça rituais com símbolos de proteção.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Agente Secreto",
+    "search_name": "agentesecreto",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 9,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Caçador",
+    "search_name": "cacador",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 10,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Monstruoso",
+    "search_name": "monstruoso",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Combatente"
+    },
+    "mechanics": {},
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Bibliotecário",
+    "search_name": "bibliotecario",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Perseverante",
+    "search_name": "perseverante",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Muambeiro",
+    "search_name": "muambeiro",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Especialista"
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Exorcista",
+    "search_name": "exorcista",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Possuído",
+    "search_name": "possuido",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Parapsicólogo",
+    "search_name": "parapsicologo",
+    "summary": "Trilha suplementar da classe indicada.",
+    "requirements": {
+      "class": "Ocultista"
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Carteirada",
+    "search_name": "carteirada",
+    "summary": "Melhora Diplomacia ou Enganação.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 15,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "O Sorriso",
+    "search_name": "osorriso",
+    "summary": "Permite repetir testes sociais e acalmar a si mesmo.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Método Investigativo",
+    "search_name": "metodoinvestigativo",
+    "summary": "Aumenta o tempo disponível em investigações e evita eventos.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Multifacetado",
+    "search_name": "multifacetado",
+    "summary": "Aprimora o uso de identidades e disfarces.",
+    "requirements": {
+      "trail": "Agente Secreto",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Rastrear o Paranormal",
+    "search_name": "rastrearoparanormal",
+    "summary": "Ajuda a seguir rastros de criaturas paranormais.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estudar Fraquezas",
+    "search_name": "estudarfraquezas",
+    "summary": "Permite investigar a fraqueza de uma criatura.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 16,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Atacar das Sombras",
+    "search_name": "atacardassombras",
+    "summary": "Reduz penalidades ao se mover furtivamente.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estudar a Presa",
+    "search_name": "estudarapresa",
+    "summary": "Aprofunda o estudo das fraquezas de uma criatura.",
+    "requirements": {
+      "trail": "Caçador",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Amaldiçoado",
+    "search_name": "seramaldicoado",
+    "summary": "Concede resistência ligada à entidade escolhida.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 17,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Macabro",
+    "search_name": "sermacabro",
+    "summary": "Aumenta os benefícios da transformação paranormal.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 18,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Assustador",
+    "search_name": "serassustador",
+    "summary": "Aprofunda a resistência concedida pela entidade.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 19,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ser Aterrorizante",
+    "search_name": "seraterrorizante",
+    "summary": "Amplia os benefícios da transformação final.",
+    "requirements": {
+      "trail": "Monstruoso",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 20,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estudante Dedicado",
+    "search_name": "estudantededicado",
+    "summary": "Melhora o estudo e a consulta de livros.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Leitor Contumaz",
+    "search_name": "leitorcontumaz",
+    "summary": "Aprimora os benefícios de ler durante o interlúdio.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Rato de Biblioteca",
+    "search_name": "ratodebiblioteca",
+    "summary": "Facilita investigar em ambientes com livros.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "A Força do Saber",
+    "search_name": "aforcadosaber",
+    "summary": "Aumenta Intelecto e pontos de esforço.",
+    "requirements": {
+      "trail": "Bibliotecário",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 23,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Soluções Improvisadas",
+    "search_name": "solucoesimprovisadas",
+    "summary": "Permite melhorar testes por meio de improvisação.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Fuga Obstinada",
+    "search_name": "fugaobstinada",
+    "summary": "Melhora testes para escapar de perseguidores.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Determinação Inquestionável",
+    "search_name": "determinacaoinquestionavel",
+    "summary": "Ajuda a perseverar diante de condições adversas.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Só Mais um Passo",
+    "search_name": "somaisumpasso",
+    "summary": "Permite resistir a dano que o deixaria morrendo.",
+    "requirements": {
+      "trail": "Perseverante",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 24,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Mascate",
+    "search_name": "mascate",
+    "summary": "Concede treinamento em uma profissão útil.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Olhar do Sucateiro",
+    "search_name": "olhardosucateiro",
+    "summary": "Ajuda a encontrar e aproveitar materiais descartados.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 35,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Laboratório de Campo",
+    "search_name": "laboratoriodecampo",
+    "summary": "Permite fabricar e reparar itens paranormais em campo.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Achado Conveniente",
+    "search_name": "achadoconveniente",
+    "summary": "Permite improvisar um item útil temporariamente.",
+    "requirements": {
+      "trail": "Muambeiro",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 25,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Revelação do Mal",
+    "search_name": "revelacaodomal",
+    "summary": "Melhora a perícia Religião.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Poder da Fé",
+    "search_name": "poderdafe",
+    "summary": "Aprimora Religião e suas defesas mentais.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Parareligiosidade",
+    "search_name": "parareligiosidade",
+    "summary": "Aumenta o dano de rituais contra criaturas paranormais.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 27,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Chagas da Resistência",
+    "search_name": "chagasdaresistencia",
+    "summary": "Permite gastar vida para evitar chegar a zero de Sanidade.",
+    "requirements": {
+      "trail": "Exorcista",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Poder Não Desejado",
+    "search_name": "podernaodesejado",
+    "summary": "Concede poder paranormal com uma escolha vinculada à entidade.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "As Sombras Dentro de Mim",
+    "search_name": "assombrasdentrodemim",
+    "summary": "Aumenta a recuperação dos pontos do possuído.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Ele Me Ensina",
+    "search_name": "elemeensina",
+    "summary": "Permite escolher entre novos benefícios paranormais.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Tornamo-nos Um",
+    "search_name": "tornamonosum",
+    "summary": "Concede um benefício ligado à afinidade elemental.",
+    "requirements": {
+      "trail": "Possuído",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 28,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Estalos Hipnóticos",
+    "search_name": "estaloshipnoticos",
+    "summary": "Ajuda a acalmar a si mesmo e aliados.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 10
+    },
+    "mechanics": {},
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Palavras-chave",
+    "search_name": "palavraschave",
+    "summary": "Permite recuperar Sanidade ao acalmar alguém.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 40
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Reprogramação Mental",
+    "search_name": "reprogramacaomental",
+    "summary": "Permite conceder temporariamente um poder a outra pessoa.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 65
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "A Sanidade Está Lá Fora",
+    "search_name": "asanidadeestalafora",
+    "summary": "Permite remover condições mentais ou de medo.",
+    "requirements": {
+      "trail": "Parapsicólogo",
+      "nex": 99
+    },
+    "mechanics": {},
+    "source_page": 29,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Absorver Conhecimento",
+    "search_name": "absorverconhecimento",
+    "summary": "Permite obter informações por uma conexão paranormal.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Antecipar Vitalidade",
+    "search_name": "anteciparvitalidade",
+    "summary": "Usa vitalidade futura para ajudar no presente.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Apatia Herege",
+    "search_name": "apatiaherege",
+    "summary": "Reduz o impacto emocional do conhecimento paranormal.",
+    "requirements": {
+      "text": "Conhecimento 1"
+    },
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Aura de Pavor",
+    "search_name": "auradepavor",
+    "summary": "Projeta uma presença paranormal que inspira medo.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Morte"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Conexão Empática",
+    "search_name": "conexaoempatica",
+    "summary": "Permite interagir com objetos tecnológicos energizados.",
+    "requirements": {
+      "text": "Energia 1"
+    },
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 47,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Espreitar da Besta",
+    "search_name": "espreitardabesta",
+    "summary": "Aprimora o movimento e os sentidos de maneira animalesca.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Instintos Sanguinários",
+    "search_name": "instintossanguinarios",
+    "summary": "Desperta instintos físicos ligados ao Sangue.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Sangue"
+    },
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "paranormal_power",
+    "name": "Valer-se do Caos",
+    "search_name": "valersedocaos",
+    "summary": "Manipula o caos para obter poder com risco pessoal.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 47,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pregador pneumático",
+    "search_name": "pregadorpneumatico",
+    "summary": "Dispara pregos usando pressão.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Estilingue",
+    "search_name": "estilingue",
+    "summary": "Arremessa projéteis usando Agilidade.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Revólver compacto",
+    "search_name": "revolvercompacto",
+    "summary": "Arma de fogo compacta.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Balas curtas",
+    "search_name": "balascurtas",
+    "summary": "Munição para armas que usam balas curtas.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Baioneta",
+    "search_name": "baioneta",
+    "summary": "Pode ser fixada a uma arma de fogo de duas mãos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Faca tática",
+    "search_name": "facatatica",
+    "summary": "Arma leve para ataques corpo a corpo.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Gancho de carne",
+    "search_name": "ganchodecarne",
+    "summary": "Arma de combate corpo a corpo.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 8,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Bastão policial",
+    "search_name": "bastaopolicial",
+    "summary": "Ajuda a aparar ataques ao usar uma esquiva.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Picareta",
+    "search_name": "picareta",
+    "summary": "Arma corpo a corpo de perfuração.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Shuriken",
+    "search_name": "shuriken",
+    "summary": "Arma leve de arremesso.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pistola pesada",
+    "search_name": "pistolapesada",
+    "summary": "Arma de fogo de alto impacto.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Espingarda de cano duplo",
+    "search_name": "espingardadecanoduplo",
+    "summary": "Permite disparar os dois canos de uma vez.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "weapon"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Cartuchos",
+    "search_name": "cartuchos",
+    "summary": "Munição para armas que usam cartuchos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Amuleto sagrado",
+    "search_name": "amuletosagrado",
+    "summary": "Serve como símbolo de fé.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Celular",
+    "search_name": "celular",
+    "summary": "Permite comunicação e acesso a informações.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 20,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Chave de fenda universal",
+    "search_name": "chavedefendauniversal",
+    "summary": "Ajuda a executar tarefas que exigem ferramentas.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Chaves",
+    "search_name": "chaves",
+    "summary": "Permitem abrir fechaduras correspondentes.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Documentos falsos",
+    "search_name": "documentosfalsos",
+    "summary": "Ajudam a sustentar uma identidade falsa.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Manual operacional",
+    "search_name": "manualoperacional",
+    "summary": "Ajuda a consultar informações de uma área.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Notebook",
+    "search_name": "notebook",
+    "summary": "Permite operar programas e acessar sistemas.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 39,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Dinamite",
+    "search_name": "dinamite",
+    "summary": "Explode e causa dano em área.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Explosivo plástico",
+    "search_name": "explosivoplastico",
+    "summary": "Explode e causa dano em área.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Galão vermelho",
+    "search_name": "galaovermelho",
+    "summary": "Transporta combustível.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Granada de gás sonífero",
+    "search_name": "granadadegassonifero",
+    "summary": "Libera gás que pode adormecer alvos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Granada de PEM",
+    "search_name": "granadadepem",
+    "summary": "Interfere em aparelhos eletrônicos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Alarme de movimento",
+    "search_name": "alarmedemovimento",
+    "summary": "Avisa quando detecta movimento.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Alimento energético",
+    "search_name": "alimentoenergetico",
+    "summary": "Ajuda a recuperar esforço.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Aplicador de medicamentos",
+    "search_name": "aplicadordemedicamentos",
+    "summary": "Facilita administrar medicamentos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Braçadeira reforçada",
+    "search_name": "bracadeirareforcada",
+    "summary": "Oferece proteção adicional.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Cão adestrado",
+    "search_name": "caoadestrado",
+    "summary": "Acompanha o personagem e auxilia em tarefas.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Coldre saque rápido",
+    "search_name": "coldresaquerapido",
+    "summary": "Facilita sacar a arma guardada.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Equipamento de escuta",
+    "search_name": "equipamentodeescuta",
+    "summary": "Ajuda a ouvir conversas à distância.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Estrepes",
+    "search_name": "estrepes",
+    "summary": "Dificultam a passagem pelo terreno.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Faixa de pregos",
+    "search_name": "faixadepregos",
+    "summary": "Pode danificar pneus de veículos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Isqueiro",
+    "search_name": "isqueiro",
+    "summary": "Produz uma pequena chama.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antibiótico",
+    "search_name": "antibiotico",
+    "summary": "Ajuda a combater infecções.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antídoto",
+    "search_name": "antidoto",
+    "summary": "Ajuda a combater venenos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antiemético",
+    "search_name": "antiemetico",
+    "summary": "Ajuda a conter náusea.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antihistamínico",
+    "search_name": "antihistaminico",
+    "summary": "Ajuda a aliviar reações alérgicas.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Anti-inflamatório",
+    "search_name": "antiinflamatorio",
+    "summary": "Ajuda a reduzir inflamação.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Antitérmico",
+    "search_name": "antitermico",
+    "summary": "Ajuda a reduzir febre.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Broncodilatador",
+    "search_name": "broncodilatador",
+    "summary": "Ajuda a aliviar dificuldades respiratórias.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Coagulante",
+    "search_name": "coagulante",
+    "summary": "Ajuda a conter sangramentos.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Óculos de visão noturna",
+    "search_name": "oculosdevisaonoturna",
+    "summary": "Permitem enxergar com pouca luz.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Óculos escuros",
+    "search_name": "oculosescuros",
+    "summary": "Protegem os olhos da luminosidade.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pá",
+    "search_name": "pa",
+    "summary": "Ajuda a escavar.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 7,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Paraquedas",
+    "search_name": "paraquedas",
+    "summary": "Desacelera uma queda.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Traje de mergulho",
+    "search_name": "trajedemergulho",
+    "summary": "Permite atuar debaixo d'água com equipamento adequado.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Traje espacial",
+    "search_name": "trajeespacial",
+    "summary": "Protege em ambientes sem atmosfera.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 53,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Ampliador",
+    "search_name": "catalisadorritualisticodeampliador",
+    "summary": "Catalisador que amplia o alcance de um ritual.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Perturbador",
+    "search_name": "catalisadorritualisticodeperturbador",
+    "summary": "Catalisador que dificulta resistir a um ritual.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Potencializador",
+    "search_name": "catalisadorritualisticodepotencializador",
+    "summary": "Catalisador que potencializa um ritual.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Catalisador ritualístico de Prolongador",
+    "search_name": "catalisadorritualisticodeprolongador",
+    "summary": "Catalisador que estende a duração de um ritual.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 55,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Ligação Direta Infernal",
+    "search_name": "ligacaodiretainfernal",
+    "summary": "Conecta dispositivos por fios paranormais.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Medidor de Condição Vertebral",
+    "search_name": "medidordecondicaovertebral",
+    "summary": "Detecta condições físicas por sinais paranormais.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pé de Morto",
+    "search_name": "pedemorto",
+    "summary": "Botas amaldiçoadas ligadas à Morte.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Pendrive selado",
+    "search_name": "pendriveselado",
+    "summary": "Protege seus dados contra invasões.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Valete da Salvação",
+    "search_name": "valetedasalvacao",
+    "summary": "Carta paranormal ligada ao Conhecimento.",
+    "requirements": {},
+    "mechanics": {
+      "item_type": "general"
+    },
+    "source_page": 40,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Ampulheta do Tempo Sofrido",
+    "search_name": "ampulhetadotemposofrido",
+    "summary": "Manipula o tempo ao girar a ampulheta.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Arreio Neural",
+    "search_name": "arreioneural",
+    "summary": "Estimula o cérebro por meio de correntes.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Câmera Obscura",
+    "search_name": "cameraobscura",
+    "summary": "Registra manifestações paranormais em imagens.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Centrifugador Existencial",
+    "search_name": "centrifugadorexistencial",
+    "summary": "Divide você em possibilidades ao ser ativado.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Conector de Membros",
+    "search_name": "conectordemembros",
+    "summary": "Permite reconectar membros decepados.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Dose d’A Praga",
+    "search_name": "dosedapraga",
+    "summary": "Concede temporariamente poderes ligados ao Sangue.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Enxame Fantasmagórico",
+    "search_name": "enxamefantasmagorico",
+    "summary": "Manto paranormal composto de insetos.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Espelho Refletor",
+    "search_name": "espelhorefletor",
+    "summary": "Permite observar além do seu ângulo de visão.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Fuzil Alheio",
+    "search_name": "fuzilalheio",
+    "summary": "Arma paranormal de origem alienígena.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Injeção de Lodo",
+    "search_name": "injecaodelodo",
+    "summary": "Injeta Lodo e altera resistências do alvo.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Instantâneo Mortal",
+    "search_name": "instantaneomortal",
+    "summary": "Fotografia paranormal ligada aos últimos momentos de uma vida.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Mandíbula Agonizante",
+    "search_name": "mandibulaagonizante",
+    "summary": "Emite gritos paranormais quando ativada.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "A Primeira Adaga",
+    "search_name": "aprimeiraadaga",
+    "summary": "Adaga amaldiçoada ligada ao Medo.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 69,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Munição de Lodo",
+    "search_name": "municaodelodo",
+    "summary": "Munição produzida com o Lodo da Morte.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 68,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Frasco de Lodo",
+    "search_name": "frascodelodo",
+    "summary": "Recipiente paranormal de Lodo da Morte.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 66,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Rádio Chiador",
+    "search_name": "radiochiador",
+    "summary": "Gravador paranormal de vozes em agonia.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Repositório do Fracasso",
+    "search_name": "repositoriodofracasso",
+    "summary": "Acumula cargas a partir de falhas de criaturas paranormais.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Retalho Tenebroso",
+    "search_name": "retalhotenebroso",
+    "summary": "Ao ser usado como máscara, concede faro e visão no escuro.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 57,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item",
+    "name": "Tablet do Saber Custoso",
+    "search_name": "tabletdosabercustoso",
+    "summary": "Dispositivo paranormal ligado ao Conhecimento.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "item_modification",
+    "name": "Carregador Rápido",
+    "search_name": "carregadorrapido",
+    "summary": "Modificação suplementar de armas de fogo, bestas e balestras.",
+    "requirements": {
+      "item_type": "firearm, crossbow"
+    },
+    "mechanics": {},
+    "source_page": 38,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Guardião da Tropa",
+    "search_name": "guardiaodatropa",
+    "summary": "Permite receber um ataque ou habilidade no lugar de um aliado.",
+    "requirements": {
+      "text": "Ataque Especial; Casca Grossa"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Flagelo Bem Aproveitado",
+    "search_name": "flagelobemaproveitado",
+    "summary": "Melhora a troca de pontos de vida por esforço.",
+    "requirements": {
+      "text": "Escolhido pelo Outro Lado; Poder do Flagelo"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Recuperação Flagelante",
+    "search_name": "recuperacaoflagelante",
+    "summary": "Permite recuperar vida gasta com Poder do Flagelo.",
+    "requirements": {
+      "text": "Escolhido pelo Outro Lado; Poder do Flagelo"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Ambidestria",
+    "search_name": "ambidestria",
+    "summary": "Permite atacar com duas armas mediante seus requisitos.",
+    "requirements": {
+      "text": "For 2 ou Agi 2; treinado em Luta"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Vitalidade Sofrida",
+    "search_name": "vitalidadesofrida",
+    "summary": "Aumenta seus pontos de vida iniciais e por avanço.",
+    "requirements": {
+      "text": "Ataque Especial"
+    },
+    "mechanics": {},
+    "source_page": 108,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Entrada Triunfal",
+    "search_name": "entradatriunfal",
+    "summary": "Melhora o primeiro teste após anunciar sua chegada.",
+    "requirements": {
+      "text": "Pre 2"
+    },
+    "mechanics": {},
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "general_power",
+    "name": "Papinho Sedutor",
+    "search_name": "papinhosedutor",
+    "summary": "Melhora testes para seduzir alguém.",
+    "requirements": {
+      "text": "Pre 2"
+    },
+    "mechanics": {},
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "paranormal_power",
+    "name": "Instrumento Elétrico de Combate",
+    "search_name": "instrumentoeletricodecombate",
+    "summary": "Transforma um instrumento musical em arma de Energia.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Energia"
+    },
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "paranormal_power",
+    "name": "Conhecimento de Direção Precognitiva",
+    "search_name": "conhecimentodedirecaoprecognitiva",
+    "summary": "Melhora a orientação e a localização de destinos.",
+    "requirements": {},
+    "mechanics": {
+      "element": "Conhecimento"
+    },
+    "source_page": 109,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Causar Culpa",
+    "search_name": "causarculpa",
+    "summary": "Inspira culpa no alvo.",
+    "requirements": {
+      "sacrifice_stigma": "Culpa"
+    },
+    "mechanics": {},
+    "source_page": 110,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Despertar Obsessão",
+    "search_name": "despertarobsessao",
+    "summary": "Desperta uma obsessão no alvo.",
+    "requirements": {
+      "sacrifice_stigma": "Obsessão"
+    },
+    "mechanics": {},
+    "source_page": 110,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Arrogância Diabólica",
+    "search_name": "arroganciadiabolica",
+    "summary": "Impõe uma presença arrogante e ameaçadora.",
+    "requirements": {
+      "sacrifice_stigma": "Orgulho"
+    },
+    "mechanics": {},
+    "source_page": 110,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Estimular Hedonismo",
+    "search_name": "estimularhedonismo",
+    "summary": "Envolve o alvo em prazer e reduz sua capacidade de reagir.",
+    "requirements": {
+      "sacrifice_stigma": "Prazer"
+    },
+    "mechanics": {},
+    "source_page": 111,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Fruto da Ambição",
+    "search_name": "frutodaambicao",
+    "summary": "Explora a ambição do alvo.",
+    "requirements": {
+      "sacrifice_stigma": "Desejo"
+    },
+    "mechanics": {},
+    "source_page": 111,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "sacrifice_power",
+    "name": "Ódio Suprimido",
+    "search_name": "odiosuprimido",
+    "summary": "Interfere no ódio do alvo.",
+    "requirements": {
+      "sacrifice_stigma": "Ódio"
+    },
+    "mechanics": {},
+    "source_page": 111,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Paçoca",
+    "search_name": "pacoca",
+    "summary": "Em situações especiais, pode recuperar PV, PE e Sanidade.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "general",
+      "item_type": "general"
+    },
+    "source_page": 112,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Garra do Harpia",
+    "search_name": "garradoharpia",
+    "summary": "Arma estratégica feita de um rastelo.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "general",
+      "item_type": "weapon"
+    },
+    "source_page": 112,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Bloody Mary Batizada",
+    "search_name": "bloodymarybatizada",
+    "summary": "Bebida paranormal que pode aliviar condições físicas.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "general",
+      "item_type": "general"
+    },
+    "source_page": 112,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Crânio Dominador",
+    "search_name": "craniodominador",
+    "summary": "Invoca correntes para imobilizar alvos.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 113,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Gaiola do Corvo",
+    "search_name": "gaioladocorvo",
+    "summary": "Possui um efeito paranormal ligado à liberdade e prisão.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 113,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Camiseta Psikolera",
+    "search_name": "camisetapsikolera",
+    "summary": "Aumenta o dano enquanto você está machucado.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Dupla Obsessiva",
+    "search_name": "duplaobsessiva",
+    "summary": "Par de armas amaldiçoadas ligadas ao Sangue.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "weapon"
+    },
+    "source_page": 114,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_ARQUIVOS",
+    "entry_type": "item",
+    "name": "Armaduras dos Couraças",
+    "search_name": "armadurasdoscouracas",
+    "summary": "Proteção pesada amaldiçoada que aumenta a Defesa com o uso.",
+    "requirements": {},
+    "mechanics": {
+      "item_family": "cursed",
+      "item_type": "cursed"
+    },
+    "source_page": 115,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "class",
+    "name": "Sobrevivente",
+    "search_name": "sobrevivente",
+    "summary": "Classe que a Arca permite adicionar como suplementar por até cinco estágios; a combinação com outra classe é regra própria do projeto.",
+    "requirements": {
+      "allowed_role": "supplemental",
+      "minimum_stages": 1,
+      "maximum_stages": 5,
+      "house_rule": true
+    },
+    "mechanics": {
+      "supplemental_only": true,
+      "hp_per_stage": 2,
+      "pe_per_stage": 1,
+      "sanity_per_stage": 2,
+      "pd_per_stage": 2
+    },
+    "source_page": 30,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Durão",
+    "search_name": "durao",
+    "summary": "Trilha da classe Sobrevivente, com habilidades liberadas nos estágios 2 e 4.",
+    "requirements": {
+      "class": "Sobrevivente",
+      "progression": "stage"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Esperto",
+    "search_name": "esperto",
+    "summary": "Trilha da classe Sobrevivente, com habilidades liberadas nos estágios 2 e 4.",
+    "requirements": {
+      "class": "Sobrevivente",
+      "progression": "stage"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail",
+    "name": "Esotérico",
+    "search_name": "esoterico",
+    "summary": "Trilha da classe Sobrevivente, com habilidades liberadas nos estágios 2 e 4.",
+    "requirements": {
+      "class": "Sobrevivente",
+      "progression": "stage"
+    },
+    "mechanics": {},
+    "source_page": 31,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Durão",
+    "search_name": "durao",
+    "summary": "Aumenta seus pontos de vida.",
+    "requirements": {
+      "trail": "Durão",
+      "stage": 2
+    },
+    "mechanics": {},
+    "source_page": 32,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Pancada Forte",
+    "search_name": "pancadaforte",
+    "summary": "Permite gastar PE para melhorar ataques.",
+    "requirements": {
+      "trail": "Durão",
+      "stage": 4
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Esperto",
+    "search_name": "esperto",
+    "summary": "Concede treinamento em uma perícia adicional.",
+    "requirements": {
+      "trail": "Esperto",
+      "stage": 2
+    },
+    "mechanics": {},
+    "source_page": 32,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Entendido",
+    "search_name": "entendido",
+    "summary": "Melhora o uso de duas perícias treinadas.",
+    "requirements": {
+      "trail": "Esperto",
+      "stage": 4
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Esotérico",
+    "search_name": "esoterico",
+    "summary": "Permite sentir energias paranormais próximas.",
+    "requirements": {
+      "trail": "Esotérico",
+      "stage": 2
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "trail_power",
+    "name": "Iniciado",
+    "search_name": "iniciado",
+    "summary": "Concede um ritual de primeiro círculo.",
+    "requirements": {
+      "trail": "Esotérico",
+      "stage": 4
+    },
+    "mechanics": {},
+    "source_page": 33,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Esfolar",
+    "search_name": "esfolar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 1
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Sede De Adrenalina",
+    "search_name": "sededeadrenalina",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 2
+    },
+    "source_page": 58,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Odor Da Caçada",
+    "search_name": "odordacacada",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 3
+    },
+    "source_page": 59,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Martírio De Sangue",
+    "search_name": "martiriodesangue",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Sangue",
+      "circle": 4
+    },
+    "source_page": 59,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Apagar As Luzes",
+    "search_name": "apagarasluzes",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 1
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Língua Morta",
+    "search_name": "linguamorta",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 2
+    },
+    "source_page": 60,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Fedor Pútrido",
+    "search_name": "fedorputrido",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 3
+    },
+    "source_page": 61,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Singularidade Temporal",
+    "search_name": "singularidadetemporal",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Morte",
+      "circle": 4
+    },
+    "source_page": 61,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Desfazer Sinapses",
+    "search_name": "desfazersinapses",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 1
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Aurora Da Verdade",
+    "search_name": "auroradaverdade",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 2
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Relembrar Fragmento",
+    "search_name": "relembrarfragmento",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 3
+    },
+    "source_page": 62,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Pronunciar Sigilo",
+    "search_name": "pronunciarsigilo",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 4
+    },
+    "mechanics": {
+      "element": "Conhecimento",
+      "circle": 4
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Overclock",
+    "search_name": "overclock",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 1
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 1
+    },
+    "source_page": 63,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Tremeluzir",
+    "search_name": "tremeluzir",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 2
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 2
+    },
+    "source_page": 64,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Mutar",
+    "search_name": "mutar",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 64,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "ritual",
+    "name": "Milagre Ionizante",
+    "search_name": "milagreionizante",
+    "summary": "Ritual catalogado por elemento e círculo; consulte a fonte para o efeito completo.",
+    "requirements": {
+      "circle": 3
+    },
+    "mechanics": {
+      "element": "Energia",
+      "circle": 3
+    },
+    "source_page": 64,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Acrobático",
+    "search_name": "acrobatico",
+    "summary": "Facilita acrobacias e investidas em terreno difícil.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Ás do Volante",
+    "search_name": "asdovolante",
+    "summary": "Melhora a pilotagem e ajuda a proteger veículos.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Atlético",
+    "search_name": "atletico",
+    "summary": "Melhora Atletismo e aumenta o deslocamento.",
+    "requirements": {
+      "text": "For 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Atraente",
+    "search_name": "atraente",
+    "summary": "Melhora testes sociais contra quem se sente atraído por você.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Cicatrizes Reconfortantes",
+    "search_name": "cicatrizesreconfortantes",
+    "summary": "Permite converter dano mental de medo em perda de vida.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Dedos Ágeis",
+    "search_name": "dedosageis",
+    "summary": "Melhora Crime e acelera ações dessa perícia.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Detector de Mentiras",
+    "search_name": "detectordementiras",
+    "summary": "Melhora Intuição e dificulta mentiras contra você.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Especialista em Emergências",
+    "search_name": "especialistaememergencias",
+    "summary": "Melhora Medicina e agiliza o uso de medicamentos.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Foco em Perícia",
+    "search_name": "focoempericia",
+    "summary": "Melhora os testes de uma perícia escolhida.",
+    "requirements": {
+      "text": "treinado na perícia escolhida"
+    },
+    "mechanics": {},
+    "source_page": 43,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Inventário Organizado",
+    "search_name": "inventarioorganizado",
+    "summary": "Aumenta sua capacidade de carga.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Informado",
+    "search_name": "informado",
+    "summary": "Melhora testes de conhecimento e investigação.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Interrogador",
+    "search_name": "interrogador",
+    "summary": "Usa a força para pressionar durante interrogatórios.",
+    "requirements": {
+      "text": "For 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Investigador",
+    "search_name": "investigador",
+    "summary": "Aprimora a busca e interpretação de pistas.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Mentiroso Nato",
+    "search_name": "mentirosonato",
+    "summary": "Melhora sua capacidade de enganar.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Pai de Pet",
+    "search_name": "paidepet",
+    "summary": "Concede um companheiro animal.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 44,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Palavras de Devoção",
+    "search_name": "palavrasdedevocao",
+    "summary": "Aprimora testes ligados à fé.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Parceiro",
+    "search_name": "parceiro",
+    "summary": "Permite contar com a ajuda de um aliado.",
+    "requirements": {
+      "text": "treinado em Diplomacia, NEX 30%"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Pensamento Tático",
+    "search_name": "pensamentotatico",
+    "summary": "Melhora decisões e ações táticas.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Personalidade Esotérica",
+    "search_name": "personalidadeesoterica",
+    "summary": "Usa conhecimento esotérico para influenciar pessoas.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Persuasivo",
+    "search_name": "persuasivo",
+    "summary": "Melhora sua capacidade de convencer.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Pesquisador Científico",
+    "search_name": "pesquisadorcientifico",
+    "summary": "Aprimora pesquisas e testes científicos.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Proativo",
+    "search_name": "proativo",
+    "summary": "Melhora sua capacidade de agir rapidamente.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Provisões de Emergência",
+    "search_name": "provisoesdeemergencia",
+    "summary": "Permite encontrar suprimentos úteis em campo.",
+    "requirements": {},
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Racionalidade Inflexível",
+    "search_name": "racionalidadeinflexivel",
+    "summary": "Fortalece sua resistência mental pela lógica.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Rato de Computador",
+    "search_name": "ratodecomputador",
+    "summary": "Aprimora o uso de Tecnologia.",
+    "requirements": {
+      "text": "Int 1"
+    },
+    "mechanics": {},
+    "source_page": 45,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Resposta Rápida",
+    "search_name": "respostarapida",
+    "summary": "Ajuda a reagir rapidamente a ameaças.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Talentoso",
+    "search_name": "talentoso",
+    "summary": "Aprimora perícias ligadas à sua Presença.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Teimosia Obstinada",
+    "search_name": "teimosiaobstinada",
+    "summary": "Melhora a resistência ao insistir em uma ação.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Tenacidade",
+    "search_name": "tenacidade",
+    "summary": "Fortalece sua resistência física.",
+    "requirements": {
+      "text": "Vig 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Sentidos Aguçados",
+    "search_name": "sentidosagucados",
+    "summary": "Melhora a percepção do ambiente.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Sorrateiro",
+    "search_name": "sorrateiro",
+    "summary": "Aprimora deslocamentos furtivos.",
+    "requirements": {
+      "text": "Agi 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Vitalidade Reforçada",
+    "search_name": "vitalidadereforcada",
+    "summary": "Aumenta seus pontos de vida.",
+    "requirements": {
+      "text": "Vig 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  },
+  {
+    "source_code": "OP_SOBREVIVENDO",
+    "entry_type": "general_power",
+    "name": "Vontade Inabalável",
+    "search_name": "vontadeinabalavel",
+    "summary": "Melhora sua resistência mental.",
+    "requirements": {
+      "text": "Pre 1"
+    },
+    "mechanics": {},
+    "source_page": 46,
+    "is_homebrew": false
+  }
+]

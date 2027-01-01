@@ -4,11 +4,26 @@ Repositório para RPGs de mesa desenvolvido como Trabalho de Conclusão de Curso
 
 ## Como o projeto está organizado
 
-O código versionado atualmente é um site escrito em PHP, com páginas HTML/CSS em `templates/` e `static/`, scripts PHP em `conection/` e um dump MySQL em `arca_do_aventureiro.sql`. Há conteúdo para Ordem Paranormal e Tormenta20, incluindo modelos de ficha e tabelas específicas no banco. O cabeçalho do dump informa PHP 5.4.17 e MySQL 5.6.13 como metadados do ambiente de exportação; isso não confirma quais versões estão instaladas hoje.
+O repositório mantém a aplicação PHP antiga em `templates/`, `conection/` e `static/`, além do dump `arca_do_aventureiro.sql`. A refatoração Laravel está sendo construída na raiz, com `app/`, `routes/`, `resources/` e `database/`; nesta etapa, a primeira ficha é de Ordem Paranormal. As áreas antigas e o dump são preservados enquanto a migração acontece.
 
-Não foram encontrados `composer.json`, `artisan` nem a estrutura de pastas padrão de Laravel na revisão inicial. PHP com Laravel foi escolhido pela pessoa responsável como base da futura refatoração; a aplicação atual ainda não foi migrada. A decisão e o levantamento inicial estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md).
+O novo catálogo de regras fica no banco em `catalog_entries`, separado por sistema e fonte; itens próprios ficam identificados pelo dono. As fichas guardam classes e trilhas em `character_classes`, com uma classe principal e uma classe Sobrevivente suplementar opcional. O cálculo usa os dados da classe principal e soma os ganhos aprovados dos estágios suplementares, sem misturar opções de T20.
 
-Os livros locais indicados para consulta são referências das regras, não arquivos do projeto. Os dois livros-base são *Ordem Paranormal RPG — Livro de Regras v1.2* e *Tormenta20 — Livro Básico: Jogo do Ano*. *Arquivos Secretos*, *Sobrevivendo ao Horror v1.2*, *Heróis de Arton* e *Ameaças de Arton* são suplementos. Não copie os PDFs ou blocos extensos de regras para este repositório.
+As decisões de estrutura e as regras próprias da Arca estão em [`docs/esteira/decisoes.md`](docs/esteira/decisoes.md). Os livros locais indicados para consulta são referências das regras, não arquivos do projeto. Os dois livros-base são *Ordem Paranormal RPG — Livro de Regras v1.2* e *Tormenta20 — Livro Básico: Jogo do Ano*. *Arquivos Secretos*, *Sobrevivendo ao Horror v1.2*, *Heróis de Arton* e *Ameaças de Arton* são suplementos. Não copie os PDFs ou blocos extensos de regras para este repositório.
+
+## Rodar localmente
+
+O Laravel fica na raiz; o XAMPP fornece o MySQL. Inicie o MySQL no painel do XAMPP. Para testar a ficha nova, crie um banco vazio chamado `arca_do_aventureiro_laravel` com codificação `utf8mb4`. Isso preserva o banco da aplicação antiga. Na pasta do projeto, copie `.env.example` para `.env` se ainda não existir e confira `DB_DATABASE`, usuário e senha.
+
+```powershell
+composer install
+D:\xampp\php\php.exe artisan key:generate
+D:\xampp\php\php.exe artisan migrate --seed
+D:\xampp\php\php.exe artisan serve
+```
+
+Abra `http://127.0.0.1:8000` e crie uma conta de teste. A ficha nova usa as rotas do Laravel. O endereço do projeto em `localhost/rpg/...` ou a tela `templates/meus_personagens.php` abre a aplicação antiga, que procura tabelas legadas como `personagens_op`. Para testar a branch Laravel, mantenha `artisan serve` aberto e use a porta 8000.
+
+No Git Bash, com PHP e Composer disponíveis, o banco pode ser criado com `/d/Xampp/mysql/bin/mysql.exe -u root -e "CREATE DATABASE IF NOT EXISTS arca_do_aventureiro_laravel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"`. Ajuste a autenticação se o seu MySQL exigir senha.
 
 ## Como contribuir
 
