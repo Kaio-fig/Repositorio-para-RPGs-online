@@ -146,4 +146,60 @@ class TormentaCharacterTest extends TestCase
         $this->post(route('characters.store'), $data)->assertSessionHasErrors('power_ids');
         $this->assertDatabaseCount('characters', 0);
     }
+    public function test_power_catalog_is_repeatable_and_preserves_characters_and_homebrew(): void
+    {
+        $user = User::factory()->create();
+        $this->actingAs($user);
+        $this->post(route('characters.store'), $this->warrior())->assertSessionHasNoErrors();
+        $character = Character::firstOrFail();
+        $before = $character->powers()->pluck('catalog_entries.id')->sort()->values()->all();
+        $homebrew = CatalogEntry::create([
+            'game_system_id' => $this->systemId, 'owner_id' => $user->id,
+            'entry_type' => 'general_power', 'name' => 'Poder de teste',
+            'search_name' => 'poderdeteste', 'is_homebrew' => true,
+        ]);
+        $ids = CatalogEntry::where('game_system_id', $this->systemId)->orderBy('id')->pluck('id')->all();
+        $this->seed(\Database\Seeders\TormentaCatalogSeeder::class);
+        $this->assertSame($ids, CatalogEntry::where('game_system_id', $this->systemId)->orderBy('id')->pluck('id')->all());
+        $this->assertNotNull($homebrew->fresh());
+        $this->assertSame($before, $character->powers()->pluck('catalog_entries.id')->sort()->values()->all());
+        $catalog = json_decode(file_get_contents(database_path('seeders/data/t20_powers_basic.json')), true);
+        $this->assertCount(460, $catalog);
+        $this->assertEquals(['class_power' => 298, 'general_power' => 68, 'granted_power' => 72, 'tormenta_power' => 22],
+            array_count_values(array_column($catalog, 'entry_type')));
+        foreach ($catalog as $entry) {
+            $this->assertNotEmpty($entry['summary']);
+            $this->assertGreaterThan(0, $entry['source_page']);
+        }
+    }
+
+    public function test_power_prerequisites_and_origin_restrictions_are_enforced(): void
+    {
+        $this->actingAs(User::factory()->create());
+        $data = $this->warrior();
+        $data['level'] = 2;
+        $data['power_ids'] = [$this->id('general_power', 'Quebrar Aprimorado')];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('power_ids');
+        $data['power_ids'] = [$this->id('general_power', 'Estoico')];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('power_ids');
+        $data['level'] = 3;
+        $data['power_ids'] = $this->ids('general_power', ['Ataque Poderoso', 'Quebrar Aprimorado']);
+        $this->post(route('characters.store'), $data)->assertSessionHasNoErrors();
+    }
+
+    public function test_granted_power_must_match_deity_and_tormenta_prerequisites_are_checked(): void
+    {
+        $this->actingAs(User::factory()->create());
+        $data = $this->warrior();
+        $data['deity'] = 'Arsenal';
+        $data['granted_power_ids'] = [$this->id('granted_power', 'Coragem Total')];
+        $data['level'] = 2;
+        $data['power_ids'] = [$this->id('tormenta_power', 'Armamento Aberrante')];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('power_ids');
+        $data['power_ids'] = [$this->id('tormenta_power', 'Antenas')];
+        $this->post(route('characters.store'), $data)->assertSessionHasNoErrors();
+        $data['granted_power_ids'] = [$this->id('granted_power', 'Visão nas Trevas')];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('power_ids');
+    }
+
 }

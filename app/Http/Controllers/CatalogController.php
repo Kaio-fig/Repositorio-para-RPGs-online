@@ -14,7 +14,7 @@ class CatalogController extends Controller
 {
     private const TYPES = [
         'class', 'origin', 'trail', 'class_power', 'trail_power', 'general_power',
-        'paranormal_power', 'sacrifice_power', 'ritual', 'item', 'item_modification', 'skill', 'race', 'spell',
+        'granted_power', 'tormenta_power', 'paranormal_power', 'sacrifice_power', 'ritual', 'item', 'item_modification', 'skill', 'race', 'spell',
     ];
 
     public function index(Request $request): View

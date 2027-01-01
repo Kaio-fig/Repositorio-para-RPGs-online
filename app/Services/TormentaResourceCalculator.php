@@ -20,6 +20,8 @@ class TormentaResourceCalculator
         foreach ($powers as $power) {
             $hp += ($power['hp_per_level'] ?? 0) * $level;
             $mana += ($power['mana_per_two_levels'] ?? 0) * intdiv($level, 2);
+            $mana += ($power['mana_per_level'] ?? 0) * $level;
+            $mana += ($power['mana_odd_levels'] ?? 0) * intdiv($level + 1, 2);
         }
 
         return ['hp' => max(1, $hp), 'mana' => max(0, $mana)];

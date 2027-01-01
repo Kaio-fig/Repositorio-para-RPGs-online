@@ -16,7 +16,8 @@
         'bonus_skill_ids' => ['Perícias por Inteligência', ['skill']],
         'race_benefit_ids' => ['Versatilidade racial', ['skill', 'general_power']],
         'origin_benefit_ids' => ['Benefícios de origem', ['skill', 'general_power']],
-        'power_ids' => ['Poderes de nível', ['general_power', 'class_power']],
+        'power_ids' => ['Poderes de nível', ['general_power', 'class_power', 'tormenta_power']],
+        'granted_power_ids' => ['Poder concedido', ['granted_power']],
         'spell_ids' => ['Magias conhecidas', ['spell']],
         'memorized_spell_ids' => ['Magias memorizadas', ['spell']],
         'item_ids' => ['Equipamento', ['item']],
@@ -64,6 +65,22 @@
                     <label id="t20-path-label">Caminho do Arcanista
                         <select name="casting_path" id="t20-path"><option value="">Selecione</option><option value="mago" {{ $value('casting_path') === 'mago' ? 'selected' : '' }}>Mago</option></select>
                     </label>
+                    <label>Divindade (opcional)
+                        <select name="deity" id="t20-deity">
+                            <option value="">Sem divindade</option>
+                            @foreach (\App\Services\TormentaPowerRules::deitiesFor('Humano', '') as $deity)
+                                @php
+                                    $pairs = [];
+                                    foreach (['Humano', 'Elfo'] as $raceName) {
+                                        foreach (['Guerreiro', 'Arcanista'] as $className) {
+                                            if (in_array($deity, \App\Services\TormentaPowerRules::deitiesFor($raceName, $className), true)) $pairs[] = $raceName.'|'.$className;
+                                        }
+                                    }
+                                @endphp
+                                <option value="{{ $deity }}" data-pairs="{{ json_encode($pairs) }}" {{ $value('deity') === $deity ? 'selected' : '' }}>{{ $deity }}</option>
+                            @endforeach
+                        </select>
+                    </label>
                 </div>
             </section>
             <section class="panel form-section">
@@ -82,8 +99,9 @@
                     </div>
                 </fieldset>
             </section>
+            <p id="t20-spell-notice" class="muted small" role="status"></p>
             @foreach ($groups as $field => [$label, $types])
-                <section class="panel form-section t20-group" data-group="{{ $field }}" @if (in_array($field, ['power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'], true)) data-catalog-picker="{{ $label }}" @endif>
+                <section class="panel form-section t20-group" data-group="{{ $field }}" @if (in_array($field, ['power_ids', 'granted_power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'], true)) data-catalog-picker="{{ $label }}" @endif @if (in_array($field, ['spell_ids', 'memorized_spell_ids'], true)) data-catalog-spells @endif>
                     <details {{ in_array($field, ['class_skill_ids', 'origin_benefit_ids', 'race_benefit_ids'], true) ? 'open' : '' }}>
                         <summary>{{ $label }}</summary>
                         <p class="muted small t20-hint" data-hint="{{ $field }}"></p>
@@ -92,8 +110,12 @@
                                 <label class="t20-choice" data-entry-name="{{ $entry->name }}" data-entry-type="{{ $entry->entry_type }}" data-mechanics="{{ json_encode($entry->mechanics) }}" data-requirements="{{ json_encode($entry->requirements) }}">
                                     <input type="checkbox" name="{{ $field }}[]" value="{{ $entry->id }}" {{ $checked($field, $entry->id) ? 'checked' : '' }}>
                                     <span>{{ $entry->name }}@if ($entry->entry_type === 'spell') <small>· {{ $entry->mechanics['circle'] ?? '?' }}º círculo</small>@endif
-                                        @if (in_array($entry->entry_type, ['general_power', 'class_power'], true) && $entry->summary)
+                                        @if (in_array($entry->entry_type, ['general_power', 'class_power', 'granted_power', 'tormenta_power'], true) && $entry->summary)
                                             <small class="power-summary">{{ $entry->summary }}</small>
+                                            <small class="power-summary">{{ \App\Services\TormentaPowerRules::describe($entry->requirements ?? []) }}</small>
+                                            @if (isset($entry->requirements['configuration']) || isset($entry->requirements['specialization']))
+                                                <small class="power-summary">Seleção adicional indisponível nesta ficha.</small>
+                                            @endif
                                         @endif
                                     </span>
                                 </label>
@@ -102,6 +124,14 @@
                     </details>
                 </section>
             @endforeach
+            <label id="t20-increase-label" hidden>Aumento de Atributo
+                <select name="attribute_increase" id="t20-increase">
+                    <option value="">Selecione</option>
+                    @foreach ($attributeLabels as $key => $label)
+                        <option value="{{ $key }}" {{ $value('attribute_increase') === $key ? 'selected' : '' }}>{{ $label }}</option>
+                    @endforeach
+                </select>
+            </label>
             <button class="button" type="submit">{{ $editing ? 'Salvar alterações' : 'Salvar ficha' }}</button>
         </div>
     </div>

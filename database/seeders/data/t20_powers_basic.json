@@ -1,0 +1,6946 @@
+[
+  {
+    "entry_type": "class_power",
+    "name": "Arcano de Batalha",
+    "source_page": 38,
+    "summary": "Aplica o atributo de conjuração ao dano das magias.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arcano de Batalha"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Arcanista)",
+    "source_page": 38,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Caldeirão do Bruxo (Arcanista)",
+    "source_page": 38,
+    "summary": "Permite preparar poções e aperfeiçoá-las.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Caldeirão do Bruxo"
+    },
+    "requirements": {
+      "path": "bruxo",
+      "class": "Arcanista",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Conhecimento Mágico (Arcanista)",
+    "source_page": 38,
+    "summary": "Acrescenta magias ao repertório.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Conhecimento Mágico"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Contramágica Aprimorada (Arcanista)",
+    "source_page": 38,
+    "summary": "Permite anular magia como reação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Contramágica Aprimorada"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2,
+      "text": "Dissipar Magia",
+      "spell_required": "Dissipar Magia"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Envolto em Mistério (Arcanista)",
+    "source_page": 38,
+    "summary": "Melhora a influência sobre pessoas intimidadas pela aparência.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Envolto em Mistério"
+    },
+    "requirements": {
+      "path": "bruxo",
+      "class": "Arcanista",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Escriba Arcano (Arcanista)",
+    "source_page": 38,
+    "summary": "Permite aprender magia por escritos arcanos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Escriba Arcano"
+    },
+    "requirements": {
+      "path": "mago",
+      "class": "Arcanista",
+      "min_level": 2,
+      "text": "Mago, treinado em Ofício (escriba)",
+      "trained": "Ofício",
+      "specialization": "escriba"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Especialista em Escola (Arcanista)",
+    "source_page": 38,
+    "summary": "Aumenta a dificuldade de resistir a uma escola escolhida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Especialista em Escola"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2,
+      "text": "Bruxo ou Mago",
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Familiar (Arcanista)",
+    "source_page": 38,
+    "summary": "Concede um companheiro mágico com benefício escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Familiar"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fluxo de Mana (Arcanista)",
+    "source_page": 38,
+    "summary": "Permite sustentar efeitos com menos ações.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fluxo de Mana"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 10,
+      "text": "10º nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Foco Vital (Arcanista)",
+    "source_page": 38,
+    "summary": "O foco pode impedir que a queda a zero PV o derrube.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Foco Vital"
+    },
+    "requirements": {
+      "path": "bruxo",
+      "class": "Arcanista",
+      "min_level": 2,
+      "text": "Bruxo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fortalecimento Arcano (Arcanista)",
+    "source_page": 38,
+    "summary": "Eleva a dificuldade de resistência às magias.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fortalecimento Arcano"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 5,
+      "text": "5º nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Herança Aprimorada (Arcanista)",
+    "source_page": 38,
+    "summary": "Desbloqueia a herança intermediária da linhagem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Herança Aprimorada"
+    },
+    "requirements": {
+      "path": "feiticeiro",
+      "min_level": 6,
+      "class": "Arcanista",
+      "text": "Feiticeiro, 6º nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Herança Superior (Arcanista)",
+    "source_page": 38,
+    "summary": "Desbloqueia a herança avançada da linhagem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Herança Superior"
+    },
+    "requirements": {
+      "path": "feiticeiro",
+      "powers": [
+        "Herança Aprimorada"
+      ],
+      "class": "Arcanista",
+      "min_level": 11,
+      "text": "Herança Aprimorada, 11º nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Magia Pungente (Arcanista)",
+    "source_page": 38,
+    "summary": "Aumenta a dificuldade de resistir à magia ao gastar PM.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Magia Pungente"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre em Escola (Arcanista)",
+    "source_page": 38,
+    "summary": "Reduz o custo de magias de uma escola escolhida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre em Escola"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 8,
+      "text": "Especialista em Escola com a escola escolhida, 8º nível de arcanista",
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Poder Mágico (Arcanista)",
+    "source_page": 38,
+    "summary": "Amplia a reserva de mana a cada nível.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Poder Mágico",
+      "mana_per_level": 1
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Raio Arcano (Arcanista)",
+    "source_page": 39,
+    "summary": "Permite disparar energia de essência contra um alvo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Raio Arcano"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Raio Elemental (Arcanista)",
+    "source_page": 39,
+    "summary": "Altera o tipo de dano do raio arcano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Raio Elemental"
+    },
+    "requirements": {
+      "powers": [
+        "Raio Arcano"
+      ],
+      "class": "Arcanista",
+      "min_level": 2,
+      "text": "Raio Arcano"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Raio Poderoso (Arcanista)",
+    "source_page": 39,
+    "summary": "Amplia dano e alcance do raio arcano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Raio Poderoso"
+    },
+    "requirements": {
+      "powers": [
+        "Raio Arcano"
+      ],
+      "class": "Arcanista",
+      "min_level": 2,
+      "text": "Raio Arcano"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Tinta do Mago (Arcanista)",
+    "source_page": 39,
+    "summary": "Facilita a produção de pergaminhos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Tinta do Mago"
+    },
+    "requirements": {
+      "path": "mago",
+      "class": "Arcanista",
+      "min_level": 2,
+      "text": "Mago, treinado em Ofício (escriba)",
+      "trained": "Ofício",
+      "specialization": "escriba"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Alma de Bronze (Bárbaro)",
+    "source_page": 41,
+    "summary": "Concede PV temporários ao entrar em fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Alma de Bronze"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Bárbaro)",
+    "source_page": 41,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Brado Assustador (Bárbaro)",
+    "source_page": 41,
+    "summary": "Amedronta inimigos próximos com um brado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Brado Assustador"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2,
+      "text": "treinado em Intimidação",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Crítico Brutal (Bárbaro)",
+    "source_page": 41,
+    "summary": "Amplia o multiplicador crítico em ataques apropriados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Crítico Brutal"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 6,
+      "text": "6º nível de bárbaro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Destruidor (Bárbaro)",
+    "source_page": 41,
+    "summary": "Permite repetir resultados baixos de dano com armas de duas mãos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Destruidor"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2,
+      "text": "For 1",
+      "attribute": "strength",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Espírito Inquebrável (Bárbaro)",
+    "source_page": 41,
+    "summary": "Evita cair inconsciente durante a fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Espírito Inquebrável"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Esquiva Sobrenatural (Bárbaro)",
+    "source_page": 42,
+    "summary": "Permite reagir ao perigo mesmo desprevenido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Esquiva Sobrenatural"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Força Indomável (Bárbaro)",
+    "source_page": 42,
+    "summary": "Soma o nível a um teste de força ou Atletismo por PM.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Força Indomável"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Frenesi (Bárbaro)",
+    "source_page": 42,
+    "summary": "Concede ataque extra durante a fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Frenesi"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fúria da Savana (Bárbaro)",
+    "source_page": 42,
+    "summary": "Aumenta deslocamento e amplia a aplicação da fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fúria da Savana"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fúria Raivosa (Bárbaro)",
+    "source_page": 42,
+    "summary": "Permite prolongar a fúria com gasto de mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fúria Raivosa"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Poderoso (Bárbaro)",
+    "source_page": 42,
+    "summary": "Acrescenta dano a um ataque ao gastar PM.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Poderoso"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ímpeto (Bárbaro)",
+    "source_page": 42,
+    "summary": "Aumenta temporariamente o deslocamento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ímpeto"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Investida Imprudente (Bárbaro)",
+    "source_page": 42,
+    "summary": "Troca mais Defesa por acerto e dano na investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Investida Imprudente"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pele de Ferro (Bárbaro)",
+    "source_page": 42,
+    "summary": "Melhora a Defesa sem armadura pesada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pele de Ferro"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pele de Aço (Bárbaro)",
+    "source_page": 42,
+    "summary": "Aprimora a proteção de Pele de Ferro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pele de Aço"
+    },
+    "requirements": {
+      "min_level": 8,
+      "class": "Bárbaro",
+      "text": "Pele de Ferro, 8º nível de bárbaro",
+      "powers": [
+        "Pele de Ferro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sangue dos Inimigos (Bárbaro)",
+    "source_page": 42,
+    "summary": "Recupera fúria com feitos em combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sangue dos Inimigos"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Superstição (Bárbaro)",
+    "source_page": 42,
+    "summary": "Aumenta resistência a magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Superstição"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Totem Espiritual (Bárbaro)",
+    "source_page": 42,
+    "summary": "Concede mana e uma magia associada ao animal escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Totem Espiritual"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 4,
+      "text": "Sab 1, 4º nível de bárbaro",
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Vigor Primal (Bárbaro)",
+    "source_page": 42,
+    "summary": "Converte mana em recuperação de vida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Vigor Primal"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arte Mágica (Bardo)",
+    "source_page": 44,
+    "summary": "Melhora a dificuldade de resistir a habilidades durante a inspiração.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arte Mágica"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumentar Repertório (Bardo)",
+    "source_page": 44,
+    "summary": "Acrescenta magias das escolas permitidas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumentar Repertório"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Bardo)",
+    "source_page": 44,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Dança das Lâminas (Bardo)",
+    "source_page": 44,
+    "summary": "Combina conjuração e ataque com gasto de mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Dança das Lâminas"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 10,
+      "text": "Esgrima Mágica, 10º nível de bardo",
+      "powers": [
+        "Esgrima Mágica"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Esgrima Mágica (Bardo)",
+    "source_page": 44,
+    "summary": "Usa Carisma com armas leves durante a inspiração.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Esgrima Mágica"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Estrelato (Bardo)",
+    "source_page": 44,
+    "summary": "Concede reconhecimento público por suas apresentações.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Estrelato"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 6,
+      "text": "6º nível de bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fascinar em Massa (Bardo)",
+    "source_page": 44,
+    "summary": "Amplia a música de fascinação para vários alvos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fascinar em Massa"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "text": "Música: Balada Fascinante",
+      "powers": [
+        "Música: Balada Fascinante"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Melodia Restauradora (Bardo)",
+    "source_page": 45,
+    "summary": "Acrescenta recuperação à melodia curativa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Melodia Restauradora"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "text": "Música: Melodia Curativa",
+      "powers": [
+        "Música: Melodia Curativa"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre dos Sussurros (Bardo)",
+    "source_page": 45,
+    "summary": "Melhora a coleta e disseminação de rumores.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre dos Sussurros"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "text": "Car 1, treinado em Enganação e Investigação",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Paródia (Bardo)",
+    "source_page": 45,
+    "summary": "Permite reproduzir uma magia observada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Paródia"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Prestidigitação (Bardo)",
+    "source_page": 45,
+    "summary": "Permite conjurar com gestos discretos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Prestidigitação"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 6,
+      "text": "6º nível de bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Elemental (Bardo)",
+    "source_page": 45,
+    "summary": "Acrescenta dano elemental a ataques durante uma magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Elemental"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "text": "Golpe Mágico",
+      "powers": [
+        "Golpe Mágico"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Mágico (Bardo)",
+    "source_page": 45,
+    "summary": "Combina magia e ataque corpo a corpo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Mágico"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "text": "Esgrima Mágica",
+      "powers": [
+        "Esgrima Mágica"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inspiração Marcial (Bardo)",
+    "source_page": 45,
+    "summary": "Estende a inspiração aos ataques e ao dano dos aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inspiração Marcial"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Lendas e Histórias (Bardo)",
+    "source_page": 45,
+    "summary": "Melhora o conhecimento sobre pessoas e acontecimentos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Lendas e Histórias"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "text": "Int 1",
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Manipular (Bardo)",
+    "source_page": 45,
+    "summary": "Permite influenciar atitudes por meio da música.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Manipular"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2,
+      "text": "Música: Balada Fascinante",
+      "powers": [
+        "Música: Balada Fascinante"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Manipular em Massa (Bardo)",
+    "source_page": 45,
+    "summary": "Amplia a influência musical para vários alvos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Manipular em Massa"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 10,
+      "text": "Fascinar em Massa, Manipular, 10º nível de bardo",
+      "powers": [
+        "Fascinar em Massa",
+        "Manipular"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Música: Balada Fascinante (Bardo)",
+    "source_page": 45,
+    "summary": "Fascina um alvo com uma apresentação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Música: Balada Fascinante"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Música: Canção Assustadora (Bardo)",
+    "source_page": 45,
+    "summary": "Assusta criaturas com uma apresentação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Música: Canção Assustadora"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Música: Melodia Curativa (Bardo)",
+    "source_page": 45,
+    "summary": "Recupera PV de quem escuta.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Música: Melodia Curativa"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Apostador (Bucaneiro)",
+    "source_page": 47,
+    "summary": "Melhora jogatina e permite arriscar em jogos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Apostador"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "treinado em Jogatina",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ataque Acrobático (Bucaneiro)",
+    "source_page": 47,
+    "summary": "Acrescenta dano após uma manobra acrobática.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ataque Acrobático"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Bucaneiro)",
+    "source_page": 47,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aventureiro Ávido (Bucaneiro)",
+    "source_page": 47,
+    "summary": "Amplia sua eficiência em aventuras com bravatas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aventureiro Ávido"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Abusar dos Fracos (Bucaneiro)",
+    "source_page": 47,
+    "summary": "Melhora ataques contra inimigos debilitados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Abusar dos Fracos"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "Flagelo dos Mares",
+      "powers": [
+        "Flagelo dos Mares"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Amigos no Porto (Bucaneiro)",
+    "source_page": 47,
+    "summary": "Facilita obter ajuda em comunidades portuárias.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Amigos no Porto"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 6,
+      "text": "Car 1, 6º nível de bucaneiro",
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aparar (Bucaneiro)",
+    "source_page": 47,
+    "summary": "Permite reagir a um ataque para evitar o dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aparar"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "Esgrimista",
+      "powers": [
+        "Esgrimista"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bravata Audaz (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Oferece uma meta arriscada para recuperar mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bravata Audaz"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bravata Imprudente (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Oferece uma bravata de risco elevado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bravata Imprudente"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "En Garde (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Melhora a postura de duelo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "En Garde"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "Esgrimista",
+      "powers": [
+        "Esgrimista"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Esgrimista (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Melhora a luta com determinadas armas de esgrima.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Esgrimista"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "Int 1",
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Flagelo dos Mares (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Amplia o dano contra inimigos enfraquecidos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Flagelo dos Mares"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "treinado em Intimidação",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Folião (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Melhora interações em festas e celebrações.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Folião"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "Car 1",
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Grudar o Cano (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Melhora disparos em alcance curto.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Grudar o Cano"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2,
+      "text": "treinado em Luta, Pistoleiro",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "powers": [
+        "Pistoleiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pernas do Mar (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Reduz dificuldades de agir sobre embarcações.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pernas do Mar"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pistoleiro (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Aprimora o uso de armas de fogo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pistoleiro"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Presença Paralisante (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Pode deter um inimigo com intimidação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Presença Paralisante"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 4,
+      "text": "Car 1, 4º nível de bucaneiro",
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ripostar (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Permite atacar após aparar.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ripostar"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 12,
+      "text": "Aparar, 12º nível de bucaneiro",
+      "powers": [
+        "Aparar"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Touché (Bucaneiro)",
+    "source_page": 48,
+    "summary": "Acrescenta uma resposta ofensiva ao combate de esgrima.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Touché"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 10,
+      "text": "Esgrimista, 10º nível de bucaneiro",
+      "powers": [
+        "Esgrimista"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ambidestria (Caçador)",
+    "source_page": 50,
+    "summary": "Permite atacar com duas armas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ambidestria"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2,
+      "text": "Des 2",
+      "attribute": "dexterity",
+      "minimum": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadilha: Arataca (Caçador)",
+    "source_page": 50,
+    "summary": "Prepara uma armadilha que suspende a presa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadilha: Arataca"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadilha: Espinhos (Caçador)",
+    "source_page": 50,
+    "summary": "Prepara uma área que dificulta a passagem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadilha: Espinhos"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadilha: Laço (Caçador)",
+    "source_page": 50,
+    "summary": "Prepara uma armadilha para prender o alvo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadilha: Laço"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadilha: Rede (Caçador)",
+    "source_page": 50,
+    "summary": "Prepara uma rede para imobilizar a presa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadilha: Rede"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadilheiro (Caçador)",
+    "source_page": 50,
+    "summary": "Aprimora a preparação e uso de armadilhas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadilheiro"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 5,
+      "text": "um poder de armadilha, 5º nível de caçador",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arqueiro (Caçador)",
+    "source_page": 50,
+    "summary": "Acrescenta Sabedoria ao dano à distância.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arqueiro"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2,
+      "text": "Sab 1",
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Caçador)",
+    "source_page": 50,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bote (Caçador)",
+    "source_page": 50,
+    "summary": "Permite atacar ao sair de uma emboscada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bote"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Camuflagem (Caçador)",
+    "source_page": 50,
+    "summary": "Melhora a ocultação em terreno natural.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Camuflagem"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 6,
+      "text": "6º nível de caçador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Chuva de Lâminas (Caçador)",
+    "source_page": 50,
+    "summary": "Permite uma sequência de ataques com duas armas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Chuva de Lâminas"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Companheiro Animal (Caçador)",
+    "source_page": 51,
+    "summary": "Recebe auxílio de um animal escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Companheiro Animal"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2,
+      "text": "Car 1, treinado em Adestramento",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Elo com a Natureza (Caçador)",
+    "source_page": 51,
+    "summary": "Acrescenta Sabedoria à mana e concede magia natural.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Elo com a Natureza"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 3,
+      "text": "Sab 1, 3º nível de caçador",
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Emboscar (Caçador)",
+    "source_page": 51,
+    "summary": "Permite agir antes dos inimigos em emboscadas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Emboscar"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2,
+      "text": "treinado em Furtividade",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Empatia Selvagem (Caçador)",
+    "source_page": 51,
+    "summary": "Facilita lidar com animais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Empatia Selvagem"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Escaramuça (Caçador)",
+    "source_page": 51,
+    "summary": "Melhora ataques depois de se deslocar.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Escaramuça"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 6,
+      "text": "Des 2, 6º nível de caçador",
+      "attribute": "dexterity",
+      "minimum": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Escaramuça Superior (Caçador)",
+    "source_page": 51,
+    "summary": "Amplia a vantagem de lutar em movimento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Escaramuça Superior"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 12,
+      "text": "Escaramuça, 12º nível de caçador",
+      "powers": [
+        "Escaramuça"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Espreitar (Caçador)",
+    "source_page": 51,
+    "summary": "Melhora a perseguição de uma presa marcada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Espreitar"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ervas Curativas (Caçador)",
+    "source_page": 51,
+    "summary": "Prepara ervas para recuperar vida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ervas Curativas"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ímpeto (Caçador)",
+    "source_page": 51,
+    "summary": "Aumenta temporariamente o deslocamento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ímpeto"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inimigo de (Criatura) (Caçador)",
+    "source_page": 51,
+    "summary": "Melhora o combate contra um tipo de criatura escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inimigo de (Criatura)"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Olho do Falcão (Caçador)",
+    "source_page": 51,
+    "summary": "Amplia a eficiência de ataques à distância.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Olho do Falcão"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Autoridade Feudal (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Obtém apoio ligado ao título e às terras.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Autoridade Feudal"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 6,
+      "text": "6º nível de cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Desprezar os Covardes (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Melhora a resistência a efeitos de medo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Desprezar os Covardes"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Escudeiro (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Recebe auxílio de um parceiro escudeiro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Escudeiro"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Especialização em Armadura (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Melhora a proteção de armaduras.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Especialização em Armadura"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 12,
+      "text": "12º nível de cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Estandarte (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Inspira aliados com um símbolo de batalha.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Estandarte"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 14,
+      "text": "Título, 14º nível de cavaleiro",
+      "powers": [
+        "Título"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Etiqueta (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Melhora a diplomacia e o trato social.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Etiqueta"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Investida Destruidora (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Acrescenta dano a uma investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Investida Destruidora"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Montaria Corajosa (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Melhora os ataques de sua montaria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Montaria Corajosa"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2,
+      "text": "Montaria",
+      "powers": [
+        "Montaria"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pajem (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Recebe auxílio de um parceiro pajem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pajem"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Aríete Implacável (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Melhora investidas enquanto a postura durar.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Aríete Implacável"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Castigo de Ferro (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Reage a ataques contra aliados próximos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Castigo de Ferro"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Foco de Batalha (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Ganha mana temporária ao ser atacado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Foco de Batalha"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Muralha Intransponível (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Melhora a Defesa com escudo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Muralha Intransponível"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Provocação Petulante (Cavaleiro)",
+    "source_page": 54,
+    "summary": "Atrai a atenção de inimigos próximos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Provocação Petulante"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Torre Inabalável (Cavaleiro)",
+    "source_page": 55,
+    "summary": "Resiste a deslocamentos forçados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Torre Inabalável"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Solidez (Cavaleiro)",
+    "source_page": 55,
+    "summary": "Aplica a proteção do escudo a testes de resistência.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Solidez"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Título (Cavaleiro)",
+    "source_page": 55,
+    "summary": "Concede um título de nobreza.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Título"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 10,
+      "text": "Autoridade Feudal, 10º nível de cavaleiro, ter conquistado terras ou realizado um serviço para um nobre que possa se tornar seu suserano",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "powers": [
+        "Autoridade Feudal"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Torre Armada (Cavaleiro)",
+    "source_page": 55,
+    "summary": "Reforça a defesa depois de um ataque inimigo falhar.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Torre Armada"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bastião (Cavaleiro)",
+    "source_page": 55,
+    "summary": "Reduz dano enquanto usa armadura pesada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bastião"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Montaria (Cavaleiro)",
+    "source_page": 55,
+    "summary": "Concede um cavalo de guerra.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Montaria"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Abençoar Arma (Clérigo)",
+    "source_page": 57,
+    "summary": "Melhora o uso da arma preferida da divindade.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Abençoar Arma"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Clérigo)",
+    "source_page": 57,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Autoridade Eclesiástica (Clérigo)",
+    "source_page": 57,
+    "summary": "Concede influência formal dentro da igreja.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Autoridade Eclesiástica"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 5,
+      "text": "5º nível de clérigo, devoto de um deus maior",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Canalizar Energia Positiva/Negativa (Clérigo)",
+    "source_page": 57,
+    "summary": "Libera energia divina em área.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Canalizar Energia Positiva/Negativa"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Canalizar Amplo (Clérigo)",
+    "source_page": 58,
+    "summary": "Aumenta a área da energia canalizada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Canalizar Amplo"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2,
+      "text": "Canalizar Energia Positiva ou Negativa",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Comunhão Vital (Clérigo)",
+    "source_page": 58,
+    "summary": "Distribui parte da cura a outro alvo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Comunhão Vital"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Conhecimento Mágico (Clérigo)",
+    "source_page": 58,
+    "summary": "Acrescenta magias divinas ao repertório.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Conhecimento Mágico"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Expulsar/Comandar Mortos-Vivos (Clérigo)",
+    "source_page": 58,
+    "summary": "Afasta ou controla mortos-vivos com energia divina.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Expulsar/Comandar Mortos-Vivos"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2,
+      "text": "Canalizar Energia Positiva ou Negativa",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Liturgia Mágica (Clérigo)",
+    "source_page": 58,
+    "summary": "Melhora a conjuração após uma oração.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Liturgia Mágica"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Magia Sagrada/Profana (Clérigo)",
+    "source_page": 58,
+    "summary": "Altera o tipo de dano de magias divinas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Magia Sagrada/Profana"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre Celebrante (Clérigo)",
+    "source_page": 58,
+    "summary": "Amplia o público e os efeitos de uma missa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre Celebrante"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 12,
+      "text": "qualquer poder de Missa, 12º nível de clérigo",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Bênção da Vida (Clérigo)",
+    "source_page": 58,
+    "summary": "Concede vida temporária aos participantes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Bênção da Vida"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Chamado às Armas (Clérigo)",
+    "source_page": 58,
+    "summary": "Melhora ataques e dano dos participantes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Chamado às Armas"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Elevação do Espírito (Clérigo)",
+    "source_page": 58,
+    "summary": "Concede mana temporária aos participantes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Elevação do Espírito"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Escudo Divino (Clérigo)",
+    "source_page": 58,
+    "summary": "Melhora a Defesa e a resistência dos participantes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Escudo Divino"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Superar as Limitações (Clérigo)",
+    "source_page": 58,
+    "summary": "Concede um bônus a um teste dos participantes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Superar as Limitações"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Prece de Combate (Clérigo)",
+    "source_page": 58,
+    "summary": "Combina uma magia divina sobre si com um ataque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Prece de Combate"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Símbolo Sagrado Energizado (Clérigo)",
+    "source_page": 58,
+    "summary": "Energiza o símbolo para reforçar a conjuração.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Símbolo Sagrado Energizado"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aspecto do Inverno (Druida)",
+    "source_page": 61,
+    "summary": "Concede magia ligada ao inverno.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aspecto do Inverno"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aspecto do Outono (Druida)",
+    "source_page": 61,
+    "summary": "Concede magia ligada ao outono.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aspecto do Outono"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aspecto da Primavera (Druida)",
+    "source_page": 61,
+    "summary": "Concede magia ligada à primavera.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aspecto da Primavera"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aspecto do Verão (Druida)",
+    "source_page": 61,
+    "summary": "Concede magia ligada ao verão.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aspecto do Verão"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Druida)",
+    "source_page": 61,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Companheiro Animal (Druida)",
+    "source_page": 61,
+    "summary": "Recebe auxílio de um animal escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Companheiro Animal"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Companheiro Animal Aprimorado (Druida)",
+    "source_page": 62,
+    "summary": "Acrescenta um segundo tipo ao companheiro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Companheiro Animal Aprimorado"
+    },
+    "requirements": {
+      "powers": [
+        "Companheiro Animal"
+      ],
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Companheiro Animal Lendário (Druida)",
+    "source_page": 62,
+    "summary": "Amplia os benefícios do companheiro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Companheiro Animal Lendário"
+    },
+    "requirements": {
+      "powers": [
+        "Companheiro Animal Aprimorado"
+      ],
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Companheiro Animal Mágico (Druida)",
+    "source_page": 62,
+    "summary": "Acrescenta um tipo mágico ao companheiro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Companheiro Animal Mágico"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 8,
+      "text": "Companheiro Animal, 8º nível de druida",
+      "powers": [
+        "Companheiro Animal"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Coração da Selva (Druida)",
+    "source_page": 62,
+    "summary": "Fortalece efeitos de veneno.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Coração da Selva"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Espírito dos Equinócios (Druida)",
+    "source_page": 62,
+    "summary": "Equilibra resultados de testes com energia natural.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Espírito dos Equinócios"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 10,
+      "text": "Aspecto da Primavera, Aspecto do Outono, 10º nível de druida",
+      "powers": [
+        "Aspecto da Primavera",
+        "Aspecto do Outono"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Espírito dos Solstícios (Druida)",
+    "source_page": 62,
+    "summary": "Amplia efeitos de magias ao gastar mais mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Espírito dos Solstícios"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 10,
+      "text": "Aspecto do Inverno, Aspecto do Verão, 10º nível de druida",
+      "powers": [
+        "Aspecto do Inverno",
+        "Aspecto do Verão"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Força dos Penhascos (Druida)",
+    "source_page": 62,
+    "summary": "Melhora Fortitude e reduz dano em contato com o solo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Força dos Penhascos"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 4,
+      "text": "4º nível de druida"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Primal (Druida)",
+    "source_page": 62,
+    "summary": "Permite uma forma selvagem primal.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Primal"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 18,
+      "text": "18º nível de druida"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Selvagem (Druida)",
+    "source_page": 62,
+    "summary": "Permite assumir formas de animais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Selvagem"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Selvagem Aprimorada (Druida)",
+    "source_page": 62,
+    "summary": "Desbloqueia formas animais mais fortes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Selvagem Aprimorada"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 6,
+      "text": "Forma Selvagem, 6º nível de druida",
+      "powers": [
+        "Forma Selvagem"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Selvagem Superior (Druida)",
+    "source_page": 62,
+    "summary": "Desbloqueia formas animais superiores.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Selvagem Superior"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 12,
+      "text": "Forma Selvagem Aprimorada, 12º nível de druida",
+      "powers": [
+        "Forma Selvagem Aprimorada"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Liberdade da Pradaria (Druida)",
+    "source_page": 62,
+    "summary": "Melhora Reflexos e a conjuração ao ar livre.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Liberdade da Pradaria"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Magia Natural (Druida)",
+    "source_page": 62,
+    "summary": "Permite lançar magias na forma selvagem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Magia Natural"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2,
+      "text": "Forma Selvagem",
+      "powers": [
+        "Forma Selvagem"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Presas Afiadas (Druida)",
+    "source_page": 63,
+    "summary": "Amplia a margem de crítico de armas naturais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Presas Afiadas"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Segredos da Natureza (Druida)",
+    "source_page": 63,
+    "summary": "Acrescenta magias de escolas ligadas à natureza.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Segredos da Natureza"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Tranquilidade dos Lagos (Druida)",
+    "source_page": 63,
+    "summary": "Melhora Vontade e oferece proteção com água.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Tranquilidade dos Lagos"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ambidestria",
+    "source_page": 65,
+    "summary": "Permite atacar com duas armas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ambidestria"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 2,
+      "class": "Guerreiro",
+      "min_level": 2,
+      "text": "Des 2"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arqueiro",
+    "source_page": 65,
+    "summary": "Acrescenta Sabedoria ao dano à distância.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arqueiro"
+    },
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1,
+      "class": "Guerreiro",
+      "min_level": 2,
+      "text": "Sab 1"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ataque Reflexo (Guerreiro)",
+    "source_page": 65,
+    "summary": "Reage ao movimento ou descuido de um inimigo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ataque Reflexo"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1,
+      "class": "Guerreiro",
+      "min_level": 2,
+      "text": "Des 1"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Guerreiro)",
+    "source_page": 65,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bater e Correr (Guerreiro)",
+    "source_page": 65,
+    "summary": "Permite continuar o deslocamento após uma investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bater e Correr"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Destruidor (Guerreiro)",
+    "source_page": 65,
+    "summary": "Permite repetir resultados baixos de dano com armas de duas mãos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Destruidor"
+    },
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 1,
+      "class": "Guerreiro",
+      "min_level": 2,
+      "text": "For 1"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Esgrimista (Guerreiro)",
+    "source_page": 65,
+    "summary": "Acrescenta Inteligência ao dano de armas leves ou ágeis.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Esgrimista"
+    },
+    "requirements": {
+      "attribute": "intelligence",
+      "minimum": 1,
+      "class": "Guerreiro",
+      "min_level": 2,
+      "text": "Int 1"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Especialização em Arma (Guerreiro)",
+    "source_page": 65,
+    "summary": "Melhora o dano de uma arma escolhida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Especialização em Arma"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Especialização em Armadura (Guerreiro)",
+    "source_page": 65,
+    "summary": "Reduz dano com armadura pesada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Especialização em Armadura"
+    },
+    "requirements": {
+      "min_level": 12,
+      "class": "Guerreiro",
+      "text": "12º nível de guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe de Raspão (Guerreiro)",
+    "source_page": 65,
+    "summary": "Causa parte do dano mesmo ao errar um ataque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe de Raspão"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Demolidor (Guerreiro)",
+    "source_page": 65,
+    "summary": "Ajuda a quebrar objetos e superar sua redução de dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Demolidor"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Pessoal (Guerreiro)",
+    "source_page": 65,
+    "summary": "Permite personalizar uma técnica de ataque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Pessoal"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ímpeto (Guerreiro)",
+    "source_page": 66,
+    "summary": "Converte mana em uma ação adicional.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ímpeto"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre em Arma (Guerreiro)",
+    "source_page": 66,
+    "summary": "Aprimora a maestria com uma arma escolhida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre em Arma"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 12,
+      "text": "Especialização em Arma com a arma escolhida, 12º nível de guerreiro",
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Planejamento Marcial (Guerreiro)",
+    "source_page": 66,
+    "summary": "Melhora a iniciativa e a preparação para combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Planejamento Marcial"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 10,
+      "text": "treinado em Guerra, 10º nível de guerreiro",
+      "trained": "Guerra"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Romper Resistências (Guerreiro)",
+    "source_page": 66,
+    "summary": "Ajuda ataques a superar reduções de dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Romper Resistências"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Solidez (Guerreiro)",
+    "source_page": 66,
+    "summary": "Se estiver com escudo, reforça testes de resistência.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Solidez"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Tornado de Dor (Guerreiro)",
+    "source_page": 66,
+    "summary": "Permite atingir inimigos próximos com um ataque giratório.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Tornado de Dor"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 6,
+      "text": "6º nível de guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Valentão (Guerreiro)",
+    "source_page": 66,
+    "summary": "Melhora a eficiência de ataques contra inimigos vulneráveis.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Valentão"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Agite Antes de Usar (Inventor)",
+    "source_page": 68,
+    "summary": "Melhora o efeito de preparados alquímicos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Agite Antes de Usar"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "treinado em Ofício (alquimista)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ajuste de Mira (Inventor)",
+    "source_page": 68,
+    "summary": "Aprimora o uso de armas de disparo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ajuste de Mira"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Balística",
+      "powers": [
+        "Balística"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Alquimista de Batalha (Inventor)",
+    "source_page": 68,
+    "summary": "Acrescenta Inteligência ao dano de preparados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Alquimista de Batalha"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Alquimista Iniciado",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Alquimista Iniciado (Inventor)",
+    "source_page": 68,
+    "summary": "Amplia a prática de alquimia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Alquimista Iniciado"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Int 1, Sab 1, treinado em Ofício (alquimista)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armeiro (Inventor)",
+    "source_page": 68,
+    "summary": "Aprimora o trabalho com armas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armeiro"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "treinado em Luta e Ofício (armeiro)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ativação Rápida (Inventor)",
+    "source_page": 68,
+    "summary": "Reduz o tempo para ativar invenções.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ativação Rápida"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 7,
+      "text": "Engenhoqueiro, 7º nível de inventor",
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Inventor)",
+    "source_page": 68,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Autômato (Inventor)",
+    "source_page": 69,
+    "summary": "Constrói um parceiro mecânico.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Autômato"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Engenhoqueiro",
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Autômato Prototipado (Inventor)",
+    "source_page": 69,
+    "summary": "Melhora o autômato com recursos experimentais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Autômato Prototipado"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Autômato",
+      "powers": [
+        "Autômato"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Balística (Inventor)",
+    "source_page": 69,
+    "summary": "Aprimora o dano de armas de fogo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Balística"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "treinado em Pontaria e Ofício (armeiro)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "powers": [
+        "Armeiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Blindagem (Inventor)",
+    "source_page": 69,
+    "summary": "Melhora a proteção de armaduras.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Blindagem"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 8,
+      "text": "Couraceiro, 8º nível de inventor",
+      "powers": [
+        "Couraceiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Cano Raiado (Inventor)",
+    "source_page": 69,
+    "summary": "Aumenta a eficiência de disparos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Cano Raiado"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 5,
+      "text": "Balística, 5º nível de inventor",
+      "powers": [
+        "Balística"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Catalisador Instável (Inventor)",
+    "source_page": 69,
+    "summary": "Amplia o efeito de preparados com risco adicional.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Catalisador Instável"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Alquimista Iniciado",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Chutes e Palavrões (Inventor)",
+    "source_page": 69,
+    "summary": "Ajuda a improvisar reparos em objetos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Chutes e Palavrões"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Engenhoqueiro",
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Conhecimento de Fórmulas (Inventor)",
+    "source_page": 69,
+    "summary": "Acrescenta fórmulas ao repertório.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Conhecimento de Fórmulas"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Alquimista Iniciado",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Couraceiro (Inventor)",
+    "source_page": 69,
+    "summary": "Aprimora o uso de armaduras.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Couraceiro"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "treinado em Ofício (armeiro)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "powers": [
+        "Armeiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Engenhoqueiro (Inventor)",
+    "source_page": 69,
+    "summary": "Permite construir engenhocas de magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Engenhoqueiro"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Int 3, treinado em Ofício (engenhoqueiro)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "intelligence",
+      "minimum": 3
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Farmacêutico (Inventor)",
+    "source_page": 69,
+    "summary": "Melhora preparados de recuperação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Farmacêutico"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Sab 1, treinado em Ofício (alquimista)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ferreiro (Inventor)",
+    "source_page": 69,
+    "summary": "Aprimora a fabricação de armas e armaduras.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ferreiro"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 5,
+      "text": "Armeiro, 5º nível de inventor",
+      "powers": [
+        "Armeiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Granadeiro (Inventor)",
+    "source_page": 69,
+    "summary": "Melhora o uso de preparados arremessados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Granadeiro"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Alquimista de Batalha",
+      "powers": [
+        "Alquimista de Batalha"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Homúnculo (Inventor)",
+    "source_page": 69,
+    "summary": "Cria um pequeno parceiro artificial.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Homúnculo"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Alquimista Iniciado",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Invenção Potente (Inventor)",
+    "source_page": 69,
+    "summary": "Amplia a dificuldade de resistir às invenções.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Invenção Potente"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Maestria em Perícia (Inventor)",
+    "source_page": 69,
+    "summary": "Permite obter resultados previsíveis em uma perícia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Maestria em Perícia"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Manutenção Eficiente (Inventor)",
+    "source_page": 69,
+    "summary": "Melhora reparos em equipamentos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Manutenção Eficiente"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 5,
+      "text": "Engenhoqueiro, 5º nível de inventor",
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre Alquimista (Inventor)",
+    "source_page": 69,
+    "summary": "Aprimora preparados alquímicos avançados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre Alquimista"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre Cuca (Inventor)",
+    "source_page": 69,
+    "summary": "Aprimora a fabricação de alimentos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre Cuca"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "treinado em Ofício (cozinheiro)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mistura Fervilhante (Inventor)",
+    "source_page": 69,
+    "summary": "Combina efeitos de preparados alquímicos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mistura Fervilhante"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 5,
+      "text": "Alquimista Iniciado, 5º nível de inventor",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Oficina de Campo (Inventor)",
+    "source_page": 70,
+    "summary": "Monta uma oficina temporária em viagem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Oficina de Campo"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "treinado em Ofício (armeiro)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "powers": [
+        "Armeiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pedra de Amolar (Inventor)",
+    "source_page": 70,
+    "summary": "Prepara uma arma para causar mais dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pedra de Amolar"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Armeiro",
+      "powers": [
+        "Armeiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Síntese Rápida (Inventor)",
+    "source_page": 70,
+    "summary": "Reduz o tempo de fabricação de preparados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Síntese Rápida"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 2,
+      "text": "Alquimista Iniciado",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Assassinar (Ladino)",
+    "source_page": 73,
+    "summary": "Amplia o dano de um ataque preparado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Assassinar"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 5,
+      "text": "5º nível de ladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Ladino)",
+    "source_page": 73,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Contatos no Submundo (Ladino)",
+    "source_page": 73,
+    "summary": "Obtém ajuda e informações no submundo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Contatos no Submundo"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Emboscar (Ladino)",
+    "source_page": 73,
+    "summary": "Permite agir antes dos inimigos em emboscadas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Emboscar"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "treinado em Furtividade",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Escapista (Ladino)",
+    "source_page": 73,
+    "summary": "Melhora a fuga de amarras e agarrões.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Escapista"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fuga Formidável (Ladino)",
+    "source_page": 73,
+    "summary": "Permite escapar de situações perigosas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fuga Formidável"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Gatuno (Ladino)",
+    "source_page": 74,
+    "summary": "Melhora a movimentação em fugas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Gatuno"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ladrão Arcano (Ladino)",
+    "source_page": 74,
+    "summary": "Permite roubar energia de magia ao causar dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ladrão Arcano"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 13,
+      "text": "Roubo de Mana, 13º nível de ladino",
+      "powers": [
+        "Roubo de Mana"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mão na Boca (Ladino)",
+    "source_page": 74,
+    "summary": "Dificulta que uma vítima peça ajuda.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mão na Boca"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "treinado em Luta",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mãos Rápidas (Ladino)",
+    "source_page": 74,
+    "summary": "Acelera o uso de perícias manuais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mãos Rápidas"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "Des 2, treinado em Ladinagem",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "dexterity",
+      "minimum": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mente Criminosa (Ladino)",
+    "source_page": 74,
+    "summary": "Aprimora conhecimentos e perícias criminosas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mente Criminosa"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "Int 1",
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Oportunismo (Ladino)",
+    "source_page": 74,
+    "summary": "Permite aproveitar uma abertura para atacar.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Oportunismo"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 6,
+      "text": "6º nível de ladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Rolamento Defensivo (Ladino)",
+    "source_page": 74,
+    "summary": "Reduz dano com uma reação defensiva.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Rolamento Defensivo"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "treinado em Reflexos",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Roubo de Mana (Ladino)",
+    "source_page": 74,
+    "summary": "Recupera mana ao causar dano furtivo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Roubo de Mana"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 7,
+      "text": "Truque Mágico, 7º nível de ladino",
+      "powers": [
+        "Truque Mágico"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Saqueador de Tumbas (Ladino)",
+    "source_page": 74,
+    "summary": "Melhora a exploração de ruínas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Saqueador de Tumbas"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sombra (Ladino)",
+    "source_page": 74,
+    "summary": "Facilita seguir pessoas sem ser percebido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sombra"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "treinado em Furtividade",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Truque Mágico (Ladino)",
+    "source_page": 74,
+    "summary": "Concede uma magia escolhida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Truque Mágico"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "Int 1",
+      "configuration": "Escolha adicional ainda não implementada",
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Velocidade Ladina (Ladino)",
+    "source_page": 74,
+    "summary": "Concede movimento adicional em situações favoráveis.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Velocidade Ladina"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "Des 2, treinado em Iniciativa",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "dexterity",
+      "minimum": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Veneno Persistente (Ladino)",
+    "source_page": 74,
+    "summary": "Prolonga o efeito de venenos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Veneno Persistente"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 8,
+      "text": "Veneno Potente, 8º nível de ladino",
+      "powers": [
+        "Veneno Potente"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Veneno Potente (Ladino)",
+    "source_page": 74,
+    "summary": "Aumenta a eficácia de venenos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Veneno Potente"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 2,
+      "text": "treinado em Ofício (alquimista)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arma Improvisada (Lutador)",
+    "source_page": 76,
+    "summary": "Melhora ataques com objetos improvisados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arma Improvisada"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Até Acertar (Lutador)",
+    "source_page": 76,
+    "summary": "Permite insistir em ataques com gasto de mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Até Acertar"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Lutador)",
+    "source_page": 76,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Braços Calejados (Lutador)",
+    "source_page": 76,
+    "summary": "Aprimora ataques desarmados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Braços Calejados"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Cabeçada (Lutador)",
+    "source_page": 76,
+    "summary": "Acrescenta um ataque de cabeça.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Cabeçada"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Chave (Lutador)",
+    "source_page": 76,
+    "summary": "Melhora a luta contra um alvo agarrado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Chave"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Confiança dos Ringues (Lutador)",
+    "source_page": 76,
+    "summary": "Melhora testes ao enfrentar adversários.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Confiança dos Ringues"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 8,
+      "text": "8º nível de lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Convencido (Lutador)",
+    "source_page": 76,
+    "summary": "Aprimora a presença e a autoconfiança.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Convencido"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Baixo (Lutador)",
+    "source_page": 76,
+    "summary": "Permite um golpe desleal para prejudicar o alvo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Baixo"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Trincado (Lutador)",
+    "source_page": 77,
+    "summary": "Aumenta a resistência física.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Trincado"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 10,
+      "text": "Con 3, Sarado, 10º nível de lutador",
+      "attribute": "constitution",
+      "minimum": 3,
+      "powers": [
+        "Sarado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Trocação (Lutador)",
+    "source_page": 77,
+    "summary": "Concede ataques desarmados adicionais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Trocação"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 6,
+      "text": "6º nível de lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Trocação Tumultuosa (Lutador)",
+    "source_page": 77,
+    "summary": "Amplia os ataques da trocação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Trocação Tumultuosa"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 8,
+      "text": "Trocação, 8º nível de lutador",
+      "powers": [
+        "Trocação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Valentão (Lutador)",
+    "source_page": 77,
+    "summary": "Melhora a intimidação em combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Valentão"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Voadora (Lutador)",
+    "source_page": 77,
+    "summary": "Aprimora ataques durante uma investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Voadora"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Imprudente (Lutador)",
+    "source_page": 77,
+    "summary": "Troca proteção por dano adicional.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Imprudente"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Imobilização (Lutador)",
+    "source_page": 77,
+    "summary": "Restringe uma criatura agarrada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Imobilização"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 8,
+      "text": "Chave, 8º nível de lutador",
+      "powers": [
+        "Chave"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Língua dos Becos (Lutador)",
+    "source_page": 77,
+    "summary": "Melhora a comunicação nos ambientes urbanos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Língua dos Becos"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2,
+      "text": "For 1, treinado em Intimidação",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "strength",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Lutador de Chão (Lutador)",
+    "source_page": 77,
+    "summary": "Melhora o combate em agarrões.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Lutador de Chão"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Nome na Arena (Lutador)",
+    "source_page": 77,
+    "summary": "Concede reconhecimento em disputas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Nome na Arena"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 11,
+      "text": "11º nível de lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Punhos de Adamante (Lutador)",
+    "source_page": 77,
+    "summary": "Aprimora os ataques desarmados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Punhos de Adamante"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 8,
+      "text": "8º nível de lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Rasteira (Lutador)",
+    "source_page": 77,
+    "summary": "Permite derrubar o adversário com um ataque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Rasteira"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sarado (Lutador)",
+    "source_page": 77,
+    "summary": "Melhora a recuperação e a resistência.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sarado"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2,
+      "text": "For 3",
+      "attribute": "strength",
+      "minimum": 3
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sequência Destruidora (Lutador)",
+    "source_page": 77,
+    "summary": "Amplia o dano de ataques consecutivos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sequência Destruidora"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadura Brilhante (Nobre)",
+    "source_page": 79,
+    "summary": "Usa Carisma para melhorar a Defesa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadura Brilhante"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 8,
+      "text": "8º nível de nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Nobre)",
+    "source_page": 79,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Autoridade Feudal (Nobre)",
+    "source_page": 79,
+    "summary": "Obtém apoio ligado a suas terras.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Autoridade Feudal"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 6,
+      "text": "6º nível de nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Educação Privilegiada (Nobre)",
+    "source_page": 79,
+    "summary": "Amplia seu treinamento em perícias.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Educação Privilegiada"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Estrategista (Nobre)",
+    "source_page": 79,
+    "summary": "Ajuda aliados a agir com vantagem em combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Estrategista"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 6,
+      "text": "Int 1, treinado em Guerra, 6º nível de nobre",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Favor (Nobre)",
+    "source_page": 79,
+    "summary": "Solicita auxílio de sua rede de influência.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Favor"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "General (Nobre)",
+    "source_page": 79,
+    "summary": "Melhora a coordenação de aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "General"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 12,
+      "text": "Estrategista, 12º nível de nobre",
+      "powers": [
+        "Estrategista"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Grito Tirânico (Nobre)",
+    "source_page": 80,
+    "summary": "Intimida vários inimigos com a voz.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Grito Tirânico"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 8,
+      "text": "8º nível de nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inspirar Confiança (Nobre)",
+    "source_page": 80,
+    "summary": "Reforça a confiança dos aliados em testes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inspirar Confiança"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inspirar Glória (Nobre)",
+    "source_page": 80,
+    "summary": "Concede benefícios temporários aos aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inspirar Glória"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 8,
+      "text": "Inspirar Confiança, 8º nível de nobre",
+      "powers": [
+        "Inspirar Confiança"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Jogo da Corte (Nobre)",
+    "source_page": 80,
+    "summary": "Melhora a atuação em ambientes sociais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Jogo da Corte"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Liderar pelo Exemplo (Nobre)",
+    "source_page": 80,
+    "summary": "Inspira aliados por meio das próprias ações.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Liderar pelo Exemplo"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 6,
+      "text": "6º nível de nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Língua de Ouro (Nobre)",
+    "source_page": 80,
+    "summary": "Aprimora a persuasão.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Língua de Ouro"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 8,
+      "text": "Língua de Prata, 8º nível de nobre",
+      "powers": [
+        "Língua de Prata"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Língua de Prata (Nobre)",
+    "source_page": 80,
+    "summary": "Aprimora o engano e a negociação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Língua de Prata"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Língua Rápida (Nobre)",
+    "source_page": 80,
+    "summary": "Acelera interações verbais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Língua Rápida"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Presença Majestosa (Nobre)",
+    "source_page": 80,
+    "summary": "Intimida pela presença.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Presença Majestosa"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 16,
+      "text": "16º nível de nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Título (Nobre)",
+    "source_page": 80,
+    "summary": "Concede um título de nobreza.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Título"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 10,
+      "text": "Autoridade Feudal, 10º nível de nobre, ter conquistado terras ou realizado um serviço para um nobre que possa se tornar seu suserano",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha",
+      "powers": [
+        "Autoridade Feudal"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Voz Poderosa (Nobre)",
+    "source_page": 80,
+    "summary": "Amplifica ordens e influência pela voz.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Voz Poderosa"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arma Sagrada (Paladino)",
+    "source_page": 82,
+    "summary": "Aprimora a arma ligada à sua fé.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arma Sagrada"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2,
+      "text": "devoto de uma divindade (exceto Lena e Marah)",
+      "configuration": "Pré-requisito adicional exige conferência manual nesta ficha"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aumento de Atributo (Paladino)",
+    "source_page": 82,
+    "summary": "Eleva um atributo escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aumento de Atributo"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2,
+      "choice": "attribute"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aura Antimagia (Paladino)",
+    "source_page": 82,
+    "summary": "Protege a área próxima contra magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aura Antimagia"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 14,
+      "text": "14° nível de paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Salvação (Paladino)",
+    "source_page": 83,
+    "summary": "Recupera vida ao atingir o inimigo marcado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Salvação"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Vindicação (Paladino)",
+    "source_page": 83,
+    "summary": "Melhora ataques e dano contra um inimigo marcado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Vindicação"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Zelo (Paladino)",
+    "source_page": 83,
+    "summary": "Acelera o movimento em direção ao alvo marcado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Zelo"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Orar (Paladino)",
+    "source_page": 83,
+    "summary": "Concede uma magia divina escolhida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Orar"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2,
+      "configuration": "Escolha adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Virtude Paladinesca: Caridade (Paladino)",
+    "source_page": 83,
+    "summary": "Reduz o custo de habilidades usadas em aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Virtude Paladinesca: Caridade"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Virtude Paladinesca: Castidade (Paladino)",
+    "source_page": 83,
+    "summary": "Protege contra encantamentos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Virtude Paladinesca: Castidade"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Virtude Paladinesca: Compaixão (Paladino)",
+    "source_page": 83,
+    "summary": "Aprimora a cura oferecida a aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Virtude Paladinesca: Compaixão"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Virtude Paladinesca: Humildade (Paladino)",
+    "source_page": 83,
+    "summary": "Permite obter mana temporária com oração.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Virtude Paladinesca: Humildade"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aura Ardente (Paladino)",
+    "source_page": 83,
+    "summary": "Causa dano a mortos-vivos próximos durante a aura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aura Ardente"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 10,
+      "text": "10° nível de paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aura de Cura (Paladino)",
+    "source_page": 83,
+    "summary": "Recupera aliados próximos durante a aura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aura de Cura"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 6,
+      "text": "6° nível de paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aura de Invencibilidade (Paladino)",
+    "source_page": 83,
+    "summary": "Ignora o primeiro dano sofrido na cena.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aura de Invencibilidade"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 18,
+      "text": "18° nível de paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aura Poderosa (Paladino)",
+    "source_page": 83,
+    "summary": "Amplia o alcance da aura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aura Poderosa"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 6,
+      "text": "6° nível de paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fulgor Divino (Paladino)",
+    "source_page": 83,
+    "summary": "Ofusca inimigos próximos ao usar Golpe Divino.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fulgor Divino"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Arrependimento (Paladino)",
+    "source_page": 83,
+    "summary": "Pode atordoar quem atacar seus aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Arrependimento"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Autoridade (Paladino)",
+    "source_page": 83,
+    "summary": "Ordena uma ação simples a um alvo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Autoridade"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Coragem (Paladino)",
+    "source_page": 83,
+    "summary": "Protege um aliado contra medo e melhora ataques.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Coragem"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Iluminação (Paladino)",
+    "source_page": 83,
+    "summary": "Concede mana temporária contra o alvo marcado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Iluminação"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Justiça (Paladino)",
+    "source_page": 83,
+    "summary": "Pode devolver dano a quem ferir aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Justiça"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Libertação (Paladino)",
+    "source_page": 83,
+    "summary": "Remove uma condição negativa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Libertação"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Virtude Paladinesca: Temperança (Paladino)",
+    "source_page": 84,
+    "summary": "Faz consumíveis durarem mais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Virtude Paladinesca: Temperança"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Égide Sagrada (Paladino)",
+    "source_page": 84,
+    "summary": "Protege você e aliados adjacentes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Égide Sagrada"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Montaria Sagrada (Paladino)",
+    "source_page": 84,
+    "summary": "Invoca uma montaria de origem divina.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Montaria Sagrada"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 2
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Acuidade com Arma",
+    "source_page": 124,
+    "summary": "Usa Destreza com armas leves ou de arremesso.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Acuidade com Arma"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ataque Poderoso",
+    "source_page": 124,
+    "summary": "Troca precisão de ataque corpo a corpo por dano.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Ataque Poderoso"
+    },
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Quebrar Aprimorado",
+    "source_page": 129,
+    "summary": "Aprimora manobras de quebrar e permite ataque extra.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Quebrar Aprimorado"
+    },
+    "requirements": {
+      "powers": [
+        "Ataque Poderoso"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Trespassar",
+    "source_page": 129,
+    "summary": "Permite atacar de novo ao derrubar um inimigo.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Trespassar"
+    },
+    "requirements": {
+      "powers": [
+        "Ataque Poderoso"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Combate Defensivo",
+    "source_page": 125,
+    "summary": "Troca precisão por Defesa ao atacar.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Combate Defensivo"
+    },
+    "requirements": {
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Derrubar Aprimorado",
+    "source_page": 125,
+    "summary": "Melhora a manobra derrubar e permite ataque extra.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Derrubar Aprimorado"
+    },
+    "requirements": {
+      "powers": [
+        "Combate Defensivo"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Desarmar Aprimorado",
+    "source_page": 125,
+    "summary": "Melhora a manobra desarmar.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Desarmar Aprimorado"
+    },
+    "requirements": {
+      "powers": [
+        "Combate Defensivo"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Empunhadura Poderosa",
+    "source_page": 125,
+    "summary": "Reduz penalidade de armas grandes demais.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Empunhadura Poderosa"
+    },
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 3
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Encouraçado",
+    "source_page": 125,
+    "summary": "Melhora a Defesa com armadura pesada.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Encouraçado"
+    },
+    "requirements": {
+      "proficiency": "armaduras pesadas"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Fanático",
+    "source_page": 128,
+    "summary": "Remove a redução de deslocamento da armadura pesada.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Fanático"
+    },
+    "requirements": {
+      "powers": [
+        "Encouraçado"
+      ],
+      "min_level": 12
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Inexpugnável",
+    "source_page": 128,
+    "summary": "Melhora resistências usando armadura pesada.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Inexpugnável"
+    },
+    "requirements": {
+      "powers": [
+        "Encouraçado"
+      ],
+      "min_level": 6
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Esquiva",
+    "source_page": 125,
+    "summary": "Melhora Defesa e Reflexos.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Esquiva"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo Desarmado",
+    "source_page": 128,
+    "summary": "Aumenta o dano desarmado.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo Desarmado"
+    },
+    "requirements": {
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Arma e Escudo",
+    "source_page": 125,
+    "summary": "Amplia a proteção fornecida pelo escudo.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo de Arma e Escudo"
+    },
+    "requirements": {
+      "trained": "Luta",
+      "proficiency": "escudos"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ataque com Escudo",
+    "source_page": 124,
+    "summary": "Permite atacar com o escudo após agredir.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Ataque com Escudo"
+    },
+    "requirements": {
+      "powers": [
+        "Estilo de Arma e Escudo"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Bloqueio com Escudo",
+    "source_page": 124,
+    "summary": "Ajuda a reduzir dano usando escudo.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Bloqueio com Escudo"
+    },
+    "requirements": {
+      "powers": [
+        "Estilo de Arma e Escudo"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Arma Longa",
+    "source_page": 125,
+    "summary": "Melhora ataques com armas alongadas.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo de Arma Longa"
+    },
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 1,
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Piqueiro",
+    "source_page": 128,
+    "summary": "Permite reagir à aproximação com arma alongada.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Piqueiro"
+    },
+    "requirements": {
+      "powers": [
+        "Estilo de Arma Longa"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Uma Arma",
+    "source_page": 128,
+    "summary": "Melhora Defesa e ataque com uma mão livre.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo de Uma Arma"
+    },
+    "requirements": {
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ataque Preciso",
+    "source_page": 124,
+    "summary": "Amplia o crítico ao lutar com uma arma.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Ataque Preciso"
+    },
+    "requirements": {
+      "powers": [
+        "Estilo de Uma Arma"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Duas Armas",
+    "source_page": 124,
+    "summary": "Permite atacar com duas armas.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo de Duas Armas"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 2,
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Arma Secundária Grande",
+    "source_page": 124,
+    "summary": "Permite usar duas armas de uma mão.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Arma Secundária Grande"
+    },
+    "requirements": {
+      "powers": [
+        "Estilo de Duas Armas"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Duas Mãos",
+    "source_page": 128,
+    "summary": "Aumenta o dano com armas adequadas em duas mãos.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo de Duas Mãos"
+    },
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 2,
+      "trained": "Luta"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ataque Pesado",
+    "source_page": 124,
+    "summary": "Melhora manobras feitas com armas de duas mãos.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Ataque Pesado"
+    },
+    "requirements": {
+      "powers": [
+        "Estilo de Duas Mãos"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Arremesso",
+    "source_page": 125,
+    "summary": "Melhora saque e dano de armas arremessadas.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo de Arremesso"
+    },
+    "requirements": {
+      "trained": "Pontaria"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Arremesso Múltiplo",
+    "source_page": 124,
+    "summary": "Permite outro arremesso com gasto de mana.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Arremesso Múltiplo"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1,
+      "powers": [
+        "Estilo de Arremesso"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Arremesso Potente",
+    "source_page": 124,
+    "summary": "Permite usar Força em arremessos.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Arremesso Potente"
+    },
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 1,
+      "powers": [
+        "Estilo de Arremesso"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Estilo de Disparo",
+    "source_page": 125,
+    "summary": "Soma Destreza ao dano de disparos.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Estilo de Disparo"
+    },
+    "requirements": {
+      "trained": "Pontaria"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Disparo Preciso",
+    "source_page": 125,
+    "summary": "Evita penalidade ao disparar contra alvos em combate corpo a corpo.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Disparo Preciso"
+    },
+    "requirements": {
+      "any_powers": [
+        "Estilo de Disparo",
+        "Estilo de Arremesso"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Mira Apurada",
+    "source_page": 128,
+    "summary": "Melhora acerto e crítico ao mirar.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Mira Apurada"
+    },
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1,
+      "powers": [
+        "Disparo Preciso"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Disparo Rápido",
+    "source_page": 125,
+    "summary": "Permite um disparo adicional com arma adequada.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Disparo Rápido"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1,
+      "powers": [
+        "Estilo de Disparo"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Finta Aprimorada",
+    "source_page": 128,
+    "summary": "Aprimora fintas e acelera sua execução.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Finta Aprimorada"
+    },
+    "requirements": {
+      "trained": "Enganação"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Foco em Arma",
+    "source_page": 128,
+    "summary": "Melhora ataques com uma arma escolhida.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Foco em Arma"
+    },
+    "requirements": {
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ginete",
+    "source_page": 128,
+    "summary": "Melhora ações enquanto está montado.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Ginete"
+    },
+    "requirements": {
+      "trained": "Cavalgar"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Carga de Cavalaria",
+    "source_page": 124,
+    "summary": "Melhora investidas montadas.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Carga de Cavalaria"
+    },
+    "requirements": {
+      "powers": [
+        "Ginete"
+      ]
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Presença Aterradora",
+    "source_page": 128,
+    "summary": "Assusta inimigos próximos com mana.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Presença Aterradora"
+    },
+    "requirements": {
+      "trained": "Intimidação"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Proficiência",
+    "source_page": 129,
+    "summary": "Concede treinamento com um grupo de armas ou proteção.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Proficiência"
+    },
+    "requirements": {
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Reflexos de Combate",
+    "source_page": 129,
+    "summary": "Concede movimento adicional no início do combate.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Reflexos de Combate"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Saque Rápido",
+    "source_page": 129,
+    "summary": "Acelera o saque de itens e melhora Iniciativa.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Saque Rápido"
+    },
+    "requirements": {
+      "trained": "Iniciativa"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Vitalidade",
+    "source_page": 129,
+    "summary": "Aumenta PV por nível e melhora Fortitude.",
+    "mechanics": {
+      "category": "combat",
+      "base_name": "Vitalidade",
+      "hp_per_level": 1
+    },
+    "requirements": {
+      "attribute": "constitution",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Acrobático",
+    "source_page": 129,
+    "summary": "Usa Destreza em Atletismo e supera terreno difícil.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Acrobático"
+    },
+    "requirements": {
+      "attribute": "dexterity",
+      "minimum": 2
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Ao Sabor do Destino",
+    "source_page": 129,
+    "summary": "Concede benefícios crescentes ao abrir mão de itens mágicos.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Ao Sabor do Destino"
+    },
+    "requirements": {
+      "min_level": 6
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Aparência Inofensiva",
+    "source_page": 130,
+    "summary": "Pode inibir o primeiro ataque de uma criatura inteligente.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Aparência Inofensiva"
+    },
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Atlético",
+    "source_page": 130,
+    "summary": "Melhora Atletismo e deslocamento.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Atlético"
+    },
+    "requirements": {
+      "attribute": "strength",
+      "minimum": 2
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Atraente",
+    "source_page": 130,
+    "summary": "Melhora interações com quem sente atração.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Atraente"
+    },
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Comandar",
+    "source_page": 130,
+    "summary": "Concede bônus de perícia aos aliados por ordens.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Comandar"
+    },
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Costas Largas",
+    "source_page": 130,
+    "summary": "Amplia a capacidade de carga e de itens vestidos.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Costas Largas"
+    },
+    "requirements": {
+      "attribute": "constitution",
+      "minimum": 1,
+      "also_attribute": "strength",
+      "also_minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Foco em Perícia",
+    "source_page": 130,
+    "summary": "Permite rolar novamente testes de uma perícia escolhida.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Foco em Perícia"
+    },
+    "requirements": {
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Inventário Organizado",
+    "source_page": 130,
+    "summary": "Melhora a capacidade de carga.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Inventário Organizado"
+    },
+    "requirements": {
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Investigador",
+    "source_page": 130,
+    "summary": "Melhora Investigação e usa Inteligência em Intuição.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Investigador"
+    },
+    "requirements": {
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Lobo Solitário",
+    "source_page": 130,
+    "summary": "Melhora testes e Defesa longe de aliados.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Lobo Solitário"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Medicina",
+    "source_page": 130,
+    "summary": "Permite tratar ferimentos com um teste de Cura.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Medicina"
+    },
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1,
+      "trained": "Cura"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Parceiro",
+    "source_page": 130,
+    "summary": "Recebe auxílio de um parceiro escolhido.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Parceiro"
+    },
+    "requirements": {
+      "min_level": 5,
+      "skill_any": [
+        "Adestramento",
+        "Diplomacia"
+      ],
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Sentidos Aguçados",
+    "source_page": 130,
+    "summary": "Melhora percepção e reação a inimigos ocultos.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Sentidos Aguçados"
+    },
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1,
+      "trained": "Percepção"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Sortudo",
+    "source_page": 131,
+    "summary": "Permite repetir um teste com gasto de mana.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Sortudo"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Surto Heroico",
+    "source_page": 131,
+    "summary": "Permite uma ação adicional com gasto de mana.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Surto Heroico"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Torcida",
+    "source_page": 131,
+    "summary": "Melhora testes e Defesa quando há torcida favorável.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Torcida"
+    },
+    "requirements": {
+      "attribute": "charisma",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Treinamento em Perícia",
+    "source_page": 131,
+    "summary": "Concede treinamento em uma perícia escolhida.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Treinamento em Perícia"
+    },
+    "requirements": {
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Venefício",
+    "source_page": 131,
+    "summary": "Melhora o uso seguro e eficaz de venenos.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Venefício"
+    },
+    "requirements": {
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Vontade de Ferro",
+    "source_page": 131,
+    "summary": "Aumenta a mana a cada dois níveis e melhora Vontade.",
+    "mechanics": {
+      "category": "destiny",
+      "base_name": "Vontade de Ferro",
+      "mana_per_two_levels": 1
+    },
+    "requirements": {
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Celebrar Ritual",
+    "source_page": 131,
+    "summary": "Permite conjurar mais poderosamente por meio de um ritual.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Celebrar Ritual"
+    },
+    "requirements": {
+      "min_level": 8,
+      "casting": true,
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Escrever Pergaminho",
+    "source_page": 131,
+    "summary": "Permite fabricar pergaminhos de magias conhecidas.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Escrever Pergaminho"
+    },
+    "requirements": {
+      "casting": true,
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Foco em Magia",
+    "source_page": 131,
+    "summary": "Reduz o custo de uma magia escolhida.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Foco em Magia"
+    },
+    "requirements": {
+      "casting": true,
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Magia Acelerada",
+    "source_page": 126,
+    "summary": "Permite acelerar uma magia por meio de aprimoramento.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Magia Acelerada"
+    },
+    "requirements": {
+      "min_circle": 2,
+      "casting": true
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Magia Ampliada",
+    "source_page": 126,
+    "summary": "Amplia alcance ou área de uma magia.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Magia Ampliada"
+    },
+    "requirements": {
+      "casting": true
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Magia Discreta",
+    "source_page": 126,
+    "summary": "Permite conjurar sem gestos ou palavras.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Magia Discreta"
+    },
+    "requirements": {
+      "casting": true
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Magia Ilimitada",
+    "source_page": 131,
+    "summary": "Aumenta o limite de mana gasto em uma magia.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Magia Ilimitada"
+    },
+    "requirements": {
+      "casting": true
+    }
+  },
+  {
+    "entry_type": "general_power",
+    "name": "Preparar Poção",
+    "source_page": 131,
+    "summary": "Permite fabricar poções de magias conhecidas.",
+    "mechanics": {
+      "category": "magic",
+      "base_name": "Preparar Poção"
+    },
+    "requirements": {
+      "casting": true,
+      "configuration": "Escolha ou especialização adicional ainda não implementada"
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Anatomia Insana",
+    "source_page": 136,
+    "summary": "Concede alterações anatômicas defensivas.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Anatomia Insana"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Legião Aberrante",
+    "source_page": 137,
+    "summary": "Amplia os benefícios de uma anatomia alterada.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Legião Aberrante"
+    },
+    "requirements": {
+      "tormenta_count": 3,
+      "powers": [
+        "Anatomia Insana"
+      ]
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Antenas",
+    "source_page": 136,
+    "summary": "Melhora Iniciativa, Percepção e Vontade.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Antenas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Armamento Aberrante",
+    "source_page": 136,
+    "summary": "Transforma uma arma em instrumento da Tormenta.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Armamento Aberrante"
+    },
+    "requirements": {
+      "tormenta_count": 1
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Articulações Flexíveis",
+    "source_page": 136,
+    "summary": "Melhora Acrobacia, Furtividade e Reflexos.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Articulações Flexíveis"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Asas Insetoides",
+    "source_page": 136,
+    "summary": "Concede asas com deslocamento de voo.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Asas Insetoides"
+    },
+    "requirements": {
+      "tormenta_count": 4
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Carapaça",
+    "source_page": 136,
+    "summary": "Concede proteção que cresce com outros poderes da Tormenta.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Carapaça"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Corpo Aberrante",
+    "source_page": 136,
+    "summary": "Aprimora o dano desarmado.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Corpo Aberrante"
+    },
+    "requirements": {
+      "tormenta_count": 1
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Cuspir Enxame",
+    "source_page": 136,
+    "summary": "Permite lançar um enxame contra inimigos.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Cuspir Enxame"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Dentes Afiados",
+    "source_page": 137,
+    "summary": "Concede mordida e ataques adicionais com ela.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Dentes Afiados"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Larva Explosiva",
+    "source_page": 137,
+    "summary": "Permite lançar uma larva que explode.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Larva Explosiva"
+    },
+    "requirements": {
+      "powers": [
+        "Dentes Afiados"
+      ]
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Desprezar a Realidade",
+    "source_page": 137,
+    "summary": "Dificulta efeitos dirigidos a você e ignora terreno difícil.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Desprezar a Realidade"
+    },
+    "requirements": {
+      "tormenta_count": 4
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Empunhadura Rubra",
+    "source_page": 137,
+    "summary": "Melhora o emprego de armas com adaptações aberrantes.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Empunhadura Rubra"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Fome de Mana",
+    "source_page": 137,
+    "summary": "Permite recuperar mana por meios aberrantes.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Fome de Mana"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Mãos Membranosas",
+    "source_page": 137,
+    "summary": "Melhora Atletismo, Fortitude e agarrões.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Mãos Membranosas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Membros Estendidos",
+    "source_page": 137,
+    "summary": "Amplia o alcance natural dos ataques.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Membros Estendidos"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Membros Extras",
+    "source_page": 137,
+    "summary": "Concede membros adicionais.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Membros Extras"
+    },
+    "requirements": {
+      "tormenta_count": 4
+    }
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Mente Aberrante",
+    "source_page": 137,
+    "summary": "Altera a mente e concede resistências.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Mente Aberrante"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Olhos Vermelhos",
+    "source_page": 137,
+    "summary": "Concede sentidos ampliados.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Olhos Vermelhos"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Pele Corrompida",
+    "source_page": 137,
+    "summary": "Concede proteção por uma pele alterada.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Pele Corrompida"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Sangue Ácido",
+    "source_page": 137,
+    "summary": "Causa dano ácido a quem o fere de perto.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Sangue Ácido"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "tormenta_power",
+    "name": "Visco Rubro",
+    "source_page": 137,
+    "summary": "Aumenta o dano corpo a corpo por uma cena.",
+    "mechanics": {
+      "category": "tormenta",
+      "base_name": "Visco Rubro"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Afinidade com a Tormenta",
+    "source_page": 132,
+    "summary": "Melhora resistência à Tormenta e reduz o custo inicial da transformação.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Afinidade com a Tormenta"
+    },
+    "requirements": {
+      "deities": [
+        "Aharadak"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Êxtase da Loucura",
+    "source_page": 133,
+    "summary": "Permite extrair benefícios de efeitos mentais e da loucura.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Êxtase da Loucura"
+    },
+    "requirements": {
+      "deities": [
+        "Aharadak",
+        "Nimb"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Percepção Temporal",
+    "source_page": 134,
+    "summary": "Amplia a percepção de acontecimentos no tempo.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Percepção Temporal"
+    },
+    "requirements": {
+      "deities": [
+        "Aharadak"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Rejeição Divina",
+    "source_page": 135,
+    "summary": "Permite reagir à influência de poderes divinos.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Rejeição Divina"
+    },
+    "requirements": {
+      "deities": [
+        "Aharadak"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Compreender os Ermos",
+    "source_page": 132,
+    "summary": "Melhora a sobrevivência e permite usar Sabedoria em Adestramento.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Compreender os Ermos"
+    },
+    "requirements": {
+      "deities": [
+        "Allihanna"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Dedo Verde",
+    "source_page": 133,
+    "summary": "Favorece o cultivo e a interação com plantas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Dedo Verde"
+    },
+    "requirements": {
+      "deities": [
+        "Allihanna"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Descanso Natural",
+    "source_page": 133,
+    "summary": "Melhora a recuperação em contato com a natureza.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Descanso Natural"
+    },
+    "requirements": {
+      "deities": [
+        "Allihanna"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Voz da Natureza",
+    "source_page": 136,
+    "summary": "Permite conversar com animais e plantas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Voz da Natureza"
+    },
+    "requirements": {
+      "deities": [
+        "Allihanna"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Conjurar Arma",
+    "source_page": 132,
+    "summary": "Invoca uma arma de combate com mana.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Conjurar Arma"
+    },
+    "requirements": {
+      "deities": [
+        "Arsenal"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Coragem Total",
+    "source_page": 133,
+    "summary": "Protege contra medo.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Coragem Total"
+    },
+    "requirements": {
+      "deities": [
+        "Arsenal",
+        "Khalmyr",
+        "Lin-Wu",
+        "Valkaria"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Fé Guerreira",
+    "source_page": 133,
+    "summary": "Melhora o combate por meio da fé.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Fé Guerreira"
+    },
+    "requirements": {
+      "deities": [
+        "Arsenal"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Sangue de Ferro",
+    "source_page": 135,
+    "summary": "Amplia a resistência física.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Sangue de Ferro"
+    },
+    "requirements": {
+      "deities": [
+        "Arsenal"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Espada Solar",
+    "source_page": 133,
+    "summary": "Concede energia solar a uma arma.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Espada Solar"
+    },
+    "requirements": {
+      "deities": [
+        "Azgher"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Fulgor Solar",
+    "source_page": 134,
+    "summary": "Emite luz capaz de prejudicar adversários.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Fulgor Solar"
+    },
+    "requirements": {
+      "deities": [
+        "Azgher"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Habitante do Deserto",
+    "source_page": 134,
+    "summary": "Melhora a sobrevivência no calor e no deserto.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Habitante do Deserto"
+    },
+    "requirements": {
+      "deities": [
+        "Azgher"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Inimigo de Tenebra",
+    "source_page": 134,
+    "summary": "Fortalece a luta contra criaturas das trevas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Inimigo de Tenebra"
+    },
+    "requirements": {
+      "deities": [
+        "Azgher"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Apostar com o Trapaceiro",
+    "source_page": 132,
+    "summary": "Permite apostar em um segundo resultado de teste.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Apostar com o Trapaceiro"
+    },
+    "requirements": {
+      "deities": [
+        "Hyninn"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Farsa do Fingidor",
+    "source_page": 133,
+    "summary": "Melhora disfarces e enganos.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Farsa do Fingidor"
+    },
+    "requirements": {
+      "deities": [
+        "Hyninn"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Forma de Macaco",
+    "source_page": 134,
+    "summary": "Permite transformar-se em um pequeno primata.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Forma de Macaco"
+    },
+    "requirements": {
+      "deities": [
+        "Hyninn"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Golpista Divino",
+    "source_page": 134,
+    "summary": "Aprimora golpes e artimanhas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Golpista Divino"
+    },
+    "requirements": {
+      "deities": [
+        "Hyninn"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Aura de Medo",
+    "source_page": 132,
+    "summary": "Cria uma aura que amedronta adversários.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Aura de Medo"
+    },
+    "requirements": {
+      "deities": [
+        "Kallyadranoch"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Escamas Dracônicas",
+    "source_page": 133,
+    "summary": "Concede proteção inspirada em escamas de dragão.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Escamas Dracônicas"
+    },
+    "requirements": {
+      "deities": [
+        "Kallyadranoch"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Presas Primordiais",
+    "source_page": 135,
+    "summary": "Concede uma mordida como arma natural.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Presas Primordiais"
+    },
+    "requirements": {
+      "deities": [
+        "Kallyadranoch",
+        "Megalokk"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Servos do Dragão",
+    "source_page": 135,
+    "summary": "Permite convocar servos ligados ao dragão.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Servos do Dragão"
+    },
+    "requirements": {
+      "deities": [
+        "Kallyadranoch"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Dom da Verdade",
+    "source_page": 133,
+    "summary": "Auxilia a descobrir a verdade.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Dom da Verdade"
+    },
+    "requirements": {
+      "deities": [
+        "Khalmyr"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Espada Justiceira",
+    "source_page": 133,
+    "summary": "Fortalece ataques com uma arma ligada à justiça.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Espada Justiceira"
+    },
+    "requirements": {
+      "deities": [
+        "Khalmyr"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Reparar Injustiça",
+    "source_page": 135,
+    "summary": "Permite reagir a uma injustiça com poder divino.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Reparar Injustiça"
+    },
+    "requirements": {
+      "deities": [
+        "Khalmyr"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Aura Restauradora",
+    "source_page": 132,
+    "summary": "Melhora a cura feita por você e aliados próximos.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Aura Restauradora"
+    },
+    "requirements": {
+      "deities": [
+        "Lena"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Cura Gentil",
+    "source_page": 133,
+    "summary": "Aprimora a cura de criaturas feridas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Cura Gentil"
+    },
+    "requirements": {
+      "deities": [
+        "Lena"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Curandeira Perfeita",
+    "source_page": 133,
+    "summary": "Aprimora testes e efeitos de cura.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Curandeira Perfeita"
+    },
+    "requirements": {
+      "deities": [
+        "Lena"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Ataque Piedoso",
+    "source_page": 132,
+    "summary": "Permite causar dano não letal sem penalidade.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Ataque Piedoso"
+    },
+    "requirements": {
+      "deities": [
+        "Lena",
+        "Thyatis"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Aura de Paz",
+    "source_page": 132,
+    "summary": "Dificulta ações hostis contra você.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Aura de Paz"
+    },
+    "requirements": {
+      "deities": [
+        "Marah"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Dom da Esperança",
+    "source_page": 133,
+    "summary": "Auxilia a superar desespero e medo.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Dom da Esperança"
+    },
+    "requirements": {
+      "deities": [
+        "Marah"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Palavras de Bondade",
+    "source_page": 134,
+    "summary": "Melhora a resolução pacífica de conflitos.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Palavras de Bondade"
+    },
+    "requirements": {
+      "deities": [
+        "Marah"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Talento Artístico",
+    "source_page": 135,
+    "summary": "Concede talento para apresentações.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Talento Artístico"
+    },
+    "requirements": {
+      "deities": [
+        "Marah"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Olhar Amedrontador",
+    "source_page": 134,
+    "summary": "Permite assustar uma criatura com o olhar.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Olhar Amedrontador"
+    },
+    "requirements": {
+      "deities": [
+        "Megalokk",
+        "Thwor"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Urro Divino",
+    "source_page": 136,
+    "summary": "Acrescenta Constituição ao dano mediante mana.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Urro Divino"
+    },
+    "requirements": {
+      "deities": [
+        "Megalokk"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Voz dos Monstros",
+    "source_page": 136,
+    "summary": "Permite comunicar-se com monstros.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Voz dos Monstros"
+    },
+    "requirements": {
+      "deities": [
+        "Megalokk"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Kiai Divino",
+    "source_page": 134,
+    "summary": "Canaliza um grito para aumentar o dano.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Kiai Divino"
+    },
+    "requirements": {
+      "deities": [
+        "Lin-Wu"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Mente Vazia",
+    "source_page": 134,
+    "summary": "Protege a mente contra influências.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Mente Vazia"
+    },
+    "requirements": {
+      "deities": [
+        "Lin-Wu"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Tradição de Lin-Wu",
+    "source_page": 135,
+    "summary": "Concede domínio de uma arma tradicional.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Tradição de Lin-Wu"
+    },
+    "requirements": {
+      "deities": [
+        "Lin-Wu"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Poder Oculto",
+    "source_page": 134,
+    "summary": "Manifesta um poder de resultado imprevisível.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Poder Oculto"
+    },
+    "requirements": {
+      "deities": [
+        "Nimb"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Sorte dos Loucos",
+    "source_page": 135,
+    "summary": "Permite alterar a sorte com consequências imprevisíveis.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Sorte dos Loucos"
+    },
+    "requirements": {
+      "deities": [
+        "Nimb"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Transmissão da Loucura",
+    "source_page": 135,
+    "summary": "Pode espalhar efeitos de confusão mental.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Transmissão da Loucura"
+    },
+    "requirements": {
+      "deities": [
+        "Nimb"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Anfíbio",
+    "source_page": 132,
+    "summary": "Permite respirar e deslocar-se sob a água.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Anfíbio"
+    },
+    "requirements": {
+      "deities": [
+        "Oceano"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Arsenal das Profundezas",
+    "source_page": 132,
+    "summary": "Aprimora lanças, tridentes e azagaias.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Arsenal das Profundezas"
+    },
+    "requirements": {
+      "deities": [
+        "Oceano"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Mestre dos Mares",
+    "source_page": 134,
+    "summary": "Melhora ações ligadas à água.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Mestre dos Mares"
+    },
+    "requirements": {
+      "deities": [
+        "Oceano"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Sopro do Mar",
+    "source_page": 135,
+    "summary": "Projeta frio em uma área à frente.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Sopro do Mar"
+    },
+    "requirements": {
+      "deities": [
+        "Oceano"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Astúcia da Serpente",
+    "source_page": 132,
+    "summary": "Melhora Enganação, Furtividade e Intuição.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Astúcia da Serpente"
+    },
+    "requirements": {
+      "deities": [
+        "Sszzaas"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Familiar Ofídico",
+    "source_page": 133,
+    "summary": "Concede um familiar serpentino.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Familiar Ofídico"
+    },
+    "requirements": {
+      "deities": [
+        "Sszzaas"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Presas Venenosas",
+    "source_page": 135,
+    "summary": "Permite usar veneno por meio de presas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Presas Venenosas"
+    },
+    "requirements": {
+      "deities": [
+        "Sszzaas"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Sangue Ofídico",
+    "source_page": 135,
+    "summary": "Confere resistência ligada a venenos.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Sangue Ofídico"
+    },
+    "requirements": {
+      "deities": [
+        "Sszzaas"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Conhecimento Enciclopédico",
+    "source_page": 132,
+    "summary": "Concede treinamento em duas perícias de Inteligência.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Conhecimento Enciclopédico"
+    },
+    "requirements": {
+      "deities": [
+        "Tanna-Toh"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Mente Analítica",
+    "source_page": 134,
+    "summary": "Melhora a capacidade de análise.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Mente Analítica"
+    },
+    "requirements": {
+      "deities": [
+        "Tanna-Toh"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Pesquisa Abençoada",
+    "source_page": 134,
+    "summary": "Facilita a pesquisa de informações.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Pesquisa Abençoada"
+    },
+    "requirements": {
+      "deities": [
+        "Tanna-Toh"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Voz da Civilização",
+    "source_page": 136,
+    "summary": "Permite comunicar-se em idiomas da civilização.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Voz da Civilização"
+    },
+    "requirements": {
+      "deities": [
+        "Tanna-Toh"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Carícia Sombria",
+    "source_page": 132,
+    "summary": "Causa dano de trevas e recupera parte como vida.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Carícia Sombria"
+    },
+    "requirements": {
+      "deities": [
+        "Tenebra"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Manto da Penumbra",
+    "source_page": 134,
+    "summary": "Concede acesso à magia Escuridão.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Manto da Penumbra"
+    },
+    "requirements": {
+      "deities": [
+        "Tenebra"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Visão nas Trevas",
+    "source_page": 136,
+    "summary": "Permite enxergar no escuro.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Visão nas Trevas"
+    },
+    "requirements": {
+      "deities": [
+        "Tenebra"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Zumbificar",
+    "source_page": 136,
+    "summary": "Permite criar um servo morto-vivo.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Zumbificar"
+    },
+    "requirements": {
+      "deities": [
+        "Tenebra"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Fúria Divina",
+    "source_page": 134,
+    "summary": "Amplia a força ofensiva com energia divina.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Fúria Divina"
+    },
+    "requirements": {
+      "deities": [
+        "Thwor"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Tropas Duyshidakk",
+    "source_page": 135,
+    "summary": "Melhora a atuação coordenada com aliados.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Tropas Duyshidakk"
+    },
+    "requirements": {
+      "deities": [
+        "Thwor"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Almejar o Impossível",
+    "source_page": 132,
+    "summary": "Resultados altos no dado garantem sucesso em perícias.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Almejar o Impossível"
+    },
+    "requirements": {
+      "deities": [
+        "Thwor",
+        "Valkaria"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Armas da Ambição",
+    "source_page": 132,
+    "summary": "Melhora ataques e críticos com armas conhecidas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Armas da Ambição"
+    },
+    "requirements": {
+      "deities": [
+        "Valkaria"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Liberdade Divina",
+    "source_page": 134,
+    "summary": "Ajuda a escapar de impedimentos.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Liberdade Divina"
+    },
+    "requirements": {
+      "deities": [
+        "Valkaria"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Bênção do Mana",
+    "source_page": 132,
+    "summary": "Concede mana adicional em níveis ímpares.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Bênção do Mana",
+      "mana_odd_levels": 1
+    },
+    "requirements": {
+      "deities": [
+        "Wynna"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Centelha Mágica",
+    "source_page": 132,
+    "summary": "Concede uma magia de primeiro círculo.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Centelha Mágica"
+    },
+    "requirements": {
+      "deities": [
+        "Wynna"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Escudo Mágico",
+    "source_page": 133,
+    "summary": "Melhora a defesa com magia.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Escudo Mágico"
+    },
+    "requirements": {
+      "deities": [
+        "Wynna"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Teurgista Místico",
+    "source_page": 135,
+    "summary": "Amplia o acesso a magias de outra tradição.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Teurgista Místico"
+    },
+    "requirements": {
+      "deities": [
+        "Wynna"
+      ],
+      "casting": true
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Dom da Imortalidade",
+    "source_page": 133,
+    "summary": "Permite retornar à vida sob condições específicas.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Dom da Imortalidade"
+    },
+    "requirements": {
+      "deities": [
+        "Thyatis"
+      ],
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Dom da Profecia",
+    "source_page": 133,
+    "summary": "Permite obter vislumbres de acontecimentos.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Dom da Profecia"
+    },
+    "requirements": {
+      "deities": [
+        "Thyatis"
+      ]
+    }
+  },
+  {
+    "entry_type": "granted_power",
+    "name": "Dom da Ressurreição",
+    "source_page": 133,
+    "summary": "Concede acesso à ressurreição.",
+    "mechanics": {
+      "category": "granted",
+      "base_name": "Dom da Ressurreição"
+    },
+    "requirements": {
+      "deities": [
+        "Thyatis"
+      ],
+      "class": "Clérigo"
+    }
+  }
+]
