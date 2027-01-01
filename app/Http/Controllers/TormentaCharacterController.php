@@ -59,11 +59,13 @@ class TormentaCharacterController extends Controller
         $result = $validator->validate($request);
         extract($result, EXTR_SKIP);
         $maxima = $calculator->calculate($class->mechanics, $race->mechanics, $attributes, $data['level'],
-            $allBenefits->whereIn('entry_type', ['general_power', 'class_power'])->map(fn ($p) => $p->mechanics)->all());
+            $allBenefits->whereIn('entry_type', ['general_power', 'class_power', 'tormenta_power', 'granted_power'])->map(fn ($p) => $p->mechanics)->all());
         $choices = [];
-        foreach (['human_bonus', 'class_skill_ids', 'bonus_skill_ids', 'race_benefit_ids', 'origin_benefit_ids', 'power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'] as $key) {
+        foreach (['human_bonus', 'class_skill_ids', 'bonus_skill_ids', 'race_benefit_ids', 'origin_benefit_ids', 'power_ids', 'granted_power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'] as $key) {
             $choices[$key] = $data[$key];
         }
+        $choices['deity'] = $data['deity'] ?? null;
+        $choices['attribute_increase'] = $data['attribute_increase'] ?? null;
         $character = DB::transaction(function () use ($character, $data, $system, $race, $class, $origin, $allBenefits, $spells, $items, $maxima, $choices) {
             $values = [
                 'game_system_id' => $system->id, 'name' => $data['name'],
@@ -87,7 +89,7 @@ class TormentaCharacterController extends Controller
                 'game_system_id' => $system->id, 'class_entry_id' => $class->id, 'trail_entry_id' => null, 'stage_count' => null,
             ]);
             $character->ruleSources()->syncWithPivotValues([$race->rule_source_id], ['game_system_id' => $system->id]);
-            $powers = $allBenefits->whereIn('entry_type', ['general_power', 'class_power']);
+            $powers = $allBenefits->whereIn('entry_type', ['general_power', 'class_power', 'tormenta_power', 'granted_power']);
             $skills = $allBenefits->where('entry_type', 'skill');
             $character->powers()->sync($powers->mapWithKeys(fn ($p) => [$p->id => ['game_system_id' => $system->id, 'selection_type' => $p->entry_type]])->all());
             $character->skills()->syncWithPivotValues($skills->pluck('id')->all(), ['game_system_id' => $system->id, 'training' => 'trained']);
@@ -113,6 +115,7 @@ class TormentaCharacterController extends Controller
         foreach (($details->choices['human_bonus'] ?? []) as $key) {
             $attributes[$key]++;
         }
+        if (!empty($details->choices['attribute_increase'])) $attributes[$details->choices['attribute_increase']]++;
         $maxima = $calculator->calculate($class->mechanics, $details->race->mechanics, $attributes, $details->level,
             $character->powers->map(fn ($p) => $p->mechanics)->all());
         $trainingBonus = $calculator->trainingBonus($details->level);

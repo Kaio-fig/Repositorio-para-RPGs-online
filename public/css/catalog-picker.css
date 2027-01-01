@@ -70,3 +70,19 @@ body[data-system="T20"] .catalog-picker-trigger {
     cursor: pointer; color: var(--picker-accent); padding: 5px 8px; font-size: .9rem;
 }
 .catalog-picker-dialog .equipment-modifications .modification-list { padding: 8px 12px; }
+
+.catalog-picker-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 10px 20px 0; }
+.catalog-picker-filters label { display: grid; gap: 4px; font-size: .85rem; color: var(--picker-text); }
+.catalog-picker-filters select { min-width: 0; width: 100%; padding: 8px; background: #201722; color: var(--picker-text); border: 1px solid var(--picker-line); border-radius: 7px; font: inherit; }
+.catalog-picker-school-counts { padding: 0 20px; margin: 8px 0; font-size: .82rem; color: var(--picker-accent); }
+@media(max-width: 540px) {
+    .catalog-picker-filters { padding-left: 12px; padding-right: 12px; }
+    .catalog-picker-school-counts { padding-left: 12px; padding-right: 12px; }
+}
+
+.catalog-picker-school-counts { max-height: 4.5em; overflow: auto; }
+@media (max-width: 420px) {
+    .catalog-picker-filters { grid-template-columns: 1fr; gap: 5px; }
+    .catalog-picker-filters label { grid-template-columns: 76px minmax(0, 1fr); align-items: center; }
+    .catalog-picker-filters select { padding: 5px; }
+}

@@ -5,7 +5,7 @@
     $labels = [
         'race' => 'Raças', 'spell' => 'Magias', 'class' => 'Classes', 'origin' => 'Origens', 'trail' => 'Trilhas',
         'class_power' => 'Poderes de classe', 'trail_power' => 'Poderes de trilha',
-        'general_power' => 'Poderes gerais', 'paranormal_power' => 'Poderes paranormais',
+        'general_power' => 'Poderes gerais', 'granted_power' => 'Poderes concedidos', 'tormenta_power' => 'Poderes da Tormenta', 'paranormal_power' => 'Poderes paranormais',
         'sacrifice_power' => 'Poderes especiais', 'ritual' => 'Rituais',
         'item' => 'Itens', 'item_modification' => 'Modificações', 'skill' => 'Perícias',
     ];
@@ -32,8 +32,12 @@
     @forelse ($entries as $entry)
         <article class="panel catalog-card">
             <div class="catalog-card-heading"><div><p class="eyebrow">{{ $labels[$entry->entry_type] ?? $entry->entry_type }}</p><h2>{{ $entry->name }}</h2></div><span class="source-pill">{{ $entry->is_homebrew ? 'Homebrew próprio' : $sourceLabel($entry->source) }}</span></div>
-            @if (in_array($entry->entry_type, ['class_power', 'trail_power', 'general_power', 'paranormal_power', 'sacrifice_power', 'item', 'item_modification'], true) && $entry->summary)
+            @if (in_array($entry->entry_type, ['class_power', 'trail_power', 'general_power', 'granted_power', 'tormenta_power', 'paranormal_power', 'sacrifice_power', 'item', 'item_modification'], true) && $entry->summary)
                 <p>{{ $entry->summary }}</p>
+            @endif
+            @if ($system->code === 'T20' && in_array($entry->entry_type, ['class_power', 'general_power', 'granted_power', 'tormenta_power'], true))
+                @if ($entry->source_page)<p class="muted small">Página {{ $entry->source_page }}</p>@endif
+                <p class="muted small">Requisitos: {{ \App\Services\TormentaPowerRules::describe($entry->requirements ?? []) }}</p>
             @endif
         </article>
     @empty

@@ -29,11 +29,49 @@
         byId('t20-path-label').hidden = !cls.rules.casting;
         byId('t20-path').disabled = !cls.rules.casting;
         if (cls.rules.casting) byId('t20-path').value = cls.rules.casting;
+        const deity = byId('t20-deity');
+        [...deity.options].forEach(option => {
+            const allowed = !option.value || JSON.parse(option.dataset.pairs || '[]').includes(race.name + '|' + cls.name);
+            option.hidden = !allowed;
+            option.disabled = !allowed;
+            if (!allowed && option.selected) deity.value = '';
+        });
         const attributes = attrs();
         Object.entries(race.rules.bonuses || {}).forEach(([key, value]) => attributes[key] += value);
         checks('human_bonus').forEach(el => attributes[el.value]++);
+        const increase = labels.some(label => label.querySelector('input').checked
+            && JSON.parse(label.dataset.requirements || '{}').choice === 'attribute');
+        byId('t20-increase-label').hidden = !increase;
+        byId('t20-increase').disabled = !increase;
+        byId('t20-increase').required = increase;
+        if (!increase) byId('t20-increase').value = '';
+        if (increase && byId('t20-increase').value) attributes[byId('t20-increase').value]++;
         const trained = new Set([...form.querySelectorAll('.t20-choice[data-entry-type="skill"] input:checked')].map(el => el.closest('label').dataset.entryName));
-        const maxCircle = Math.min(5, 1 + Math.floor((level - 1) / 4));
+        const maxCircle = cls.rules.casting ? Math.min(5, 1 + Math.floor((level - 1) / 4)) : 0;
+        const chosenPowers = labels.filter(label => label.querySelector('input').checked
+            && ['general_power', 'class_power', 'tormenta_power', 'granted_power'].includes(label.dataset.entryType));
+        const powerName = label => JSON.parse(label.dataset.mechanics || '{}').base_name || label.dataset.entryName;
+        const powerNames = chosenPowers.map(powerName);
+        const tormentaCount = chosenPowers.filter(label => label.dataset.entryType === 'tormenta_power').length;
+        const proficient = cls.name === 'Guerreiro' ? ['armaduras pesadas', 'escudos', 'armas marciais'] : [];
+        const eligible = (req, label) => {
+            const others = powerNames.filter(name => name !== powerName(label));
+            return !req.configuration && !req.specialization
+                && (!req.class || req.class === cls.name) && level >= (req.min_level || 1)
+                && (!req.attribute || attributes[req.attribute] >= (req.minimum || 0))
+                && (!req.also_attribute || attributes[req.also_attribute] >= (req.also_minimum || 0))
+                && (!req.trained || trained.has(req.trained))
+                && (!req.skill_any || req.skill_any.some(name => trained.has(name)))
+                && (!req.path || req.path === byId('t20-path').value)
+                && (!req.casting || Boolean(cls.rules.casting))
+                && (!req.min_circle || maxCircle >= req.min_circle)
+                && (!req.deities || req.deities.includes(deity.value))
+                && (!req.proficiency || proficient.includes(req.proficiency))
+                && (!req.spell_required || labels.some(l => l.dataset.entryName === req.spell_required && l.querySelector('input').checked))
+                && (!req.powers || req.powers.every(name => others.includes(name)))
+                && (!req.any_powers || req.any_powers.some(name => others.includes(name)))
+                && (!req.tormenta_count || tormentaCount - (label.dataset.entryType === 'tormenta_power' ? 1 : 0) >= req.tormenta_count);
+        };
         const known = new Set(checks('spell_ids').map(el => el.value));
         labels.forEach(label => {
             const group = label.closest('[data-group]').dataset.group;
@@ -45,24 +83,34 @@
             if (group === 'class_skill_ids') visible = [...(cls.rules.skill_groups || []).flat(), ...(cls.rules.skill_pool || [])].includes(name);
             if (group === 'race_benefit_ids') visible = Boolean(race.rules.benefits) && (type === 'skill' || type === 'general_power');
             if (group === 'origin_benefit_ids') visible = (origin.rules.benefits || []).includes(name);
-            if (group === 'power_ids') visible = level > 1 && (!req.class || req.class === cls.name)
-                && level >= (req.min_level || 1) && (!req.attribute || attributes[req.attribute] >= (req.minimum || 0))
-                && (!req.also_attribute || attributes[req.also_attribute] >= (req.also_minimum || 0))
-                && (!req.trained || trained.has(req.trained));
+            const needsConfiguration = Boolean(req.configuration || req.specialization);
+            const displayReq = { ...req };
+            delete displayReq.configuration;
+            delete displayReq.specialization;
+            if (group === 'power_ids') visible = level > 1 && !rules.origin_only && eligible(displayReq, label);
+            if (group === 'race_benefit_ids' && rules.origin_only) visible = false;
+            if (group === 'granted_power_ids') visible = Boolean(deity.value) && eligible(displayReq, label);
             if (group === 'spell_ids' || group === 'memorized_spell_ids') visible = Boolean(cls.rules.casting)
-                && rules.circle <= maxCircle && (group !== 'memorized_spell_ids' || known.has(label.querySelector('input').value));
+                && rules.tradition === 'arcane' && rules.circle <= maxCircle && (group !== 'memorized_spell_ids' || known.has(label.querySelector('input').value));
             setVisible(label, visible);
+            if (needsConfiguration) {
+                const input = label.querySelector('input');
+                input.disabled = true;
+                input.checked = false;
+            }
         });
         let hp = null, mana = null;
         if (cls.rules.hp_initial !== undefined && race.name) {
             hp = cls.rules.hp_initial + attributes.constitution + (level - 1) * (cls.rules.hp_per_level + attributes.constitution);
             mana = (cls.rules.mana_per_level + (race.rules.mana_per_level || 0)) * level
                 + (cls.rules.casting === 'mago' ? Math.max(0, attributes.intelligence) : 0);
-            const powers = form.querySelectorAll('.t20-choice[data-entry-type="general_power"] input:checked, .t20-choice[data-entry-type="class_power"] input:checked');
+            const powers = labels.filter(label => ['general_power', 'class_power', 'tormenta_power', 'granted_power'].includes(label.dataset.entryType) && label.querySelector('input').checked).map(label => label.querySelector('input'));
             powers.forEach(el => {
                 const mechanics = JSON.parse(el.closest('label').dataset.mechanics || '{}');
                 hp += (mechanics.hp_per_level || 0) * level;
-                mana += (mechanics.mana_per_two_levels || 0) * Math.floor(level / 2);
+                mana += (mechanics.mana_per_two_levels || 0) * Math.floor(level / 2)
+                    + (mechanics.mana_per_level || 0) * level
+                    + (mechanics.mana_odd_levels || 0) * Math.ceil(level / 2);
             });
         }
         byId('t20-hp').textContent = hp === null ? '—' : Math.max(1, hp);
@@ -72,6 +120,7 @@
             bonus_skill_ids: 'Escolha ' + Math.max(0, attributes.intelligence) + ' perícias adicionais.',
             race_benefit_ids: 'Escolha ' + (race.rules.benefits || 0) + ' benefícios, com até um poder.',
             origin_benefit_ids: 'Escolha dois benefícios da origem.',
+            granted_power_ids: 'Escolha um poder da divindade.',
             power_ids: 'Escolha ' + (level - 1) + ' poderes de nível.',
             spell_ids: cls.rules.casting ? 'Escolha ' + (4 + level - 1 + Math.floor((level - 1) / 4)) + ' magias.' : '',
             memorized_spell_ids: 'Escolha metade das conhecidas, arredondando para baixo.',
@@ -81,12 +130,23 @@
             const hint = form.querySelector('[data-hint="' + key + '"]');
             if (hint) hint.textContent = value;
         });
+        form.querySelector('[data-group="granted_power_ids"]').hidden = !deity.value;
         ['race_benefit_ids', 'spell_ids', 'memorized_spell_ids'].forEach(key => {
             const group = form.querySelector('[data-group="' + key + '"]');
             group.hidden = !(key === 'race_benefit_ids' ? human : Boolean(cls.rules.casting));
         });
     };
-    form.addEventListener('change', update);
+    form.addEventListener('change', event => {
+        if (event.target.name === 'spell_ids[]' && !event.target.checked) {
+            const memo = [...form.querySelectorAll('input[name="memorized_spell_ids[]"]')]
+                .find(input => input.value === event.target.value && input.checked);
+            if (memo) {
+                memo.checked = false;
+                byId('t20-spell-notice').textContent = 'A magia também foi removida das memorizadas. Escolha outra para completar a quantidade.';
+            }
+        }
+        update();
+    });
     form.addEventListener('input', update);
     update();
 })();

@@ -47,3 +47,8 @@
     .builder-form.t20-sheet .t20-sidebar { display: block; }
     .builder-form.t20-sheet .sheet-sidebar { position: static; }
 }
+
+#t20-increase-label[hidden] { display: none !important; }
+.builder-form.t20-sheet .catalog-picker-dialog .t20-choice .power-summary { display: block; }
+.catalog-picker-notice:empty { display: none; }
+.catalog-picker-notice { padding: 0 20px; margin: 4px 0; }

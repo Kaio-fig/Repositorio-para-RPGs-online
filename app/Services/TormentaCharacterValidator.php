@@ -22,12 +22,14 @@ class TormentaCharacterValidator
             'class_entry_id' => ['required', 'integer'],
             'origin_entry_id' => ['required', 'integer'],
             'casting_path' => ['nullable', 'in:mago'],
+            'deity' => ['nullable', 'string', 'max:60'],
+            'attribute_increase' => ['nullable', 'in:'.implode(',', self::ATTRIBUTES)],
             'attributes' => ['required', 'array:'.implode(',', self::ATTRIBUTES)],
         ];
         foreach (self::ATTRIBUTES as $attribute) {
             $rules["attributes.$attribute"] = ['required', 'integer', 'between:-1,4'];
         }
-        $groups = ['human_bonus', 'class_skill_ids', 'bonus_skill_ids', 'race_benefit_ids', 'origin_benefit_ids', 'power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'];
+        $groups = ['human_bonus', 'class_skill_ids', 'bonus_skill_ids', 'race_benefit_ids', 'origin_benefit_ids', 'power_ids', 'granted_power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'];
         foreach ($groups as $group) {
             $rules[$group] = ['nullable', 'array', 'max:60'];
             $rules["$group.*"] = $group === 'human_bonus'
@@ -86,11 +88,22 @@ class TormentaCharacterValidator
         $bonusSkills = $select('bonus_skill_ids', ['skill']);
         $raceBenefits = $select('race_benefit_ids', ['skill', 'general_power']);
         $originBenefits = $select('origin_benefit_ids', ['skill', 'general_power']);
-        $powers = $select('power_ids', ['general_power', 'class_power']);
+        $powers = $select('power_ids', ['general_power', 'class_power', 'tormenta_power']);
+        $granted = $select('granted_power_ids', ['granted_power']);
+        if ($powers->contains(fn ($p) => !empty($p->mechanics['origin_only']))
+            || $raceBenefits->contains(fn ($p) => !empty($p->mechanics['origin_only']))) {
+            $fail('power_ids', 'Este poder só pode ser escolhido como benefício da origem.');
+        }
         $spells = $select('spell_ids', ['spell']);
         $memorized = $select('memorized_spell_ids', ['spell']);
         $items = $select('item_ids', ['item']);
 
+        $increase = $raceBenefits->concat($originBenefits)->concat($powers)->concat($granted)
+            ->contains(fn ($p) => ($p->requirements['choice'] ?? null) === 'attribute');
+        if ($increase !== !empty($data['attribute_increase'])) {
+            $fail('attribute_increase', 'Escolha um atributo apenas quando tiver Aumento de Atributo.');
+        }
+        if ($increase) $attributes[$data['attribute_increase']]++;
         $classNames = $classSkills->pluck('name')->all();
         $skillGroups = $classRules['skill_groups'] ?? [];
         $pool = $classRules['skill_pool'] ?? [];
@@ -120,22 +133,38 @@ class TormentaCharacterValidator
         if ($originBenefits->count() !== 2 || count(array_diff($originBenefits->pluck('name')->all(), $origin->mechanics['benefits'] ?? []))) {
             $fail('origin_benefit_ids', 'Escolha dois benefícios disponíveis na origem.');
         }
-        $allBenefits = $classSkills->concat($bonusSkills)->concat($raceBenefits)->concat($originBenefits)->concat($powers);
+        $allBenefits = $classSkills->concat($bonusSkills)->concat($raceBenefits)->concat($originBenefits)->concat($powers)->concat($granted);
         if ($allBenefits->pluck('id')->unique()->count() !== $allBenefits->count()) {
             $fail('power_ids', 'A mesma perícia ou poder foi escolhido mais de uma vez.');
         }
         if ($powers->count() !== $data['level'] - 1) {
             $fail('power_ids', 'Escolha um poder por nível após o primeiro.');
         }
-        $allPowers = $allBenefits->whereIn('entry_type', ['general_power', 'class_power']);
+        $deity = $data['deity'] ?? null;
+        if ($deity && !in_array($deity, TormentaPowerRules::deitiesFor($race->name, $class->name), true)) {
+            $fail('deity', 'A divindade não está disponível para esta raça e classe.');
+        }
+        if ($granted->count() !== ($deity ? 1 : 0)) {
+            $fail('granted_power_ids', 'Escolha um poder concedido se houver uma divindade.');
+        }
+        $allPowers = $allBenefits->whereIn('entry_type', ['general_power', 'class_power', 'tormenta_power', 'granted_power']);
+        $powerNames = $allPowers->map(fn ($p) => $p->mechanics['base_name'] ?? $p->name)->all();
+        $context = [
+            'attributes' => $attributes, 'class' => $class->name, 'level' => $data['level'],
+            'skills' => $allBenefits->where('entry_type', 'skill')->pluck('name')->all(),
+            'powers' => $powerNames, 'path' => $data['casting_path'] ?? null,
+            'deity' => $deity, 'circle' => ($classRules['casting'] ?? null) ? min(5, 1 + intdiv($data['level'] - 1, 4)) : 0,
+            'spells' => $spells->pluck('name')->all(),
+            'proficiencies' => $class->name === 'Guerreiro' ? ['armaduras pesadas', 'escudos', 'armas marciais'] : [],
+            'tormenta_count' => $allPowers->where('entry_type', 'tormenta_power')->count(),
+        ];
         foreach ($allPowers as $power) {
-            $req = $power->requirements ?? [];
-            if (($req['class'] ?? $class->name) !== $class->name
-                || $data['level'] < ($req['min_level'] ?? 1)
-                || (isset($req['trained']) && !$allBenefits->where('entry_type', 'skill')->pluck('name')->contains($req['trained']))
-                || (isset($req['also_attribute']) && ($attributes[$req['also_attribute']] ?? 0) < ($req['also_minimum'] ?? 0))
-                || (isset($req['attribute']) && ($attributes[$req['attribute']] ?? 0) < ($req['minimum'] ?? 0))) {
-                $fail('power_ids', 'Pré-requisito não atendido para '.$power->name.'.');
+            $individual = $context;
+            $name = $power->mechanics['base_name'] ?? $power->name;
+            $individual['powers'] = array_values(array_diff($powerNames, [$name]));
+            if ($power->entry_type === 'tormenta_power') $individual['tormenta_count']--;
+            if (!TormentaPowerRules::eligible($power, $individual)) {
+                $fail('power_ids', 'Pré-requisito não atendido ou escolha adicional ainda não disponível para '.$power->name.'.');
             }
         }
         $casting = $classRules['casting'] ?? null;
