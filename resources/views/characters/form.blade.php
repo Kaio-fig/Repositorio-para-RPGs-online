@@ -210,16 +210,18 @@
                         };
                     });
                 @endphp
-                <details class="equipment-card" data-source-id="{{ $entry->rule_source_id ?? '' }}" @if ($entry->is_homebrew) data-homebrew="true" @endif data-choice-text="{{ mb_strtolower($entry->name.' '.$entry->source?->name) }}">
-                    <summary><label class="catalog-choice"><input type="checkbox" name="item_ids[]" value="{{ $entry->id }}" {{ in_array((int) $entry->id, $selectedItems, true) ? 'checked' : '' }}><span><strong>{{ $entry->name }}</strong>@if ($entry->summary)<small class="choice-description">{{ $entry->summary }}</small>@endif</span></label></summary>
+                <div class="equipment-card" data-source-id="{{ $entry->rule_source_id ?? '' }}" @if ($entry->is_homebrew) data-homebrew="true" @endif data-choice-text="{{ mb_strtolower($entry->name.' '.$entry->source?->name) }}">
+                    <label class="catalog-choice"><input type="checkbox" name="item_ids[]" value="{{ $entry->id }}" {{ in_array((int) $entry->id, $selectedItems, true) ? 'checked' : '' }}><span><strong>{{ $entry->name }}</strong>@if ($entry->summary)<small class="choice-description">{{ $entry->summary }}</small>@endif</span></label>
                     @if ($compatibleMods->isNotEmpty())
+                        <details class="equipment-modifications"><summary>Modificações</summary>
                         <div class="modification-list"><strong>Modificações possíveis para este item</strong>
                             @foreach ($compatibleMods as $modification)
                                 <label data-source-id="{{ $modification->rule_source_id }}"><input type="checkbox" name="item_modifications[{{ $entry->id }}][]" value="{{ $modification->id }}" {{ in_array((int) $modification->id, array_map('intval', $itemModsSelected), true) ? 'checked' : '' }}><span>{{ $modification->name }}</span></label>
                             @endforeach
                         </div>
+                        </details>
                     @endif
-                </details>
+                </div>
             @endforeach
         </div>
         </div>

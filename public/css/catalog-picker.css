@@ -64,3 +64,9 @@ body[data-system="T20"] .catalog-picker-trigger {
     .catalog-picker-header, .catalog-picker-search { padding-left: 12px; padding-right: 12px; }
     .catalog-picker-results { padding-left: 12px; padding-right: 12px; }
 }
+
+.catalog-picker-dialog .equipment-card { padding: 8px; border-bottom: 1px solid var(--picker-line); }
+.catalog-picker-dialog .equipment-modifications summary {
+    cursor: pointer; color: var(--picker-accent); padding: 5px 8px; font-size: .9rem;
+}
+.catalog-picker-dialog .equipment-modifications .modification-list { padding: 8px 12px; }
