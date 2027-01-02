@@ -107,6 +107,9 @@ class TormentaCharacterValidator
         $spells = $select('spell_ids', ['spell']);
         $memorized = $select('memorized_spell_ids', ['spell']);
         $items = $select('item_ids', ['item']);
+        if ($items->contains(fn ($item) => !empty($item->mechanics['reference_only']))) {
+            $fail('item_ids', 'Um item escolhido está disponível apenas para consulta.');
+        }
         $itemModifications = [];
         foreach (($data['item_modifications'] ?? []) as $itemId => $modIds) {
             $item = $items->firstWhere('id', (int) $itemId);
