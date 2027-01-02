@@ -19,7 +19,7 @@ class TormentaPowerRules
     public static function deitiesFor(string $race, string $class): array
     {
         return array_keys(array_filter(self::DEVOTEES, fn ($allowed) =>
-            $race === 'Humano' || in_array('*', $allowed, true)
+            $race === 'Humano' || $class === 'Clérigo' || in_array('*', $allowed, true)
             || in_array($race, $allowed, true) || in_array($class, $allowed, true)));
     }
 

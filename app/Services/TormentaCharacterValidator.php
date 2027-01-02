@@ -21,9 +21,15 @@ class TormentaCharacterValidator
             'race_entry_id' => ['required', 'integer'],
             'class_entry_id' => ['required', 'integer'],
             'origin_entry_id' => ['required', 'integer'],
-            'casting_path' => ['nullable', 'in:mago'],
+            'casting_path' => ['nullable', 'in:mago,divina'],
             'deity' => ['nullable', 'string', 'max:60'],
             'attribute_increase' => ['nullable', 'in:'.implode(',', self::ATTRIBUTES)],
+            'item_modifications' => ['nullable', 'array', 'max:60'],
+            'item_modifications.*' => ['array', 'max:7'],
+            'item_modifications.*.*' => ['integer'],
+            'item_modification_choices' => ['nullable', 'array', 'max:60'],
+            'item_modification_choices.*' => ['array', 'max:7'],
+            'item_modification_choices.*.*' => ['nullable', 'string', 'max:80'],
             'attributes' => ['required', 'array:'.implode(',', self::ATTRIBUTES)],
         ];
         foreach (self::ATTRIBUTES as $attribute) {
@@ -46,6 +52,7 @@ class TormentaCharacterValidator
         foreach (array_slice($groups, 1) as $group) {
             $ids = $ids->merge($data[$group]);
         }
+        $ids = $ids->merge(collect($data['item_modifications'] ?? [])->flatten());
         $ids = $ids->map(fn ($id) => (int) $id)->unique()->values();
         $entries = CatalogEntry::where('game_system_id', $system->id)->whereIn('id', $ids)
             ->where(function ($query) {
@@ -97,6 +104,27 @@ class TormentaCharacterValidator
         $spells = $select('spell_ids', ['spell']);
         $memorized = $select('memorized_spell_ids', ['spell']);
         $items = $select('item_ids', ['item']);
+        $itemModifications = [];
+        foreach (($data['item_modifications'] ?? []) as $itemId => $modIds) {
+            $item = $items->firstWhere('id', (int) $itemId);
+            if (!$item) $fail('item_modifications', 'Escolha o item antes de modificá-lo.');
+            $mods = collect($modIds)->map(fn ($id) => $entry($id, ['item_modification'], 'item_modifications'));
+            if ($problem = TormentaEquipmentRules::problem($item, $mods)) $fail('item_modifications', $problem);
+            foreach ($mods as $mod) {
+                if (!empty($mod->requirements['choice_label'])
+                    && trim($data['item_modification_choices'][$itemId][$mod->id] ?? '') === '') {
+                    $fail('item_modification_choices', 'Informe a escolha associada a '.$mod->name.'.');
+                }
+                if ($type = ($mod->requirements['choice_type'] ?? null)) {
+                    $choice = $data['item_modification_choices'][$itemId][$mod->id] ?? '';
+                    $valid = CatalogEntry::where('game_system_id', $system->id)->where('entry_type', $type)
+                        ->where(fn ($q) => $q->whereNull('owner_id')->orWhere('owner_id', auth()->id()))
+                        ->whereKey($choice)->exists();
+                    if (!$valid) $fail('item_modification_choices', 'A escolha associada a '.$mod->name.' não existe no catálogo.');
+                }
+            }
+            $itemModifications[(int) $itemId] = $mods;
+        }
 
         $increase = $raceBenefits->concat($originBenefits)->concat($powers)->concat($granted)
             ->contains(fn ($p) => ($p->requirements['choice'] ?? null) === 'attribute');
@@ -144,7 +172,9 @@ class TormentaCharacterValidator
         if ($deity && !in_array($deity, TormentaPowerRules::deitiesFor($race->name, $class->name), true)) {
             $fail('deity', 'A divindade não está disponível para esta raça e classe.');
         }
-        if ($granted->count() !== ($deity ? 1 : 0)) {
+        if ($class->name === 'Clérigo' && !$deity) $fail('deity', 'O clérigo precisa de uma divindade.');
+        $grantedCount = $deity ? ($class->name === 'Clérigo' ? 2 : 1) : 0;
+        if ($granted->count() !== $grantedCount) {
             $fail('granted_power_ids', 'Escolha um poder concedido se houver uma divindade.');
         }
         $allPowers = $allBenefits->whereIn('entry_type', ['general_power', 'class_power', 'tormenta_power', 'granted_power']);
@@ -155,7 +185,7 @@ class TormentaCharacterValidator
             'powers' => $powerNames, 'path' => $data['casting_path'] ?? null,
             'deity' => $deity, 'circle' => ($classRules['casting'] ?? null) ? min(5, 1 + intdiv($data['level'] - 1, 4)) : 0,
             'spells' => $spells->pluck('name')->all(),
-            'proficiencies' => $class->name === 'Guerreiro' ? ['armaduras pesadas', 'escudos', 'armas marciais'] : [],
+            'proficiencies' => in_array($class->name, ['Guerreiro', 'Clérigo'], true) ? ['armaduras pesadas', 'escudos', ...($class->name === 'Guerreiro' ? ['armas marciais'] : [])] : [],
             'tormenta_count' => $allPowers->where('entry_type', 'tormenta_power')->count(),
         ];
         foreach ($allPowers as $power) {
@@ -179,7 +209,7 @@ class TormentaCharacterValidator
                 $fail('spell_ids', 'Confira a quantidade de magias conhecidas e memorizadas do Mago.');
             }
             foreach ($spells as $spell) {
-                if (($spell->mechanics['tradition'] ?? '') !== 'arcane' || ($spell->mechanics['circle'] ?? 99) > $maxCircle) {
+                if (!in_array($spell->mechanics['tradition'] ?? '', ['arcane', 'universal'], true) || ($spell->mechanics['circle'] ?? 99) > $maxCircle) {
                     $fail('spell_ids', 'Uma magia excede o círculo permitido.');
                 }
             }
@@ -188,9 +218,20 @@ class TormentaCharacterValidator
                     $fail('spell_ids', 'Escolha ao menos uma magia de cada novo círculo desbloqueado.');
                 }
             }
+        } elseif ($casting === 'divina') {
+            $maxCircle = min(5, 1 + intdiv($data['level'] - 1, 4));
+            if ($spells->count() !== 3 + $data['level'] - 1 || $memorized->isNotEmpty()) {
+                $fail('spell_ids', 'Confira a quantidade de magias divinas conhecidas.');
+            }
+            foreach ($spells as $spell) {
+                if (!in_array($spell->mechanics['tradition'] ?? '', ['divine', 'universal'], true)
+                    || ($spell->mechanics['circle'] ?? 99) > $maxCircle) {
+                    $fail('spell_ids', 'Escolha magias divinas de círculos permitidos.');
+                }
+            }
         } elseif ($spells->isNotEmpty() || $memorized->isNotEmpty()) {
             $fail('spell_ids', 'Esta classe não conjura magias.');
         }
-        return compact('data', 'system', 'race', 'class', 'origin', 'attributes', 'allBenefits', 'spells', 'items');
+        return compact('data', 'system', 'race', 'class', 'origin', 'attributes', 'allBenefits', 'spells', 'items', 'itemModifications');
     }
 }

@@ -15,7 +15,72 @@
         input.disabled = !visible;
         if (!visible) input.checked = false;
     };
+    const modData = JSON.parse(byId('t20-mod-data')?.textContent || '{}');
+    const modPanel = byId('t20-item-options');
+    const modHost = byId('t20-item-mods');
+    const modBlocks = new Map();
+    const updateItemMods = () => {
+        const items = labels.filter(label => label.dataset.entryType === 'item' && label.querySelector('input').checked);
+        const active = new Set(items.map(label => label.querySelector('input').value));
+        modBlocks.forEach((block, id) => {
+            block.hidden = !active.has(id);
+            block.querySelectorAll('input, select').forEach(input => {
+                const modId = input.dataset.modChoiceFor;
+                const checked = !modId || [...block.querySelectorAll('[data-mod-id]')].some(el => el.dataset.modId === modId && el.checked);
+                input.disabled = !active.has(id) || !checked;
+            });
+        });
+        items.forEach(label => {
+            const id = label.querySelector('input').value;
+            const options = modData.options?.[id] || [];
+            if (!options.length || modBlocks.has(id)) return;
+            const block = document.createElement('details');
+            const title = document.createElement('summary');
+            title.textContent = label.dataset.entryName;
+            block.append(title);
+            options.forEach(mod => {
+                const row = document.createElement('label');
+                row.className = 't20-choice';
+                const input = document.createElement('input');
+                input.type = 'checkbox';
+                input.name = 'item_modifications[' + id + '][]';
+                input.value = mod.id;
+                input.checked = (modData.selected?.[id] || []).map(String).includes(String(mod.id));
+                const text = document.createElement('span');
+                text.textContent = mod.name + ' · ' + (mod.kind === 'superior' ? 'Melhoria' : 'Encanto');
+                const small = document.createElement('small');
+                small.textContent = mod.summary;
+                text.append(small);
+                row.append(input, text);
+                block.append(row);
+                if (mod.choice) {
+                    const field = document.createElement('label');
+                    field.textContent = mod.choice + ' — ' + mod.name;
+                    const value = document.createElement(mod.choiceType ? 'select' : 'input');
+                    if (mod.choiceType) {
+                        value.add(new Option('Selecione', ''));
+                        (modData.references || []).filter(r => r.type === mod.choiceType)
+                            .forEach(r => value.add(new Option(r.name, r.id)));
+                    } else value.type = 'text';
+                    value.name = 'item_modification_choices[' + id + '][' + mod.id + ']';
+                    value.maxLength = 80;
+                    value.value = modData.choices?.[id]?.[mod.id] || '';
+                    const sync = () => { field.hidden = !input.checked; value.disabled = !input.checked; value.required = input.checked; };
+                    input.addEventListener('change', sync);
+                    value.dataset.modChoiceFor = String(mod.id);
+                    input.dataset.modId = String(mod.id);
+                    field.append(value);
+                    block.append(field);
+                    sync();
+                }
+            });
+            modHost.append(block);
+            modBlocks.set(id, block);
+        });
+        modPanel.hidden = ![...modBlocks.values()].some(block => !block.hidden);
+    };
     const update = () => {
+        updateItemMods();
         const race = selected('t20-race');
         const cls = selected('t20-class');
         const origin = selected('t20-origin');
@@ -26,7 +91,7 @@
             el.disabled = !human;
             if (!human) el.checked = false;
         });
-        byId('t20-path-label').hidden = !cls.rules.casting;
+        byId('t20-path-label').hidden = !cls.rules.casting || cls.rules.casting === 'divina';
         byId('t20-path').disabled = !cls.rules.casting;
         if (cls.rules.casting) byId('t20-path').value = cls.rules.casting;
         const deity = byId('t20-deity');
@@ -53,7 +118,7 @@
         const powerName = label => JSON.parse(label.dataset.mechanics || '{}').base_name || label.dataset.entryName;
         const powerNames = chosenPowers.map(powerName);
         const tormentaCount = chosenPowers.filter(label => label.dataset.entryType === 'tormenta_power').length;
-        const proficient = cls.name === 'Guerreiro' ? ['armaduras pesadas', 'escudos', 'armas marciais'] : [];
+        const proficient = ['Guerreiro', 'Clérigo'].includes(cls.name) ? ['armaduras pesadas', 'escudos', ...(cls.name === 'Guerreiro' ? ['armas marciais'] : [])] : [];
         const eligible = (req, label) => {
             const others = powerNames.filter(name => name !== powerName(label));
             return !req.configuration && !req.specialization
@@ -91,7 +156,7 @@
             if (group === 'race_benefit_ids' && rules.origin_only) visible = false;
             if (group === 'granted_power_ids') visible = Boolean(deity.value) && eligible(displayReq, label);
             if (group === 'spell_ids' || group === 'memorized_spell_ids') visible = Boolean(cls.rules.casting)
-                && rules.tradition === 'arcane' && rules.circle <= maxCircle && (group !== 'memorized_spell_ids' || known.has(label.querySelector('input').value));
+                && [cls.rules.casting === 'divina' ? 'divine' : 'arcane', 'universal'].includes(rules.tradition) && (group !== 'memorized_spell_ids' || cls.rules.casting === 'mago') && rules.circle <= maxCircle && (group !== 'memorized_spell_ids' || known.has(label.querySelector('input').value));
             setVisible(label, visible);
             if (needsConfiguration) {
                 const input = label.querySelector('input');
@@ -103,7 +168,7 @@
         if (cls.rules.hp_initial !== undefined && race.name) {
             hp = cls.rules.hp_initial + attributes.constitution + (level - 1) * (cls.rules.hp_per_level + attributes.constitution);
             mana = (cls.rules.mana_per_level + (race.rules.mana_per_level || 0)) * level
-                + (cls.rules.casting === 'mago' ? Math.max(0, attributes.intelligence) : 0);
+                + (cls.rules.casting === 'mago' ? Math.max(0, attributes.intelligence) : cls.rules.casting_attribute ? Math.max(0, attributes[cls.rules.casting_attribute]) : 0);
             const powers = labels.filter(label => ['general_power', 'class_power', 'tormenta_power', 'granted_power'].includes(label.dataset.entryType) && label.querySelector('input').checked).map(label => label.querySelector('input'));
             powers.forEach(el => {
                 const mechanics = JSON.parse(el.closest('label').dataset.mechanics || '{}');
@@ -120,11 +185,11 @@
             bonus_skill_ids: 'Escolha ' + Math.max(0, attributes.intelligence) + ' perícias adicionais.',
             race_benefit_ids: 'Escolha ' + (race.rules.benefits || 0) + ' benefícios, com até um poder.',
             origin_benefit_ids: 'Escolha dois benefícios da origem.',
-            granted_power_ids: 'Escolha um poder da divindade.',
+            granted_power_ids: cls.name === 'Clérigo' ? 'Escolha dois poderes da divindade.' : 'Escolha um poder da divindade.',
             power_ids: 'Escolha ' + (level - 1) + ' poderes de nível.',
-            spell_ids: cls.rules.casting ? 'Escolha ' + (4 + level - 1 + Math.floor((level - 1) / 4)) + ' magias.' : '',
+            spell_ids: cls.rules.casting ? 'Escolha ' + (cls.rules.casting === 'divina' ? 3 + level - 1 : 4 + level - 1 + Math.floor((level - 1) / 4)) + ' magias.' : '',
             memorized_spell_ids: 'Escolha metade das conhecidas, arredondando para baixo.',
-            item_ids: 'Selecione os itens da ficha.'
+            item_ids: 'Selecione os itens. As modificações ficam abaixo da lista de equipamentos, após fechar o seletor.'
         };
         Object.entries(hints).forEach(([key, value]) => {
             const hint = form.querySelector('[data-hint="' + key + '"]');
@@ -133,7 +198,7 @@
         form.querySelector('[data-group="granted_power_ids"]').hidden = !deity.value;
         ['race_benefit_ids', 'spell_ids', 'memorized_spell_ids'].forEach(key => {
             const group = form.querySelector('[data-group="' + key + '"]');
-            group.hidden = !(key === 'race_benefit_ids' ? human : Boolean(cls.rules.casting));
+            group.hidden = !(key === 'race_benefit_ids' ? human : key === 'memorized_spell_ids' ? cls.rules.casting === 'mago' : Boolean(cls.rules.casting));
         });
     };
     form.addEventListener('change', event => {

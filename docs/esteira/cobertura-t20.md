@@ -37,6 +37,6 @@ Os poderes concedidos são 80 vínculos com divindades. Nomes compartilhados usa
 - A ficha atualmente permite Guerreiro e Arcanista com caminho Mago. As demais classes estão indexadas para consulta, mas sua criação ainda não está disponível.
 - Requisitos que dependem de uma escolha adicional ou de uma condição narrativa ainda não representada são exibidos e bloqueados na ficha. A referência textual acompanha esses registros para futura implementação.
 - Aumento de Atributo registra uma escolha por ficha. Repetições em patamares diferentes ainda precisam de suporte próprio. Efeitos situacionais dos poderes são consultados no resumo e não são simulados automaticamente.
-- O filtro de magias usa escola, tradição e círculo do catálogo disponível. A contagem de três é uma referência visual solicitada para facilitar escolhas e não impede a troca. A lista de magias ainda é a seleção inicial, com magias arcanas.
+- O filtro de magias usa escola, tradição e círculo. A contagem de três é uma referência visual e não impede a troca.
 
 Para repetir a carga em uma instalação local, execute `php artisan db:seed --class=TormentaCatalogSeeder` depois das migrações. A carga atualiza os registros da fonte pelo nome e tipo sem apagar fichas ou conteúdo próprio.
