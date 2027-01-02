@@ -1,0 +1,1119 @@
+[
+  {
+    "entry_type": "item",
+    "name": "Açoite Finntroll (Ameaças)",
+    "source_page": 392,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 30,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "1d8"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arcabuz (Ameaças)",
+    "source_page": 392,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 800,
+      "modifiable": true,
+      "attack_mode": "ranged",
+      "damage": "2d10"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bacamarte (Ameaças)",
+    "source_page": 392,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 450,
+      "modifiable": true,
+      "attack_mode": "ranged",
+      "damage": "4d6"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada Vespa (Ameaças)",
+    "source_page": 392,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 75,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "2d4"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gládio (Ameaças)",
+    "source_page": 392,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 12,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "1d6"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lança de Fogo (Ameaças)",
+    "source_page": 392,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 1000,
+      "modifiable": true,
+      "attack_mode": "ranged",
+      "reference_only": true,
+      "reference_reason": "Arma com regras especiais; consulte a fonte."
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Mordida do Diabo (Ameaças)",
+    "source_page": 393,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 30,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "1d4"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Neko-te (Ameaças)",
+    "source_page": 393,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 10,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "1d4"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pistola-Punhal (Ameaças)",
+    "source_page": 393,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 300,
+      "modifiable": true,
+      "attack_mode": "ranged",
+      "reference_only": true,
+      "reference_reason": "Arma com regras especiais; consulte a fonte."
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Porrete (Ameaças)",
+    "source_page": 393,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 2,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "1d6"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Presa de Serpente (Ameaças)",
+    "source_page": 393,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 1000,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "1d8"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Traque (Ameaças)",
+    "source_page": 394,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 75,
+      "modifiable": true,
+      "attack_mode": "ranged",
+      "damage": "2d6"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Zarabatana (Ameaças)",
+    "source_page": 394,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 5,
+      "modifiable": true,
+      "attack_mode": "ranged",
+      "damage": "1d3"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Shuriken (Ameaças)",
+    "source_page": 394,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 1,
+      "modifiable": true,
+      "attack_mode": "ranged",
+      "damage": "1d4"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tetsubo (Ameaças)",
+    "source_page": 394,
+    "summary": "Arma com regras próprias descritas na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 20,
+      "modifiable": true,
+      "attack_mode": "melee",
+      "damage": "1d10"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Ossos (Ameaças)",
+    "source_page": 395,
+    "summary": "Proteção com propriedades descritas na fonte.",
+    "mechanics": {
+      "item_type": "armor_light",
+      "price": 120,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Quitina (Ameaças)",
+    "source_page": 395,
+    "summary": "Proteção com propriedades descritas na fonte.",
+    "mechanics": {
+      "item_type": "armor_heavy",
+      "price": 350,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo de Couro (Ameaças)",
+    "source_page": 395,
+    "summary": "Proteção com propriedades descritas na fonte.",
+    "mechanics": {
+      "item_type": "shield",
+      "price": 3,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Veste de Teia de Aranha (Ameaças)",
+    "source_page": 395,
+    "summary": "Proteção com propriedades descritas na fonte.",
+    "mechanics": {
+      "item_type": "armor_light",
+      "price": 3000,
+      "modifiable": true,
+      "no_special_material": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Algravia (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 3,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Banquete de Canceronte (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 36,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Coc-au-Triz (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 54,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cozido de Serpe (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 12,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gorlogg Ensopado (Ameaças)",
+    "source_page": 398,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 6,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Omelete Monstruosa (Ameaças)",
+    "source_page": 398,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 3,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sashimi de Kraken (Ameaças)",
+    "source_page": 398,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bálsamo de Drogadora (Ameaças)",
+    "source_page": 396,
+    "summary": "Cura 4d6+4 PV quando aplicado.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bomba de Fumaça (Ameaças)",
+    "source_page": 396,
+    "summary": "Cria uma nuvem de fumaça que dificulta a visão.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Elixir Quimérico (Ameaças)",
+    "source_page": 396,
+    "summary": "Concede uma mordida natural até o fim da cena.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 120,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Éter Elemental (Ameaças)",
+    "source_page": 396,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Isca Putrefata (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lágrima Pétrea (Ameaças)",
+    "source_page": 397,
+    "summary": "Remove efeitos de metamorfose de uma criatura.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Óleo de Baleia (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Óleo de Besouro (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pó Azul (Ameaças)",
+    "source_page": 397,
+    "summary": "Recupera 2d4 PM ao ser inalado.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Corrosivo Mineral (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gelo Extremo (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pedaço de Língua (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Raio Cristalizado (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Esporos de Cogumelo (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 75,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Peçonha Anciã (Ameaças)",
+    "source_page": 397,
+    "summary": "Veneno de contato que causa dano por três rodadas.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 1800,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Peçonha Irritante (Ameaças)",
+    "source_page": 397,
+    "summary": "Equipamento do Bazar Monstruoso; consulte a fonte para o efeito específico.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 10,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Veneno Batráquio (Ameaças)",
+    "source_page": 397,
+    "summary": "Veneno de contato que causa dano e náusea.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Caixa de Voz (Ameaças)",
+    "source_page": 396,
+    "summary": "Gasta cargas para ampliar o alcance de habilidades de bardo ou nobre.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Corda de Teia (Ameaças)",
+    "source_page": 396,
+    "summary": "Corda resistente de teia, com 10 metros.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 100,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Dente de Wisphago (Ameaças)",
+    "source_page": 396,
+    "summary": "Amuleto consumido para repetir resistência contra magia arcana.",
+    "mechanics": {
+      "item_type": "esoteric",
+      "price": 100,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Garra Feroz (Ameaças)",
+    "source_page": 396,
+    "summary": "Manopla que também beneficia ataques naturais.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Manto do Mantor (Ameaças)",
+    "source_page": 396,
+    "summary": "Oferece camuflagem total na escuridão completa.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 450,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Manto Pesado (Ameaças)",
+    "source_page": 396,
+    "summary": "Protege contra ofuscamento e luz solar.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 10,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sombreiro (Ameaças)",
+    "source_page": 396,
+    "summary": "Concede resistência a efeitos de sentidos.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 10,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Traje Selako (Ameaças)",
+    "source_page": 396,
+    "summary": "Melhora a natação e os testes relacionados.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 90,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Ankh Solar (Ameaças)",
+    "source_page": 396,
+    "summary": "Aprimora magias de resistência contra recuperação de vida.",
+    "mechanics": {
+      "item_type": "esoteric",
+      "price": 450,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tomo de Guerra (Ameaças)",
+    "source_page": 396,
+    "summary": "Concede PM adicionais para aprimorar magias de evocação.",
+    "mechanics": {
+      "item_type": "esoteric",
+      "price": 300,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tomo do Rancor (Ameaças)",
+    "source_page": 396,
+    "summary": "Permite acrescentar dano físico a magias de dano.",
+    "mechanics": {
+      "item_type": "esoteric",
+      "price": 750,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bulette (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Capivara (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Corcel do Deserto (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Dromedário (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Elefante (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Hiena (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Leão (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Rinoceronte (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Urso Pardo (Ameaças — Animal)",
+    "source_page": 399,
+    "summary": "Montaria ou animal do catálogo; aquisição e uso dependem da fonte.",
+    "mechanics": {
+      "item_type": "equipment",
+      "reference_only": true,
+      "reference_reason": "Regras de animais não automatizadas.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Cristal de Sol (Ameaças)",
+    "source_page": 400,
+    "summary": "Material especial com efeitos conforme a fonte.",
+    "mechanics": {
+      "reference_only": true,
+      "modifiable": false,
+      "modification_kind": "material"
+    },
+    "requirements": {
+      "configuration": "Compatibilidade e custo dependem da fonte."
+    }
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Lanajuste (Ameaças)",
+    "source_page": 400,
+    "summary": "Material especial com efeitos conforme a fonte.",
+    "mechanics": {
+      "reference_only": true,
+      "modifiable": false,
+      "modification_kind": "material"
+    },
+    "requirements": {
+      "configuration": "Compatibilidade e custo dependem da fonte."
+    }
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Pena de Kraken (Ameaças)",
+    "source_page": 400,
+    "summary": "Material especial com efeitos conforme a fonte.",
+    "mechanics": {
+      "reference_only": true,
+      "modifiable": false,
+      "modification_kind": "material"
+    },
+    "requirements": {
+      "configuration": "Compatibilidade e custo dependem da fonte."
+    }
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Prata (Ameaças)",
+    "source_page": 400,
+    "summary": "Material especial com efeitos conforme a fonte.",
+    "mechanics": {
+      "reference_only": true,
+      "modifiable": false,
+      "modification_kind": "material"
+    },
+    "requirements": {
+      "configuration": "Compatibilidade e custo dependem da fonte."
+    }
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Quitina Razza (Ameaças)",
+    "source_page": 401,
+    "summary": "Material especial com efeitos conforme a fonte.",
+    "mechanics": {
+      "reference_only": true,
+      "modifiable": false,
+      "modification_kind": "material"
+    },
+    "requirements": {
+      "configuration": "Compatibilidade e custo dependem da fonte."
+    }
+  },
+  {
+    "entry_type": "item",
+    "name": "Chifre de Unicórnio (Ameaças — Mágico)",
+    "source_page": 402,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Fragmento de Filactério (Ameaças — Mágico)",
+    "source_page": 402,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Grilhão de Descrença (Ameaças — Mágico)",
+    "source_page": 402,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Rompedor da Realidade (Ameaças — Mágico)",
+    "source_page": 403,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pilão Conspurcado (Ameaças — Mágico)",
+    "source_page": 403,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pistola Demoníaca (Ameaças — Mágico)",
+    "source_page": 403,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Uyzrrak Da’ukthra (Ameaças — Mágico)",
+    "source_page": 403,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Amuleto do Abutre (Ameaças — Mágico)",
+    "source_page": 403,
+    "summary": "Item mágico especial com condições próprias na fonte.",
+    "mechanics": {
+      "item_type": "magic",
+      "reference_only": true,
+      "reference_reason": "Aquisição e efeitos especiais dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Açoite Flamejante",
+    "source_page": 404,
+    "summary": "Cria um açoite de fogo que pode incendiar e enredar.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Dardo Gélido",
+    "source_page": 404,
+    "summary": "Dispara gelo que causa dano e pode deixar o alvo lento.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Invocar Fagulha Elemental",
+    "source_page": 404,
+    "summary": "Invoca um pequeno elemental para auxiliar o conjurador.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Jato Corrosivo",
+    "source_page": 404,
+    "summary": "Projeta uma linha de ácido que corrói os alvos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Katana Celestial",
+    "source_page": 404,
+    "summary": "Traça cortes de luz que ferem especialmente mortos-vivos.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Momento de Tormenta",
+    "source_page": 404,
+    "summary": "Manifesta efeitos da Tormenta em uma área sustentada.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "universal",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Transformação em Dragão",
+    "source_page": 405,
+    "summary": "Transforma o conjurador em um dragão.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arpão (Ameaças)",
+    "source_page": 392,
+    "summary": "Arma de arremesso com regras próprias na fonte.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 30,
+      "damage": "1d10",
+      "attack_mode": "ranged",
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gema de Força (Ameaças)",
+    "source_page": 396,
+    "summary": "Possui cargas para criar uma barreira de força.",
+    "mechanics": {
+      "item_type": "esoteric",
+      "reference_only": true,
+      "reference_reason": "Cargas e uso especial dependem da fonte.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada de Coral (Ameaças)",
+    "source_page": 400,
+    "summary": "Cimitarra de lanajuste descrita na seção de materiais.",
+    "mechanics": {
+      "item_type": "weapon",
+      "reference_only": true,
+      "reference_reason": "Exemplo de fabricação com material especial.",
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Casco de Monstro (Ameaças)",
+    "source_page": 400,
+    "summary": "Material especial com efeitos conforme a fonte.",
+    "mechanics": {
+      "reference_only": true,
+      "modifiable": false,
+      "modification_kind": "material"
+    },
+    "requirements": {
+      "configuration": "Compatibilidade e custo dependem da fonte."
+    }
+  }
+]

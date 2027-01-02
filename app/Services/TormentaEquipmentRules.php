@@ -9,6 +9,7 @@ class TormentaEquipmentRules
         $m = $item->mechanics ?? [];
         $r = $mod->requirements ?? [];
         if (empty($m['modifiable']) || !in_array($m['item_type'] ?? '', $r['compatible_types'] ?? [], true)) return false;
+        if (!empty($m['no_special_material']) && !empty($mod->mechanics['material'])) return false;
         if (!empty($r['ranged_only']) && (($m['attack_mode'] ?? '') !== 'ranged' || !preg_match('/^(Arco|Besta|Pistola|Mosquete)/u', $item->name))) return false;
         if (!empty($r['melee_only']) && ($m['attack_mode'] ?? '') !== 'melee') return false;
         if (($mod->name === 'Madeira Tollon') && ($m['item_type'] ?? '') === 'weapon'
