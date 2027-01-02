@@ -55,10 +55,13 @@
                         <label>{{ $label }}
                             <select name="{{ $field }}" id="t20-{{ $type }}" required>
                                 <option value="">Selecione</option>
-                                @foreach ($entries->where('entry_type', $type) as $entry)
+                                @foreach ($entries->where('entry_type', $type)->reject(fn ($entry) => $type === 'class' && !empty($entry->mechanics['reference_only'])) as $entry)
                                     <option value="{{ $entry->id }}" data-name="{{ $entry->name }}" data-mechanics="{{ json_encode($entry->mechanics) }}" {{ (string) $value($field) === (string) $entry->id ? 'selected' : '' }}>{{ $entry->name }}</option>
                                 @endforeach
                             </select>
+                            @if ($type === 'class')
+                                <small>Variantes de Heróis de Arton estão disponíveis no catálogo para consulta. A criação de fichas com essas variantes ainda não está disponível.</small>
+                            @endif
                         </label>
                     @endforeach
                     <label>Nível<input name="level" id="t20-level" type="number" min="1" max="20" value="{{ $value('level', 1) }}" required></label>

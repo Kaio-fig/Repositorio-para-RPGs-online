@@ -173,6 +173,43 @@ class TormentaCharacterTest extends TestCase
         }
     }
 
+    public function test_heroes_catalog_is_separate_idempotent_and_checks_class_level_and_skills(): void
+    {
+        $source = \App\Models\RuleSource::where('game_system_id', $this->systemId)
+            ->where('name', 'Heróis de Arton')->firstOrFail();
+        $entries = CatalogEntry::where('rule_source_id', $source->id)->get();
+        $this->assertCount(288, $entries->where('entry_type', 'class_power'));
+        $this->assertCount(14, $entries->where('entry_type', 'class'));
+        foreach ($entries as $entry) {
+            $this->assertGreaterThan(0, $entry->source_page);
+            $this->assertNotEmpty($entry->summary);
+        }
+        $before = $entries->pluck('id')->sort()->values()->all();
+        $this->seed(\Database\Seeders\TormentaCatalogSeeder::class);
+        $this->assertSame($before, CatalogEntry::where('rule_source_id', $source->id)->pluck('id')->sort()->values()->all());
+
+        $power = $entries->firstWhere('name', 'Agrilhoar os Caídos (Heróis — Arcanista)');
+        $context = ['class' => 'Arcanista', 'level' => 3, 'attributes' => [], 'skills' => [],
+            'powers' => [], 'path' => 'mago', 'circle' => 1, 'deity' => null,
+            'proficiencies' => [], 'spells' => [], 'tormenta_count' => 0];
+        $this->assertTrue(\App\Services\TormentaPowerRules::eligible($power, $context));
+        $this->assertFalse(\App\Services\TormentaPowerRules::eligible($power, array_merge($context, ['level' => 2])));
+        $this->assertFalse(\App\Services\TormentaPowerRules::eligible($power, array_merge($context, ['class' => 'Guerreiro'])));
+        $skillPower = $entries->firstWhere('name', 'Magia Performática (Heróis — Arcanista)');
+        $context['attributes'] = ['charisma' => 1];
+        $this->assertFalse(\App\Services\TormentaPowerRules::eligible($skillPower, $context));
+        $resound = $entries->firstWhere('name', 'Ressoar (Heróis — Bardo)');
+        $bard = array_merge($context, ['class' => 'Bardo', 'level' => 16]);
+        $this->assertFalse(\App\Services\TormentaPowerRules::eligible($resound, $bard));
+        $bard['level'] = 17;
+        $this->assertTrue(\App\Services\TormentaPowerRules::eligible($resound, $bard));
+        $variant = $entries->firstWhere('name', 'Inovador');
+        $this->assertTrue($variant->mechanics['reference_only']);
+
+        $context['skills'] = ['Atuação'];
+        $this->assertTrue(\App\Services\TormentaPowerRules::eligible($skillPower, $context));
+    }
+
     public function test_power_prerequisites_and_origin_restrictions_are_enforced(): void
     {
         $this->actingAs(User::factory()->create());

@@ -48,3 +48,10 @@ Em Personagens, escolha Criar ficha e selecione Tormenta20. Distribua os atribut
 O catálogo inicial usa Humano, Elfo, Guerreiro, Arcanista pelo caminho do Mago, Estudioso e Soldado, além de uma seleção de poderes, magias arcanas e equipamentos. As histórias seguintes ampliam o catálogo. As páginas de referência são as páginas impressas de *Tormenta20 — Livro Básico: Jogo do Ano*, registradas em cada entrada. A ficha não implementa ainda outros caminhos de Arcanista, classes, divindades ou as regras integrais dos suplementos.
 
 Em uma instalação existente, faça backup do banco e execute `php artisan migrate` e `php artisan db:seed` na raiz do projeto. Os dados de fichas existentes são preservados. Use o servidor Laravel em `http://127.0.0.1:8000` para testar.
+
+
+### Poderes de Heróis de Arton
+
+O catálogo T20 inclui 288 poderes de classe de Heróis de Arton v1.1 e 14 referências de classes variantes, com páginas da edição impressa. Na ficha, os poderes são filtrados pela classe e pelos requisitos que a aplicação consegue verificar. Escolhas que exigem regras adicionais ainda não implementadas ficam indisponíveis. As variantes são consultáveis no catálogo e ainda não podem ser usadas para criar fichas.
+
+Após atualizar o código, faça backup do banco e execute php artisan db:seed para carregar o suplemento. A carga pode ser repetida sem duplicar entradas.

@@ -33,6 +33,7 @@ class TormentaPowerRules
         if (isset($r['attribute'])) $parts[] = ($attributes[$r['attribute']] ?? $r['attribute']).' '.$r['minimum'];
         if (isset($r['also_attribute'])) $parts[] = ($attributes[$r['also_attribute']] ?? $r['also_attribute']).' '.$r['also_minimum'];
         if (isset($r['trained'])) $parts[] = 'Treinado em '.$r['trained'];
+        if (isset($r['trained_all'])) $parts[] = 'Treinado em '.implode(' e ', $r['trained_all']);
         if (isset($r['skill_any'])) $parts[] = 'Treinado em '.implode(' ou ', $r['skill_any']);
         if (isset($r['powers'])) $parts[] = implode(', ', $r['powers']);
         if (isset($r['any_powers'])) $parts[] = implode(' ou ', $r['any_powers']);
@@ -59,6 +60,7 @@ class TormentaPowerRules
         if (isset($r['attribute']) && ($attrs[$r['attribute']] ?? -99) < ($r['minimum'] ?? 0)) return false;
         if (isset($r['also_attribute']) && ($attrs[$r['also_attribute']] ?? -99) < ($r['also_minimum'] ?? 0)) return false;
         if (isset($r['trained']) && !in_array($r['trained'], $context['skills'], true)) return false;
+        if (isset($r['trained_all']) && array_diff($r['trained_all'], $context['skills'])) return false;
         if (isset($r['skill_any']) && !array_intersect($r['skill_any'], $context['skills'])) return false;
         if (isset($r['path']) && $r['path'] !== $context['path']) return false;
         if (!empty($r['casting']) && !$context['path']) return false;

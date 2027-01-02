@@ -1,0 +1,156 @@
+[
+  {
+    "entry_type": "class",
+    "name": "Alquimista",
+    "source_page": 22,
+    "summary": "Variante de Inventor. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Inventor",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Atleta",
+    "source_page": 24,
+    "summary": "Variante de Lutador. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Lutador",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Burguês",
+    "source_page": 25,
+    "summary": "Variante de Nobre. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Nobre",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Duelista",
+    "source_page": 27,
+    "summary": "Variante de Bucaneiro. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Bucaneiro",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Ermitão",
+    "source_page": 29,
+    "summary": "Variante de Druida. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Druida",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Inovador",
+    "source_page": 30,
+    "summary": "Variante de Guerreiro. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Guerreiro",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Machado de Pedra",
+    "source_page": 32,
+    "summary": "Variante de Bárbaro. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Bárbaro",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Magimarcialista",
+    "source_page": 33,
+    "summary": "Variante de Bardo. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Bardo",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Necromante",
+    "source_page": 34,
+    "summary": "Variante de Arcanista. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Arcanista",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Santo",
+    "source_page": 37,
+    "summary": "Variante de Paladino. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Paladino",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Seteiro",
+    "source_page": 38,
+    "summary": "Variante de Caçador. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Caçador",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Usurpador",
+    "source_page": 40,
+    "summary": "Variante de Clérigo. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Clérigo",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Vassalo",
+    "source_page": 41,
+    "summary": "Variante de Cavaleiro. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Cavaleiro",
+      "reference_only": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "class",
+    "name": "Ventanista",
+    "source_page": 44,
+    "summary": "Variante de Ladino. Consulte as alterações da classe no suplemento.",
+    "mechanics": {
+      "base_class": "Ladino",
+      "reference_only": true
+    },
+    "requirements": {}
+  }
+]

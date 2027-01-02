@@ -76,6 +76,9 @@ class TormentaCharacterValidator
         $origin = $entry($data['origin_entry_id'], ['origin'], 'origin_entry_id');
         $raceRules = $race->mechanics ?? [];
         $classRules = $class->mechanics ?? [];
+        if (!empty($classRules['reference_only'])) {
+            $fail('class_entry_id', 'Esta variante está catalogada para consulta e ainda não possui ficha automatizada.');
+        }
         $attributes = array_map('intval', $data['attributes']);
         $costs = [-1 => -1, 0 => 0, 1 => 1, 2 => 2, 3 => 4, 4 => 7];
         if (array_sum(array_map(fn ($value) => $costs[$value], $attributes)) > 10) {
