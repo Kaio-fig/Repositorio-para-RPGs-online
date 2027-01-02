@@ -109,7 +109,7 @@
                         <summary>{{ $label }}</summary>
                         <p class="muted small t20-hint" data-hint="{{ $field }}"></p>
                         <div class="t20-options">
-                            @foreach ($entries->whereIn('entry_type', $types) as $entry)
+                            @foreach ($entries->whereIn('entry_type', $types)->reject(fn ($entry) => in_array($entry->mechanics['category'] ?? '', ['group', 'distinction'], true)) as $entry)
                                 <label class="t20-choice" data-entry-name="{{ $entry->name }}" data-entry-type="{{ $entry->entry_type }}" data-mechanics="{{ json_encode($entry->mechanics) }}" data-requirements="{{ json_encode($entry->requirements) }}">
                                     <input type="checkbox" name="{{ $field }}[]" value="{{ $entry->id }}" {{ $checked($field, $entry->id) ? 'checked' : '' }}>
                                     <span>{{ $entry->name }}@if ($entry->entry_type === 'spell') <small>· {{ $entry->mechanics['circle'] ?? '?' }}º círculo</small>@endif
@@ -126,7 +126,7 @@
                                             <small class="power-summary">{{ $entry->summary }}</small>
                                             <small class="power-summary">{{ \App\Services\TormentaPowerRules::describe($entry->requirements ?? []) }}</small>
                                             @if (isset($entry->requirements['configuration']) || isset($entry->requirements['specialization']))
-                                                <small class="power-summary">Seleção adicional indisponível nesta ficha.</small>
+                                                <small class="muted">Consulta — configuração ainda não disponível nesta ficha.</small>
                                             @endif
                                         @endif
                                     </span>
