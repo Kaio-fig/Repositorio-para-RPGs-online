@@ -35,6 +35,10 @@
             @if (in_array($entry->entry_type, ['class_power', 'trail_power', 'general_power', 'granted_power', 'tormenta_power', 'paranormal_power', 'sacrifice_power', 'item', 'item_modification'], true) && $entry->summary)
                 <p>{{ $entry->summary }}</p>
             @endif
+            @if ($system->code === 'T20' && !empty($entry->mechanics['reference_only']))
+                <p>{{ $entry->summary }}</p>
+                <p class="muted small">Página {{ $entry->source_page }} · Variante disponível para consulta.</p>
+            @endif
             @if ($system->code === 'T20' && in_array($entry->entry_type, ['class_power', 'general_power', 'granted_power', 'tormenta_power'], true))
                 @if ($entry->source_page)<p class="muted small">Página {{ $entry->source_page }}</p>@endif
                 <p class="muted small">Requisitos: {{ \App\Services\TormentaPowerRules::describe($entry->requirements ?? []) }}</p>

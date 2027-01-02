@@ -126,6 +126,7 @@
                 && (!req.attribute || attributes[req.attribute] >= (req.minimum || 0))
                 && (!req.also_attribute || attributes[req.also_attribute] >= (req.also_minimum || 0))
                 && (!req.trained || trained.has(req.trained))
+                && (!req.trained_all || req.trained_all.every(name => trained.has(name)))
                 && (!req.skill_any || req.skill_any.some(name => trained.has(name)))
                 && (!req.path || req.path === byId('t20-path').value)
                 && (!req.casting || Boolean(cls.rules.casting))

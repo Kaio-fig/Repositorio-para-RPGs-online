@@ -1,0 +1,4609 @@
+[
+  {
+    "entry_type": "class_power",
+    "name": "Agrilhoar os Caídos (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Aprisiona espíritos de vítimas de necromancia para obter defesa e dano extra.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Agrilhoar os Caídos",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 3
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Alquimia Arcana (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Potencializa a resistência contra preparados e poções conforme o círculo alcançado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Alquimia Arcana",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "trained_all": [
+        "Ofício (alquimista)"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Apoteose Celestial (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Amplia a magia divina da linhagem celestial ao custo de Constituição.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Apoteose Celestial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 17,
+      "configuration": "Herança Superior (linhagem celestial), 17° nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Apoteose Dracônica (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Reforça o dano do elemento dracônico e atravessa imunidade parcialmente.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Apoteose Dracônica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 17,
+      "configuration": "Herança Superior (linhagem dracônica), 17° nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Apoteose Feérica (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Aprimora a linhagem feérica com efeitos e restrições de escola.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Apoteose Feérica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 17,
+      "configuration": "Herança Superior (linhagem feérica), 17° nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Apoteose Rubra (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Transforma magias de dano da linhagem rubra em dano psíquico.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Apoteose Rubra",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 17,
+      "configuration": "Herança Superior (linhagem rubra), 17° nível de arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arcanista de Linha de Frente (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Fortalece magias contra criaturas próximas ao conjurador.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arcanista de Linha de Frente",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Asas de Sapo (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Permite combinar dois catalisadores na mesma mão.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Asas de Sapo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "trained_all": [
+        "Ofício (alquimista)"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Contingência Arcana (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Troca o componente material de Runa de Proteção por custo em mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Contingência Arcana",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "configuration": "Runa de Proteção"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Contramágica Superior (Heróis — Arcanista)",
+    "source_page": 54,
+    "summary": "Recupera mana temporária ao anular uma magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Contramágica Superior",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 9,
+      "powers": [
+        "Contramágica Aprimorada"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Especialista em Invocações (Heróis — Arcanista)",
+    "source_page": 55,
+    "summary": "Fortalece criaturas conjuradas e facilita comandá-las.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Especialista em Invocações",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Familiar Aprimorado (Heróis — Arcanista)",
+    "source_page": 55,
+    "summary": "Acrescenta outro benefício ao familiar e permite que ele fale.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Familiar Aprimorado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 5,
+      "powers": [
+        "Familiar"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ingrediente Especial (Heróis — Arcanista)",
+    "source_page": 55,
+    "summary": "Permite aplicar catalisadores a poções.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ingrediente Especial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 5,
+      "powers": [
+        "Caldeirão do Bruxo"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Magia Performática (Heróis — Arcanista)",
+    "source_page": 55,
+    "summary": "Usa Atuação para tornar a conjuração mais difícil de resistir.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Magia Performática",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "attribute": "charisma",
+      "minimum": 1,
+      "trained_all": [
+        "Atuação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Memória Súbita (Heróis — Arcanista)",
+    "source_page": 55,
+    "summary": "Permite trocar uma magia memorizada durante a cena.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Memória Súbita",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "path": "mago"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "O Próprio Sangue (Heróis — Arcanista)",
+    "source_page": 55,
+    "summary": "Aumenta a dificuldade de resistir a magias já obtidas por outra fonte.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "O Próprio Sangue",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "path": "feiticeiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Raio Dividido (Heróis — Arcanista)",
+    "source_page": 56,
+    "summary": "Permite atingir vários alvos com Raio Arcano ao gastar ação completa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Raio Dividido",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 5,
+      "powers": [
+        "Raio Arcano"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sifão de Mana (Heróis — Arcanista)",
+    "source_page": 56,
+    "summary": "Recupera mana quando um inimigo falha contra sua magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sifão de Mana",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Trama Célere (Heróis — Arcanista)",
+    "source_page": 56,
+    "summary": "Permite conjurar uma segunda magia simples mediante gasto de mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Trama Célere",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "min_level": 9
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Transliteração Impossível (Heróis — Arcanista)",
+    "source_page": 56,
+    "summary": "Fortalece a leitura de um pergaminho conhecido e impede sua anulação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Transliteração Impossível",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Arcanista",
+      "powers": [
+        "Escriba Arcano"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Alma Inabalável (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Permite resistir usando Intimidação mediante gasto de mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Alma Inabalável",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "trained_all": [
+        "Intimidação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ampliar Brado (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Amplia o alcance e a dificuldade de resistir aos brados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ampliar Brado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arremesso Violento (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Melhora alcance e dano de armas arremessadas durante a fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arremesso Violento",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "powers": [
+        "Fúria da Savana"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Beberrão Selvagem (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Permite ingerir rapidamente preparados alquímicos ofensivos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Beberrão Selvagem",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "attribute": "constitution",
+      "minimum": 3
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Brado: Assombroso (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Gasta mana para produzir um brado de efeito assustador.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Brado: Assombroso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "powers": [
+        "Brado Assustador"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Brado: Retardante (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Acrescenta um brado que hesita os inimigos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Brado: Retardante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Brado: Sísmico (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Acrescenta um brado que abala o chão.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Brado: Sísmico",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "configuration": "outro poder de brado"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Brado Vitorioso (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Permite usar um brado gratuitamente após um crítico ou derrubar inimigo em fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Brado Vitorioso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "powers": [
+        "Brado Assustador",
+        "Sangue dos Inimigos"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Enigma do Aço (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Permite explorar a força do próprio corpo sem depender de uma arma.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Enigma do Aço",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Espiritualista (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Concede mana adicional nos níveis ímpares.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Espiritualista",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 6,
+      "attribute": "wisdom",
+      "minimum": 2,
+      "powers": [
+        "Totem Espiritual"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fúria Bestial (Heróis — Bárbaro)",
+    "source_page": 56,
+    "summary": "Amplia o dano e o crítico das armas naturais em fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fúria Bestial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fúria Elemental (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Escolhe um elemento para modificar os efeitos da fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fúria Elemental",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 11,
+      "powers": [
+        "Totem Espiritual"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Impiedoso (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Melhora ataques e habilidades contra inimigos vulneráveis.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Impiedoso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Invocar os Ancestrais (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Convoca ancestrais como capangas mediante mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Invocar os Ancestrais",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 11,
+      "powers": [
+        "Totem Espiritual"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Manifestar Totem (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Permite manifestar um parceiro conforme o totem escolhido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Manifestar Totem",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 7,
+      "powers": [
+        "Totem Espiritual"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Recuperação Gutural (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Usar brados em fúria concede pontos de vida temporários.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Recuperação Gutural",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "powers": [
+        "Alma de Bronze"
+      ],
+      "configuration": "Alma de Bronze, um poder de brado"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Regeneração Sobrenatural (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Regenera vida durante a fúria quando a vida está baixa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Regeneração Sobrenatural",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 5,
+      "attribute": "constitution",
+      "minimum": 5,
+      "powers": [
+        "Vigor Primal"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Revide (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Permite retaliar ataques corpo a corpo sofridos em fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Revide",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 11,
+      "powers": [
+        "Frenesi"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Rigidez Selvagem (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Aplica a proteção da fúria à Defesa, Fortitude e redução de dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Rigidez Selvagem",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sede Sanguinária (Heróis — Bárbaro)",
+    "source_page": 57,
+    "summary": "Recupera vida e mana ao obter um crítico ou derrubar um inimigo em fúria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sede Sanguinária",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bárbaro",
+      "min_level": 5,
+      "powers": [
+        "Sangue dos Inimigos"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Acorde Místico (Heróis — Bardo)",
+    "source_page": 57,
+    "summary": "Usa Atuação contra a Vontade de uma criatura para causar um efeito musical.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Acorde Místico",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Acorde Poderoso (Heróis — Bardo)",
+    "source_page": 57,
+    "summary": "Aumenta o alcance e o dano de Acorde Místico e acrescenta um efeito.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Acorde Poderoso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "powers": [
+        "Acorde Místico"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Adereço Musical (Heróis — Bardo)",
+    "source_page": 57,
+    "summary": "Permite acoplar um item esotérico a um instrumento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Adereço Musical",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Apresentação Impactante (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Estende os efeitos da Inspiração aos inimigos próximos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Apresentação Impactante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Balada do Atirador (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Permite usar Esgrima Mágica com certas armas de disparo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Balada do Atirador",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "powers": [
+        "Esgrima Mágica"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Celebridade Artoniana (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Usa a fama e Atuação para influenciar criaturas na cena.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Celebridade Artoniana",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 17,
+      "powers": [
+        "Estrelato"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Dança Acrobática (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Substitui testes de Acrobacia por Atuação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Dança Acrobática",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Espada Encantada (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Acrescenta condições ao dano de Golpe Elemental.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Espada Encantada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "powers": [
+        "Golpe Elemental"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "História de Acampamento (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Entretece um grupo com histórias e canções durante uma hora.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "História de Acampamento",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inspiração Espirituosa (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "A primeira Inspiração do combate concede mana temporária ao grupo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inspiração Espirituosa",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 11
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inspiração Resoluta (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Aplica o bônus de Inspiração também à Defesa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inspiração Resoluta",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inspiração Revigorante (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Concede vida temporária ao grupo inspirado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inspiração Revigorante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Magia Performática (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Usa Atuação para elevar a dificuldade de resistir à magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Magia Performática",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "attribute": "charisma",
+      "minimum": 1,
+      "trained_all": [
+        "Atuação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mago Vermelho (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Melhora ataques e dano com armas leves ou ágeis.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mago Vermelho",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "trained_all": [
+        "Misticismo"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Música: Marcha Vitoriosa (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Usa uma apresentação para obter o efeito da marcha sobre o grupo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Música: Marcha Vitoriosa",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 5,
+      "powers": [
+        "Inspiração Marcial"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Música: Réquiem Sombrio (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Ergue um cadáver como morto-vivo sob seu comando.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Música: Réquiem Sombrio",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "configuration": "necromancia como uma de suas escolas de magia"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Música: Sonata da Distração (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Usa Atuação contra a Vontade de criaturas para distraí-las.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Música: Sonata da Distração",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Portas da Fama (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Aumenta a competência para entrar em locais proibidos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Portas da Fama",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "powers": [
+        "Estrelato"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ressoar (Heróis — Bardo)",
+    "source_page": 58,
+    "summary": "Permite compartilhar com um aliado o efeito básico de uma magia pessoal.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ressoar",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Triunfo do Amor (Heróis — Bardo)",
+    "source_page": 59,
+    "summary": "Um vínculo romântico com um personagem do narrador amplia a mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Triunfo do Amor",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bardo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ardil Afiado (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Aplica Audácia a testes de manobra.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ardil Afiado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "attribute": "charisma",
+      "minimum": 1,
+      "trained_all": [
+        "Enganação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bloqueio Desconcertante (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Permite reagir a ataques corpo a corpo que errem ou sejam aparados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bloqueio Desconcertante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "powers": [
+        "Esgrimista"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bom de Trago (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Permite consumir rapidamente bebida, preparado ou poção empunhada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bom de Trago",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Charme Cafajeste (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Ensina a conjurar Enfeitiçar com Carisma.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Charme Cafajeste",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 3,
+      "trained_all": [
+        "Enganação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Cobrir de Pólvora (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Permite cobrir um alvo próximo com pólvora usando uma bala.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Cobrir de Pólvora",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Cortejo de Espadas (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Facilita atravessar o espaço de um inimigo com Acrobacia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Cortejo de Espadas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "trained_all": [
+        "Acrobacia"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Dançar nas Cordas (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Melhora os bônus de Ataque Acrobático ao atravessar um inimigo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Dançar nas Cordas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "powers": [
+        "Ataque Acrobático"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Entrada Triunfal (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Concede vida temporária ao agir primeiro no combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Entrada Triunfal",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Esgrima Sambur (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Permite atacar com duas armas corpo a corpo leves ou ágeis.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Esgrima Sambur",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "powers": [
+        "Esgrimista"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Estampido Ensurdecedor (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Um disparo pode abalar e ensurdecer criaturas próximas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Estampido Ensurdecedor",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "powers": [
+        "Grudar o Cano"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Estocada no Flanco (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Permite atacar ao passar com sucesso pelo espaço de um inimigo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Estocada no Flanco",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "powers": [
+        "Cortejo de Espadas"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Gole da Coragem (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Gasta mana para humilhar uma criatura próxima.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Gole da Coragem",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe Humilhante (Heróis — Bucaneiro)",
+    "source_page": 59,
+    "summary": "Aumenta a perda de vida por sangramento causado pelo bucaneiro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe Humilhante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Onda de Sangue (Heróis — Bucaneiro)",
+    "source_page": 60,
+    "summary": "Aumenta progressivamente a perda de vida por sangramento que você causa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Onda de Sangue",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Passo das Ondas (Heróis — Bucaneiro)",
+    "source_page": 60,
+    "summary": "Permite deslocar-se após acertar um ataque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Passo das Ondas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "powers": [
+        "Pernas do Mar"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pirouette (Heróis — Bucaneiro)",
+    "source_page": 60,
+    "summary": "Gasta uma ação de movimento para aumentar a Defesa durante En Garde.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pirouette",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "powers": [
+        "En Garde"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Remise (Heróis — Bucaneiro)",
+    "source_page": 60,
+    "summary": "Permite atacar novamente durante En Garde mediante gasto de mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Remise",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 7,
+      "powers": [
+        "En Garde"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Introdução Calorosa (Heróis — Bucaneiro)",
+    "source_page": 60,
+    "summary": "Permite apresentar-se ao começar um combate para obter seu efeito social.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Introdução Calorosa",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Lobo do Mar (Heróis — Bucaneiro)",
+    "source_page": 60,
+    "summary": "Amplia o conhecimento de viagens e lugares do aventureiro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Lobo do Mar",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Lorotas da Terra e do Mar (Heróis — Bucaneiro)",
+    "source_page": 60,
+    "summary": "Usa uma história falsa sobre o passado para enganar alguém.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Lorotas da Terra e do Mar",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro",
+      "min_level": 11,
+      "trained_all": [
+        "Enganação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sucesso Atrai Sucesso (Heróis — Bucaneiro)",
+    "source_page": 61,
+    "summary": "Gasta mana para invocar uma onda de boa sorte.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sucesso Atrai Sucesso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Bucaneiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadilha Alquímica (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Acrescenta o efeito de um preparado alquímico a uma armadilha.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadilha Alquímica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Avanço do Predador (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Permite acompanhar a retirada voluntária de uma presa marcada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Avanço do Predador",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 11,
+      "powers": [
+        "Ímpeto"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Batedor Marcial (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Substitui Guerra por Sobrevivência em testes apropriados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Batedor Marcial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Curandeiro dos Ermos (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Acelera e melhora a cura obtida com Ervas Curativas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Curandeiro dos Ermos",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "powers": [
+        "Ervas Curativas"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Elo com a Natureza Maior (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Acrescenta duas magias escolhidas de uma lista ligada à natureza.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Elo com a Natureza Maior",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "powers": [
+        "Elo com a Natureza"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Explorador Viajado (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Acrescenta dois terrenos à habilidade Explorador.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Explorador Viajado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Flecheiro (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Permite fabricar munição com Sobrevivência e acrescentar uma melhoria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Flecheiro",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 3
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe do Predador (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Faz uma presa analisada pela Marca da Presa sangrar ao sofrer dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe do Predador",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Herói do Povo (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Concede bônus à Defesa e às resistências.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Herói do Povo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Identificar Presas (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Identifica criaturas com uma ação de movimento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Identificar Presas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Lâminas Guardiãs (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Duas armas corpo a corpo reforçam a defesa contra inimigos próximos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Lâminas Guardiãs",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 5,
+      "powers": [
+        "Ambidestria"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Lanceiro (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Melhora ataques e dano com lanças permitidas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Lanceiro",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Pega! (Heróis — Caçador)",
+    "source_page": 61,
+    "summary": "Permite agarrar à distância usando Adestramento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Pega!",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "powers": [
+        "Companheiro Animal"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Primeiro Sangue (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Reforça ataques e dados de dano na primeira rodada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Primeiro Sangue",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "powers": [
+        "Emboscar"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sequência Dilaceradora (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Dois ataques de Ambidestria acertados permitem aumentar o dano do segundo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sequência Dilaceradora",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 11,
+      "powers": [
+        "Ambidestria"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sequência do Predador (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Ataques de Ambidestria com danos diferentes podem gerar uma manobra.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sequência do Predador",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 8,
+      "powers": [
+        "Ambidestria"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sombra dos Ermos (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Gasta mana para manter camuflagem leve.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sombra dos Ermos",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "powers": [
+        "Camuflagem"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Tiro de Abate (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Mirar melhora ataques e críticos contra a presa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Tiro de Abate",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "attribute": "wisdom",
+      "minimum": 1,
+      "powers": [
+        "Espreitar"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Tiro Trespassante (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Um disparo que derruba o alvo pode gerar outro ataque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Tiro Trespassante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "powers": [
+        "Arqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Tempestade de Lâminas (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Acrescenta um ataque com a arma secundária a Chuva de Lâminas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Tempestade de Lâminas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 17,
+      "powers": [
+        "Chuva de Lâminas"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Tocaia Habilidosa (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Aumenta a dificuldade de resistir às habilidades contra a presa marcada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Tocaia Habilidosa",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Último Sangue (Heróis — Caçador)",
+    "source_page": 62,
+    "summary": "Causa dano adicional contra criaturas sangrando.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Último Sangue",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Caçador",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armas da Cavalaria (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Melhora ataques e dano com armas e escudos da cavalaria.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armas da Cavalaria",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Cavaleiro das Paixões (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Concede bônus aos testes para usar Paixões.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Cavaleiro das Paixões",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "configuration": "um poder de Paixão"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Cavaleiro Bandido (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Troca a honra por vantagens de combate próprias do cavaleiro bandido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Cavaleiro Bandido",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "configuration": "Código de Honra, Duelo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Cavaleiro Sagrado (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Permite escolher um poder de paladino cujos requisitos sejam atendidos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Cavaleiro Sagrado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "trained_all": [
+        "Religião"
+      ],
+      "configuration": "treinado em Religião, devoto de uma divindade que aceite paladinos"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Duelista Escudado (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Concede redução de dano ao usar escudo durante um duelo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Duelista Escudado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Duelo Irrecusável (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Prejudica ataques do oponente em seus aliados durante o duelo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Duelo Irrecusável",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Grão-Mestre (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Amplia o domínio do cavaleiro sobre seus feitos lendários.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Grão-Mestre",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Honra Compartilhada (Heróis — Cavaleiro)",
+    "source_page": 62,
+    "summary": "Estende Armadura da Honra aos aliados próximos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Honra Compartilhada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "configuration": "Armadura da Honra"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inércia do Aço (Heróis — Cavaleiro)",
+    "source_page": 63,
+    "summary": "Permite espalhar parte do dano de uma arma de duas mãos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inércia do Aço",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Investida Convicta (Heróis — Cavaleiro)",
+    "source_page": 63,
+    "summary": "Soma Carisma aos ataques e ao dano de uma investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Investida Convicta",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Investida Defensiva (Heróis — Cavaleiro)",
+    "source_page": 63,
+    "summary": "Remove a penalidade defensiva e certas reações durante investidas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Investida Defensiva",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre das Posturas (Heróis — Cavaleiro)",
+    "source_page": 63,
+    "summary": "Reduz o custo das posturas e permite manter duas simultaneamente.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre das Posturas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro",
+      "min_level": 11,
+      "configuration": "dois poderes de postura, 11º nível de cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Paixão: Amor (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Escolhe alguém ou algo a quem dedicar a paixão do cavaleiro.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Paixão: Amor",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Paixão: Honra (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Usa a honra como fonte de benefícios próprios da paixão.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Paixão: Honra",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Paixão: Hospitalidade (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Concede benefícios ligados à proteção e acolhimento de outros.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Paixão: Hospitalidade",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Paixão: Lealdade (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Escolhe a quem dedicar a própria lealdade.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Paixão: Lealdade",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Armamento Pesado (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Adota uma postura ofensiva que exige arma de duas mãos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Armamento Pesado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Quebra-magia (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Concede resistência a magia enquanto a postura estiver ativa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Quebra-magia",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Postura de Combate: Sequência Blindada (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Adota uma postura defensiva que exige armadura pesada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Postura de Combate: Sequência Blindada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Presença de Muralha (Heróis — Cavaleiro)",
+    "source_page": 64,
+    "summary": "Gasta mana para gerar uma aura defensiva sustentada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Presença de Muralha",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Cavaleiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Acólito Escudeiro (Heróis — Clérigo)",
+    "source_page": 64,
+    "summary": "Concede um acólito escudeiro como parceiro adicional.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Acólito Escudeiro",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "powers": [
+        "Autoridade Eclesiástica"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arma Divina (Heróis — Clérigo)",
+    "source_page": 64,
+    "summary": "Acrescenta um encanto à arma afetada por Abençoar Arma.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arma Divina",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 7,
+      "powers": [
+        "Abençoar Arma"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bênção de Batalha (Heróis — Clérigo)",
+    "source_page": 64,
+    "summary": "Permite que Bênção também afete o próprio conjurador.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bênção de Batalha",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "configuration": "Bênção"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Canalizar Abençoado (Heróis — Clérigo)",
+    "source_page": 64,
+    "summary": "Gasta mana para aprimorar a canalização de energia positiva.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Canalizar Abençoado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 11,
+      "configuration": "Canalizar Energia Positiva, 11° nível de clérigo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Canalizar Concentrado (Heróis — Clérigo)",
+    "source_page": 64,
+    "summary": "Permite concentrar a canalização em uma única criatura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Canalizar Concentrado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 11,
+      "configuration": "Canalizar Energia, 11° nível de clérigo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Canalizar Profanado (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Gasta mana para aprimorar a canalização de energia negativa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Canalizar Profanado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 11,
+      "configuration": "Canalizar Energia Negativa, 11° nível de clérigo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Canalizar Poderoso (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Aumenta os dados de Canalizar Energia para d10.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Canalizar Poderoso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 9,
+      "powers": [
+        "Canalizar Amplo"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Conversão de Fé (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Usa uma pregação para converter um lacaio inteligente.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Conversão de Fé",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "powers": [
+        "Autoridade Eclesiástica"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Dizimar Infiéis (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Canaliza punição através de uma arma abençoada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Dizimar Infiéis",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 5,
+      "powers": [
+        "Abençoar Arma"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Égide da Fé (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Escudo da Fé também concede vida temporária.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Égide da Fé",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "configuration": "Escudo da Fé"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Força da Devoção (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Aumenta a dificuldade das magias conforme os poderes concedidos possuídos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Força da Devoção",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 6
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Liturgia Marcial (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Executa uma liturgia rápida durante o combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Liturgia Marcial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Compartilhar Milagre (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Escolhe um poder concedido para compartilhar por meio da missa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Compartilhar Milagre",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Imposição da Vontade (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Aumenta a dificuldade de resistir às habilidades dos participantes da missa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Imposição da Vontade",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Missa: Mente Abençoada (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Concede bônus às perícias de Sabedoria dos participantes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Missa: Mente Abençoada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Presente dos Deuses (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Recebe uma arma mágica com melhorias e encanto escolhidos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Presente dos Deuses",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 9
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Punição Divina (Heróis — Clérigo)",
+    "source_page": 65,
+    "summary": "Permite atacar ao conjurar certas magias divinas sobre si.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Punição Divina",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "powers": [
+        "Prece de Combate"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Representante Divino (Heróis — Clérigo)",
+    "source_page": 66,
+    "summary": "Reforça a autoridade divina do clérigo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Representante Divino",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Solo Profanado (Heróis — Clérigo)",
+    "source_page": 66,
+    "summary": "Magias de trevas em área profanada podem impedir cura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Solo Profanado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "configuration": "Profanar"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Solo Sagrado (Heróis — Clérigo)",
+    "source_page": 66,
+    "summary": "Magias de luz em área consagrada concedem redução de dano a aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Solo Sagrado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Clérigo",
+      "configuration": "Consagrar"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arma Tradicional (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Combina ataques de foice com uma magia elemental mediante mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arma Tradicional",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 5,
+      "configuration": "druida de Arton, 5º nível de druida"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Auspício do Crepúsculo (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Recobre uma arma de sombras para obter o efeito do auspício.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Auspício do Crepúsculo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "configuration": "druida de Tenebra"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Auspício da Madrugada (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Enfraquece perícias e habilidades de criaturas próximas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Auspício da Madrugada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "configuration": "druida de Tenebra"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Auspício da Meia-Noite (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Eleva temporariamente a dificuldade de resistir às habilidades de druida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Auspício da Meia-Noite",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "configuration": "druida de Tenebra"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Banquete Selvagem (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Permite recuperar recursos ao devorar carne em forma selvagem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Banquete Selvagem",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Selvagem"
+      ],
+      "configuration": "druida de Megalokk, Forma Selvagem"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ciclo da Vida (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Decompõe um cadáver para produzir o efeito do ciclo natural.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ciclo da Vida",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Companheiro Aberrante (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Altera um companheiro animal para uma forma aberrante.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Companheiro Aberrante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 6,
+      "powers": [
+        "Companheiro Animal"
+      ],
+      "configuration": "druida de Aharadak, Companheiro Animal, 6º nível de druida"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Companheiro Elemental (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Transforma um companheiro animal em companheiro elemental.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Companheiro Elemental",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Companheiro Animal"
+      ],
+      "configuration": "druida de Arton, Companheiro Animal"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Erupção Elemental (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Produz uma erupção ao assumir forma elemental.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Erupção Elemental",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Elemental"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Força da Natureza (Heróis — Druida)",
+    "source_page": 66,
+    "summary": "Reveste a forma selvagem de terra e raízes como um elemental.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Força da Natureza",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 17,
+      "powers": [
+        "Forma Selvagem Superior"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Aberrante (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Acrescenta a forma aberrante às transformações selvagens.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Aberrante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Selvagem"
+      ],
+      "configuration": "druida de Aharadak, Forma Selvagem"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma de Cardume (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Permite transformar-se em um cardume.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma de Cardume",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Selvagem"
+      ],
+      "configuration": "druida de Oceano, Forma Selvagem"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Elemental (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Permite assumir uma forma elemental.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Elemental",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Selvagem"
+      ],
+      "configuration": "druida de Arton, Forma Selvagem"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Esquelética (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Permite assumir uma forma de esqueleto.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Esquelética",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Selvagem"
+      ],
+      "configuration": "druida de Tenebra, Forma Selvagem"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forma Vegetal (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Permite assumir uma forma vegetal.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forma Vegetal",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Selvagem"
+      ],
+      "configuration": "druida de Allihanna, Forma Selvagem"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Instinto Venenoso (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Usa Sabedoria como atributo de venenos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Instinto Venenoso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Coração da Selva"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Metamorfose Instantânea (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Permite transformar-se como ação livre mediante mana extra.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Metamorfose Instantânea",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 11,
+      "powers": [
+        "Forma Selvagem"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Oráculo da Natureza (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Consulta as energias naturais para obter uma orientação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Oráculo da Natureza",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "min_level": 11,
+      "powers": [
+        "Xamã Místico"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Orador dos Elementos (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Aprende uma magia de dano de um elemento permitido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Orador dos Elementos",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Proteção Fúngica (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Reveste o corpo de esporos mediante mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Proteção Fúngica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Coração da Selva"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Transformação Repugnante (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Acrescenta uma forma selvagem repugnante.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Transformação Repugnante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida",
+      "powers": [
+        "Forma Aberrante"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Xamã Místico (Heróis — Druida)",
+    "source_page": 67,
+    "summary": "Concede mana adicional, uma escola de magia e maior dificuldade de resistência.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Xamã Místico",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Druida"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Análise Tática (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Usa Guerra para analisar humanoides e recebe bônus nessa perícia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Análise Tática",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "trained_all": [
+        "Guerra"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arremesso de Investida (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Acrescenta um ataque de arremesso à investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arremesso de Investida",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bloqueio Brutal (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Tenta reduzir o dano de um ataque recebido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bloqueio Brutal",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "attribute": "strength",
+      "minimum": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Corte Ágil (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Permite deslocar-se ao atacar com arma leve ou ágil.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Corte Ágil",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Criar Oportunidade (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Explora a marcação de Xadrez de Batalha para fortalecer um ataque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Criar Oportunidade",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "powers": [
+        "Xadrez de Batalha"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Defesa Estratégica (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Acrescenta Inteligência à Defesa até o limite do nível.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Defesa Estratégica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "attribute": "intelligence",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Determinação Inabalável (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Fortalece resistências e reduz o custo de Durão quando ferido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Determinação Inabalável",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 11
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Estrategista Inspirador (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Usa Guerra para orientar aliados no início do combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Estrategista Inspirador",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "trained_all": [
+        "Guerra"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Executor (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Causa dano extra contra inimigos com pouca vida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Executor",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fender Defesas (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Reduz a Defesa do alvo ao acertar com Ataque Especial.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fender Defesas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Inércia do Aço (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Espalha parte do dano de uma arma de duas mãos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Inércia do Aço",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Investida Ricochete (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Permite atacar outro alvo após acertar uma investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Investida Ricochete",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 5,
+      "powers": [
+        "Bater e Correr"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Manobra Dupla (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Acrescenta uma manobra diferente à manobra com arma versátil.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Manobra Dupla",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mente Disciplinada (Heróis — Guerreiro)",
+    "source_page": 68,
+    "summary": "Amplia o benefício de certos bônus numéricos recebidos de aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mente Disciplinada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 6
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Operações Combinadas (Heróis — Guerreiro)",
+    "source_page": 69,
+    "summary": "Amplia as ordens dadas aos aliados mediante mana adicional.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Operações Combinadas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 14,
+      "powers": [
+        "Ordens de Engajamento"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ordens de Engajamento (Heróis — Guerreiro)",
+    "source_page": 69,
+    "summary": "Permite que um aliado ataque o alvo marcado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ordens de Engajamento",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 11,
+      "powers": [
+        "Criar Oportunidade"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Recuperar Fôlego (Heróis — Guerreiro)",
+    "source_page": 69,
+    "summary": "Recupera mana uma vez por cena quando ela acaba.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Recuperar Fôlego",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Resiliência Marcial (Heróis — Guerreiro)",
+    "source_page": 69,
+    "summary": "Acumula redução de dano ao sofrer dano letal.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Resiliência Marcial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 4
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Soldado de Infantaria (Heróis — Guerreiro)",
+    "source_page": 69,
+    "summary": "Aumenta deslocamento e capacidade de carga.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Soldado de Infantaria",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Velho de Guerra (Heróis — Guerreiro)",
+    "source_page": 69,
+    "summary": "Reforça a resistência do veterano contra efeitos mentais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Velho de Guerra",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Xadrez de Batalha (Heróis — Guerreiro)",
+    "source_page": 69,
+    "summary": "Permite analisar um oponente e marcar posições no combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Xadrez de Batalha",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Guerreiro",
+      "trained_all": [
+        "Guerra"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Alquimista Exímio (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Melhora a dificuldade e os efeitos dos preparados e poções usados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Alquimista Exímio",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Alterar Programação (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Permite reprogramar um construto sem inteligência.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Alterar Programação",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "trained_all": [
+        "Ofício (artesão)"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aparato Personalizado (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Evita o primeiro aumento de dificuldade causado por um aparato.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aparato Personalizado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadura Avançada (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Usa as melhorias da armadura para facilitar a ativação de engenhocas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadura Avançada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 7,
+      "powers": [
+        "Armadura Mecanizada"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Armadura Mecanizada (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Acopla uma engenhoca à própria armadura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Armadura Mecanizada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Artesão Criativo (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Substitui outros ofícios por Ofício de artesão.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Artesão Criativo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "trained_all": [
+        "Ofício (artesão)"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Autômato Alquímico (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Permite ao autômato carregar itens alquímicos e poções.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Autômato Alquímico",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Autômato"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Autômato Engenhocado (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Instala uma engenhoca no autômato.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Autômato Engenhocado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Autômato Prototipado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Catalisador Experimental (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Aplica catalisadores ao ativar uma engenhoca.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Catalisador Experimental",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 5,
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Estilista (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Melhora os bônus de vestuário fabricado pelo próprio inventor.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Estilista",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "attribute": "charisma",
+      "minimum": 1,
+      "trained_all": [
+        "Ofício (alfaiate)"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Explicação Científica (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Usa Inteligência e mana para obter resistência a magia.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Explicação Científica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Explorar Fraqueza (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Ignora parte da redução de dano de um alvo analisado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Explorar Fraqueza",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "configuration": "Encontrar Fraqueza"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Farmácia Mágica (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Aplica Farmacêutico a poções de cura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Farmácia Mágica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Alquimista Iniciado",
+        "Farmacêutico"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Forçar a Calibragem (Heróis — Inventor)",
+    "source_page": 70,
+    "summary": "Dificulta a própria ativação para fortalecer a engenhoca.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Forçar a Calibragem",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Engenhoqueiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Galvanização (Heróis — Inventor)",
+    "source_page": 71,
+    "summary": "Acrescenta material especial a um item adequado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Galvanização",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "trained_all": [
+        "Ofício (artesão)"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Gênio Inovador (Heróis — Inventor)",
+    "source_page": 71,
+    "summary": "Amplia as possibilidades de inovação do inventor.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Gênio Inovador",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Golpe de Gênio (Heróis — Inventor)",
+    "source_page": 71,
+    "summary": "Permite usar Engenhosidade duas vezes ou fabricar um item especial.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Golpe de Gênio",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 11
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Infusão Distante (Heróis — Inventor)",
+    "source_page": 71,
+    "summary": "Usa mana para aplicar uma poção ou preparado a um alvo distante.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Infusão Distante",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "powers": [
+        "Alquimista Iniciado"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Oficina Esotérica (Heróis — Inventor)",
+    "source_page": 71,
+    "summary": "Aplica Oficina de Campo a itens esotéricos, poções e pergaminhos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Oficina Esotérica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "trained_all": [
+        "Misticismo"
+      ],
+      "powers": [
+        "Oficina de Campo"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Saraivada Alquímica (Heróis — Inventor)",
+    "source_page": 71,
+    "summary": "Gasta uma dose extra e mana para aumentar o dano alquímico.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Saraivada Alquímica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Inventor",
+      "min_level": 7,
+      "powers": [
+        "Granadeiro"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ameaça Brutal (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Intimida com mais eficácia uma criatura ferida recentemente.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ameaça Brutal",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Assassino em Série (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Permite usar Ataque Furtivo duas vezes na rodada mediante mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Assassino em Série",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 11
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ataque Furtivo Letal (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Acrescenta dano quando dados do Ataque Furtivo rolam valores altos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ataque Furtivo Letal",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bombardeiro Furtivo (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Aplica Ataque Furtivo a preparados alquímicos ofensivos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bombardeiro Furtivo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Ofício (alquimista)"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Chefe de Gangue (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Melhora as capacidades de combate dos capangas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Chefe de Gangue",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Conhecimento Anatômico (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Aumenta os dados de Ataque Furtivo contra humanoides.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Conhecimento Anatômico",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Cura"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Enganar os Olhos (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Dificulta que inimigos percebam o ladino ao atravessar seu espaço.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Enganar os Olhos",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Finta Acrobática (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Soma Destreza aos testes de Enganação para fintar.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Finta Acrobática",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Acrobacia",
+        "Enganação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Improvisação Arcana (Heróis — Ladino)",
+    "source_page": 71,
+    "summary": "Melhora a conjuração de magias arcanas desconhecidas por pergaminho.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Improvisação Arcana",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Misticismo"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Investida Rasteira (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Derruba e deixa desprevenido um alvo atingido após investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Investida Rasteira",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre Assassino (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Aprimora Assassinar com gasto adicional de mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre Assassino",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 11,
+      "trained_all": [
+        "Cura",
+        "Percepção"
+      ],
+      "powers": [
+        "Assassinar",
+        "Ataque Furtivo Letal"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre Envenenador (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Aumenta os efeitos de venenos aplicados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre Envenenador",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 11,
+      "trained_all": [
+        "Cura"
+      ],
+      "powers": [
+        "Veneno Persistente"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Papo Furado (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Combina Diplomacia e Enganação para influenciar uma criatura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Papo Furado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Diplomacia",
+        "Enganação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Precisão Furtiva (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Amplia o alcance do Ataque Furtivo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Precisão Furtiva",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Pontaria"
+      ],
+      "configuration": "treinado em Pontaria, Ataque Furtivo"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Rei do Crime (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Atrai seguidores do submundo para servir ao ladino.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Rei do Crime",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "min_level": 17,
+      "powers": [
+        "Chefe de Gangue",
+        "Contatos no Submundo",
+        "Mente Criminosa"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sabotagem Corrosiva (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Usa ácido para melhorar a abertura de fechaduras ou sabotagem.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sabotagem Corrosiva",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Senhor do Submundo (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "A presença do ladino inspira temor e respeito.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Senhor do Submundo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Truque de Palco (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Aprende três magias arcanas simples com o aprimoramento truque.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Truque de Palco",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Atuação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Truque do Chapéu (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Permite retirar e arremessar um item vestido por outra criatura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Truque do Chapéu",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Enganação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Vestido para a Ocasião (Heróis — Ladino)",
+    "source_page": 72,
+    "summary": "Transforma vestuário para adaptar a aparência à ocasião.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Vestido para a Ocasião",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Ladino",
+      "trained_all": [
+        "Enganação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aquecimento (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Prepara os músculos no início do combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aquecimento",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Caminhar pelas Paredes (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Amplia saltos e permite deslocar-se por paredes e tetos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Caminhar pelas Paredes",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "trained_all": [
+        "Atletismo"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Caminho Suave (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Usa mana e Sabedoria para fortalecer manobras desarmadas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Caminho Suave",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "attribute": "wisdom",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Combinação: Boca do Estômago (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Acrescenta um golpe debilitante à combinação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Combinação: Boca do Estômago",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Combinação: Chute Circular (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Acrescenta um chute giratório à combinação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Combinação: Chute Circular",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "configuration": "outro poder de Combinação"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Combinação: Chute no Joelho (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Acrescenta um chute baixo à combinação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Combinação: Chute no Joelho",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Combinação: Esquiva Técnica (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Usa Reflexos para esquivar de um ataque corpo a corpo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Combinação: Esquiva Técnica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "configuration": "um poder de Combinação"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Combinação: Quebra-guarda (Heróis — Lutador)",
+    "source_page": 73,
+    "summary": "Permite superar defesas com um golpe da combinação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Combinação: Quebra-guarda",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Combinação: Um-Dois (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Alterna ataques de lados diferentes na combinação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Combinação: Um-Dois",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "powers": [
+        "Jogo de Pernas"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Combinação: Técnica de Sacrifício (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Acrescenta um movimento de projeção à combinação.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Combinação: Técnica de Sacrifício",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Corpo Fechado (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Soma Constituição a um teste de resistência mediante mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Corpo Fechado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Dança Marcial (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Usa uma dança para melhorar Defesa e perícias.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Dança Marcial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "trained_all": [
+        "Acrobacia",
+        "Atuação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Gingado Elusivo (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Aprimora a defesa durante Dança Marcial.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Gingado Elusivo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 7,
+      "powers": [
+        "Dança Marcial"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Invencível (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Reforça os benefícios de um campeão de combates.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Invencível",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "min_level": 17,
+      "powers": [
+        "Nome na Arena"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Jogo de Pernas (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Permite dar um passo ao atacar corpo a corpo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Jogo de Pernas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "attribute": "dexterity",
+      "minimum": 1
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Mestre das Combinações (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Acelera o acúmulo de combinações diferentes.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Mestre das Combinações",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Rilhar os Dentes (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Gasta mana para reduzir dano corpo a corpo recebido.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Rilhar os Dentes",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Rolamento Escapatório (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Permite repetir um teste contra certas condições de movimento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Rolamento Escapatório",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador",
+      "trained_all": [
+        "Acrobacia"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ruas Furiosas (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Ganha vida temporária ao quebrar um objeto empunhado pelo inimigo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ruas Furiosas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sequência Defensiva (Heróis — Lutador)",
+    "source_page": 74,
+    "summary": "Acumula Defesa contra uma criatura ao acertá-la desarmado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sequência Defensiva",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Lutador"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Agente de Elite (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Recebe um parceiro veterano como agente especial.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Agente de Elite",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 11,
+      "powers": [
+        "Título"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Comandante de Campo (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Fortalece o dano e a Defesa dos capangas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Comandante de Campo",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Comitiva (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Permite manter um parceiro adicional.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Comitiva",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Discurso de Batalha (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Usa Diplomacia ou Intimidação para discursar em combate.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Discurso de Batalha",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fofocas da Corte (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Gasta tempo em um local social para descobrir rumores.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fofocas da Corte",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "trained_all": [
+        "Intuição",
+        "Investigação"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Guarda Pessoal (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Recebe um pelotão como guarda pessoal.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Guarda Pessoal",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Hedonismo Aristocrático (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Gasta dinheiro e tempo em luxo para obter benefícios.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Hedonismo Aristocrático",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Instigar Violência (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Permite que aliados aproveitem acertos críticos para agir.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Instigar Violência",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 11,
+      "trained_all": [
+        "Guerra"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Insuflar Investida (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Incentiva aliados durante uma investida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Insuflar Investida",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "powers": [
+        "Estrategista"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Legado Mágico (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Recebe um item mágico menor à escolha.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Legado Mágico",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 11
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Líder Enérgico (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Acrescenta Carisma à Iniciativa.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Líder Enérgico",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "trained_all": [
+        "Iniciativa"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Líder Impiedoso (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Recupera mana quando um aliado sob ordens obtém um crítico ou derruba alguém.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Líder Impiedoso",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Linhagem Distinta (Heróis — Nobre)",
+    "source_page": 75,
+    "summary": "Amplia os benefícios ligados à linhagem ilustre.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Linhagem Distinta",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 17
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ordens Agressivas (Heróis — Nobre)",
+    "source_page": 76,
+    "summary": "Acrescenta dano às ordens dadas aos aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ordens Agressivas",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Ordens Encorajadoras (Heróis — Nobre)",
+    "source_page": 76,
+    "summary": "Concede vida temporária aos aliados ao dar ordens.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Ordens Encorajadoras",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Palavras de Efeito (Heróis — Nobre)",
+    "source_page": 76,
+    "summary": "Fortalece Palavras Afiadas com Carisma e execução mais rápida.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Palavras de Efeito",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Palavras Ressonantes (Heróis — Nobre)",
+    "source_page": 76,
+    "summary": "Acrescenta efeitos a bons resultados de Palavras Afiadas.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Palavras Ressonantes",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Protocolo Impecável (Heróis — Nobre)",
+    "source_page": 76,
+    "summary": "Usa Nobreza para estabelecer o protocolo em ambientes sociais.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Protocolo Impecável",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "trained_all": [
+        "Nobreza"
+      ],
+      "powers": [
+        "Jogo da Corte"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Senescal (Heróis — Nobre)",
+    "source_page": 76,
+    "summary": "Melhora ações de bases, domínios e negócios.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Senescal",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Voz Límpida (Heróis — Nobre)",
+    "source_page": 76,
+    "summary": "Reduz o custo de habilidades de nobre que afetam aliados.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Voz Límpida",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Nobre"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arma Juramentada (Heróis — Paladino)",
+    "source_page": 76,
+    "summary": "Fortalece a arma preferida da divindade.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arma Juramentada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "configuration": "devoto de uma divindade"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Arma Sacramentada (Heróis — Paladino)",
+    "source_page": 76,
+    "summary": "Amplia a bênção divina aplicada à arma juramentada.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Arma Sacramentada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 11,
+      "powers": [
+        "Arma Juramentada"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Aura Vingadora (Heróis — Paladino)",
+    "source_page": 76,
+    "summary": "Acrescenta dano de luz aos ataques de quem está na aura.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Aura Vingadora",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 8
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Bloqueio Divino (Heróis — Paladino)",
+    "source_page": 76,
+    "summary": "Gasta mana para bloquear um ataque com o escudo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Bloqueio Divino",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "configuration": "proficiên - cia com escudos"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Convicção Heroica (Heróis — Paladino)",
+    "source_page": 76,
+    "summary": "Recupera vida ao cair a zero, mediante mana.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Convicção Heroica",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 11
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Expurgo Sagrado (Heróis — Paladino)",
+    "source_page": 76,
+    "summary": "Torna Golpe Divino mais eficiente contra abissais e mortos-vivos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Expurgo Sagrado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Escudo Fraterno (Heróis — Paladino)",
+    "source_page": 76,
+    "summary": "Estende Égide Sagrada a aliados mais distantes com um escudo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Escudo Fraterno",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "powers": [
+        "Égide Sagrada"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Escudo Sagrado (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Cria uma barreira sagrada a partir do escudo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Escudo Sagrado",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 7,
+      "powers": [
+        "Bloqueio Divino"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Fulgor Ardente (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Gasta mana adicional para ampliar Golpe Divino.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Fulgor Ardente",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "powers": [
+        "Fulgor Divino"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Hoste Celestial (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Convoca guerreiros espirituais para combater ao seu lado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Hoste Celestial",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 17,
+      "trained_all": [
+        "Religião"
+      ],
+      "powers": [
+        "Orar"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Investida Sagrada (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Permite uma investida montada com deslocamento de voo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Investida Sagrada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 10,
+      "powers": [
+        "Montaria Sagrada"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Desafio (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Marca um inimigo próximo por meio de um julgamento.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Desafio",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Proteção (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Concede vida temporária e Defesa a um aliado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Proteção",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Redenção (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Estabelece um vínculo espiritual com um aliado.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Redenção",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Julgamento Divino: Retribuição (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Marca um inimigo próximo para retribuição divina.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Julgamento Divino: Retribuição",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Luz Purificadora (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Converte Golpe Divino em luz e ignora parte da redução de dano.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Luz Purificadora",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Manto de Batalha (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Aprende a magia Vestimenta da Fé com aprimoramentos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Manto de Batalha",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "min_level": 5
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Paladino do Reino (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Escolhe um poder de cavaleiro cujos requisitos atenda.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Paladino do Reino",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "trained_all": [
+        "Nobreza"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Rajada Divina (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Estende o alcance de Golpe Divino com Luz Purificadora.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Rajada Divina",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino",
+      "powers": [
+        "Luz Purificadora"
+      ]
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sacrifício (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Sacrifica vida para acrescentar dano a um ataque corpo a corpo.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sacrifício",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Sentença Dobrada (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Usa mana extra para proferir dois julgamentos juntos.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Sentença Dobrada",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  },
+  {
+    "entry_type": "class_power",
+    "name": "Virtude Paladinesca: Paciência (Heróis — Paladino)",
+    "source_page": 77,
+    "summary": "Medita durante o combate para melhorar a Defesa e as perícias.",
+    "mechanics": {
+      "category": "class",
+      "base_name": "Virtude Paladinesca: Paciência",
+      "supplement": "Heróis de Arton"
+    },
+    "requirements": {
+      "class": "Paladino"
+    }
+  }
+]
