@@ -17,6 +17,7 @@ class TormentaResourceCalculator
         if (($class['casting'] ?? null) === 'mago') {
             $mana += max(0, $attributes['intelligence']);
         }
+        if (isset($class['casting_attribute'])) $mana += max(0, $attributes[$class['casting_attribute']]);
         foreach ($powers as $power) {
             $hp += ($power['hp_per_level'] ?? 0) * $level;
             $mana += ($power['mana_per_two_levels'] ?? 0) * intdiv($level, 2);

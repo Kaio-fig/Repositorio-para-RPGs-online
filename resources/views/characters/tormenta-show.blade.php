@@ -35,6 +35,24 @@
     @foreach (['Poderes' => $character->powers, 'Magias conhecidas' => $character->spells, 'Equipamento' => $character->items->map(fn ($item) => $item->entry)] as $label => $entries)
         <section class="panel"><h2>{{ $label }}</h2><p>{{ $entries->pluck('name')->join(' · ') ?: 'Nenhum' }}</p></section>
     @endforeach
+    @if ($character->items->contains(fn ($item) => $item->modifications->isNotEmpty()))
+        <section class="panel"><h2>Modificações</h2>
+            @foreach ($character->items as $item)
+                @if ($item->modifications->isNotEmpty())
+                    <p>{{ $item->entry->name }}</p>
+                    <ul>
+                        @foreach ($item->modifications as $mod)
+                            @php
+                                $choice = $details->choices['item_modification_choices'][$item->entry_id][$mod->id] ?? null;
+                                $display = isset($mod->requirements['choice_type']) ? ($referenceNames->get($choice) ?? 'Escolha indisponível') : $choice;
+                            @endphp
+                            <li>{{ $mod->name }}{{ $display ? ' · '.$display : '' }}</li>
+                        @endforeach
+                    </ul>
+                @endif
+            @endforeach
+        </section>
+    @endif
     @if ($details->casting_path === 'mago')
         <section class="panel"><h2>Magias memorizadas</h2><p>{{ $character->spells->whereIn('id', $details->choices['memorized_spell_ids'] ?? [])->pluck('name')->join(' · ') }}</p></section>
     @endif

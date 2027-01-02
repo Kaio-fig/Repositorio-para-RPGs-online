@@ -70,7 +70,7 @@
         const schoolCounts = document.createElement('p');
         schoolCounts.className = 'catalog-picker-school-counts';
         schoolCounts.setAttribute('aria-live', 'polite');
-        const traditionLabels = { arcane: 'Arcana', divine: 'Divina' };
+        const traditionLabels = { arcane: 'Arcana', divine: 'Divina', universal: 'Universal' };
         const spellData = row => {
             try {
                 const data = JSON.parse(row.dataset.mechanics || '{}');
@@ -95,6 +95,21 @@
             dialog.insertBefore(filters, status);
             dialog.insertBefore(schoolCounts, results);
         }
+        let itemType;
+        if (host.hasAttribute('data-catalog-items')) {
+            const labels = { weapon: 'Armas', ammunition: 'Munição', armor_light: 'Armadura leve', armor_heavy: 'Armadura pesada',
+                shield: 'Escudos', esoteric: 'Esotéricos', tool: 'Ferramentas', clothing: 'Vestuário', consumable: 'Consumíveis',
+                accessory: 'Acessórios', equipment: 'Equipamento', mount: 'Montarias', vehicle: 'Veículos' };
+            const field = document.createElement('label');
+            field.className = 'catalog-picker-item-filter';
+            field.textContent = 'Tipo de item';
+            itemType = document.createElement('select');
+            itemType.add(new Option('Todos os tipos', ''));
+            Object.entries(labels).forEach(([key, value]) => itemType.add(new Option(value, key)));
+            field.append(itemType);
+            dialog.insertBefore(field, status);
+            itemType.addEventListener('change', () => refresh());
+        }
         const countName = host.dataset.catalogCountName;
         const selectedCount = () => [...list.querySelectorAll('input[type="checkbox"]:checked')]
             .filter(input => !countName || input.name === countName).length;
@@ -116,7 +131,7 @@
             rows.forEach(row => {
                 const text = normalize(row.dataset.choiceText || row.textContent);
                 const spell = spellData(row);
-                const matches = text.includes(needle) && Object.entries(spellFilters).every(([key, select]) => !select.value || spell[key] === select.value);
+                const matches = text.includes(needle) && (!itemType || !itemType.value || JSON.parse(row.dataset.mechanics || '{}').item_type === itemType.value) && Object.entries(spellFilters).every(([key, select]) => !select.value || (spell[key] === select.value || (key === 'tradition' && spell[key] === 'universal' && ['arcane', 'divine'].includes(select.value))));
                 row.dataset.catalogSearchHidden = String(!matches);
                 if (matches && !row.hidden && row.dataset.sourceAllowed !== 'false') visible++;
             });

@@ -19,7 +19,7 @@ class TormentaCharacterController extends Controller
 
     public function edit(int $characterId)
     {
-        $character = auth()->user()->characters()->with(['tormentaDetails', 'classProgressions', 'powers', 'skills', 'spells', 'items'])->findOrFail($characterId);
+        $character = auth()->user()->characters()->with(['tormentaDetails', 'classProgressions', 'powers', 'skills', 'spells', 'items.modifications'])->findOrFail($characterId);
         return $this->form($character);
     }
 
@@ -64,9 +64,11 @@ class TormentaCharacterController extends Controller
         foreach (['human_bonus', 'class_skill_ids', 'bonus_skill_ids', 'race_benefit_ids', 'origin_benefit_ids', 'power_ids', 'granted_power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'] as $key) {
             $choices[$key] = $data[$key];
         }
+        $choices['item_modifications'] = $data['item_modifications'] ?? [];
+        $choices['item_modification_choices'] = $data['item_modification_choices'] ?? [];
         $choices['deity'] = $data['deity'] ?? null;
         $choices['attribute_increase'] = $data['attribute_increase'] ?? null;
-        $character = DB::transaction(function () use ($character, $data, $system, $race, $class, $origin, $allBenefits, $spells, $items, $maxima, $choices) {
+        $character = DB::transaction(function () use ($character, $data, $system, $race, $class, $origin, $allBenefits, $spells, $items, $itemModifications, $maxima, $choices) {
             $values = [
                 'game_system_id' => $system->id, 'name' => $data['name'],
                 'resource_mode' => 'pv_pm', 'progression_mode' => 'level', 'nex' => null, 'rank' => null,
@@ -96,7 +98,10 @@ class TormentaCharacterController extends Controller
             $character->spells()->syncWithPivotValues($spells->pluck('id')->all(), ['game_system_id' => $system->id]);
             $character->items()->delete();
             foreach ($items as $item) {
-                $character->items()->create(['entry_id' => $item->id, 'game_system_id' => $system->id, 'quantity' => 1]);
+                $saved = $character->items()->create(['entry_id' => $item->id, 'game_system_id' => $system->id, 'quantity' => 1]);
+                $saved->modifications()->syncWithPivotValues(
+                    ($itemModifications[$item->id] ?? collect())->pluck('id')->all(), ['game_system_id' => $system->id]
+                );
             }
             return $character;
         });
@@ -105,7 +110,7 @@ class TormentaCharacterController extends Controller
 
     public function show(int $characterId, TormentaResourceCalculator $calculator)
     {
-        $character = auth()->user()->characters()->with(['tormentaDetails.race', 'classProgressions.classEntry', 'origin', 'powers', 'skills', 'spells', 'items.entry', 'gameSystem'])->findOrFail($characterId);
+        $character = auth()->user()->characters()->with(['tormentaDetails.race', 'classProgressions.classEntry', 'origin', 'powers', 'skills', 'spells', 'items.entry', 'items.modifications', 'gameSystem'])->findOrFail($characterId);
         $details = $character->tormentaDetails;
         $class = $character->classProgressions->firstWhere('role', 'main')->classEntry;
         $attributes = $details->attributes;
@@ -119,6 +124,11 @@ class TormentaCharacterController extends Controller
         $maxima = $calculator->calculate($class->mechanics, $details->race->mechanics, $attributes, $details->level,
             $character->powers->map(fn ($p) => $p->mechanics)->all());
         $trainingBonus = $calculator->trainingBonus($details->level);
-        return view('characters.tormenta-show', compact('character', 'details', 'class', 'attributes', 'maxima', 'trainingBonus'));
+        $referenceIds = collect($details->choices['item_modification_choices'] ?? [])->flatten()
+            ->filter(fn ($value) => is_numeric($value))->map(fn ($value) => (int) $value);
+        $referenceNames = CatalogEntry::where('game_system_id', $character->game_system_id)
+            ->whereIn('id', $referenceIds)->where(fn ($q) => $q->whereNull('owner_id')->orWhere('owner_id', auth()->id()))
+            ->pluck('name', 'id');
+        return view('characters.tormenta-show', compact('character', 'details', 'class', 'attributes', 'maxima', 'trainingBonus', 'referenceNames'));
     }
 }

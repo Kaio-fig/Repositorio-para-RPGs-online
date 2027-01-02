@@ -1281,5 +1281,41 @@
       "attribute": "charisma",
       "minimum": 1
     }
+  },
+  {
+    "entry_type": "class",
+    "name": "Clérigo",
+    "source_page": 57,
+    "summary": "Conjurador divino dedicado a uma divindade.",
+    "mechanics": {
+      "hp_initial": 16,
+      "hp_per_level": 4,
+      "mana_per_level": 5,
+      "casting": "divina",
+      "casting_attribute": "wisdom",
+      "skill_groups": [
+        [
+          "Religião"
+        ],
+        [
+          "Vontade"
+        ]
+      ],
+      "skill_pool": [
+        "Conhecimento",
+        "Cura",
+        "Diplomacia",
+        "Fortitude",
+        "Iniciativa",
+        "Intuição",
+        "Luta",
+        "Misticismo",
+        "Nobreza",
+        "Ofício",
+        "Percepção"
+      ],
+      "skill_count": 2
+    },
+    "requirements": {}
   }
 ]

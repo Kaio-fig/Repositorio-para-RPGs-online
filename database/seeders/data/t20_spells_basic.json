@@ -1,0 +1,2550 @@
+[
+  {
+    "entry_type": "spell",
+    "name": "Abençoar Alimentos",
+    "source_page": 178,
+    "summary": "Purifica uma refeição e a torna segura.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Acalmar Animal",
+    "source_page": 178,
+    "summary": "Acalma um animal hostil.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Adaga Mental",
+    "source_page": 178,
+    "summary": "Fere o alvo com energia mental.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Alarme",
+    "source_page": 178,
+    "summary": "Avisa sobre invasões de uma área.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Aliado Animal",
+    "source_page": 178,
+    "summary": "Chama um animal aliado.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Alterar Destino",
+    "source_page": 179,
+    "summary": "Altera o resultado previsto de um evento.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Alterar Memória",
+    "source_page": 179,
+    "summary": "Modifica lembranças do alvo.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Alterar Tamanho",
+    "source_page": 179,
+    "summary": "Aumenta ou reduz o tamanho do alvo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Amarras Etéreas",
+    "source_page": 179,
+    "summary": "Prende criaturas com laços mágicos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Amedrontar",
+    "source_page": 179,
+    "summary": "Provoca medo em uma criatura.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Âncora Dimensional",
+    "source_page": 179,
+    "summary": "Impede deslocamentos planares do alvo.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Animar Objetos",
+    "source_page": 179,
+    "summary": "Dá movimento e função de parceiro a objetos.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Anular a Luz",
+    "source_page": 180,
+    "summary": "Apaga luz e cria uma zona sombria.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Aparência Perfeita",
+    "source_page": 180,
+    "summary": "Melhora a aparência e a presença.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Aprisionamento",
+    "source_page": 180,
+    "summary": "Aprisiona uma criatura em uma cela mágica.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Área Escorregadia",
+    "source_page": 180,
+    "summary": "Torna uma superfície escorregadia.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Arma Espiritual",
+    "source_page": 180,
+    "summary": "Invoca uma arma de energia.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Arma Mágica",
+    "source_page": 181,
+    "summary": "Encanta uma arma para o combate.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Armadura Arcana",
+    "source_page": 181,
+    "summary": "Cria proteção mágica ao redor do conjurador.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Armamento da Natureza",
+    "source_page": 181,
+    "summary": "Fortalece uma arma com energia natural.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Assassino Fantasmagórico",
+    "source_page": 181,
+    "summary": "Assusta e fere por meio de uma visão.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Augúrio",
+    "source_page": 181,
+    "summary": "Busca uma previsão sobre o futuro.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Aura Divina",
+    "source_page": 182,
+    "summary": "Protege uma área com energia divina.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Aviso",
+    "source_page": 182,
+    "summary": "Envia um aviso mental a uma criatura.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Banimento",
+    "source_page": 182,
+    "summary": "Expulsa uma criatura ao seu plano.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Barragem elemental de Vectorius",
+    "source_page": 182,
+    "summary": "Dispara uma sequência de explosões arcanas.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Bênção",
+    "source_page": 182,
+    "summary": "Fortalece aliados com bênção.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Bola de Fogo",
+    "source_page": 182,
+    "summary": "Lança uma explosão de fogo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Buraco Negro",
+    "source_page": 182,
+    "summary": "Cria um fenômeno gravitacional destrutivo.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "universal",
+      "school": "Convocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Caminhos da Natureza",
+    "source_page": 183,
+    "summary": "Chama um guia espiritual para a viagem.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Campo Antimagia",
+    "source_page": 183,
+    "summary": "Anula efeitos mágicos próximos.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Campo de Força",
+    "source_page": 183,
+    "summary": "Ergue uma barreira de energia.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Camuflagem ilusória",
+    "source_page": 183,
+    "summary": "Altera visualmente a aparência de algo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Chuva de Meteoros",
+    "source_page": 183,
+    "summary": "Faz meteoros atingirem uma área.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Círculo da Justiça",
+    "source_page": 183,
+    "summary": "Cria uma barreira contra criaturas injustas.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Círculo da Restauração",
+    "source_page": 184,
+    "summary": "Restaura criaturas afetadas por condições.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Cólera de azgher",
+    "source_page": 184,
+    "summary": "Invoca a cólera divina contra inimigos.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Coluna de Chamas",
+    "source_page": 184,
+    "summary": "Faz chamas atingirem uma área.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Comando",
+    "source_page": 184,
+    "summary": "Obriga o alvo a seguir uma ordem.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Compreensão",
+    "source_page": 184,
+    "summary": "Permite compreender linguagem e pensamentos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Comunhão com a Natureza",
+    "source_page": 184,
+    "summary": "Consulta os espíritos da natureza.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Conceder Milagre",
+    "source_page": 184,
+    "summary": "Solicita um grande milagre.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Concentração de Combate",
+    "source_page": 185,
+    "summary": "Antecipa movimentos no combate.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Condição",
+    "source_page": 185,
+    "summary": "Revela posição e estado dos alvos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Conjurar Elemental",
+    "source_page": 185,
+    "summary": "Convoca um elemental como aliado.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Conjurar Monstro",
+    "source_page": 185,
+    "summary": "Cria um monstro de energia para lutar.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Conjurar Mortos-Vivos",
+    "source_page": 186,
+    "summary": "Ergue mortos como servos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "universal",
+      "school": "Necromancia",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Consagrar",
+    "source_page": 186,
+    "summary": "Consagra uma área à energia positiva.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Contato Extraplanar",
+    "source_page": 186,
+    "summary": "Consulta uma entidade extraplanar.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar a Gravidade",
+    "source_page": 186,
+    "summary": "Altera a gravidade em uma região.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar Água",
+    "source_page": 186,
+    "summary": "Manipula água e suas formas.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar Fogo",
+    "source_page": 187,
+    "summary": "Manipula chamas e calor.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar Madeira",
+    "source_page": 187,
+    "summary": "Manipula madeira e seus objetos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar o Clima",
+    "source_page": 187,
+    "summary": "Influencia o clima de uma região.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar o Tempo",
+    "source_page": 187,
+    "summary": "Altera o fluxo temporal.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar Plantas",
+    "source_page": 188,
+    "summary": "Controla vegetação próxima.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Controlar Terra",
+    "source_page": 188,
+    "summary": "Manipula terra e rochas.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Convocação Instantânea",
+    "source_page": 188,
+    "summary": "Transporta criaturas instantaneamente.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Crânio Voador de Vladislav",
+    "source_page": 188,
+    "summary": "Cria um crânio voador mágico.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Criar Elementos",
+    "source_page": 188,
+    "summary": "Produz elementos naturais.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Criar Ilusão",
+    "source_page": 189,
+    "summary": "Fabrica uma imagem ilusória.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Cúpula de Repulsão",
+    "source_page": 189,
+    "summary": "Afasta criaturas com uma barreira.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Curar Ferimentos",
+    "source_page": 189,
+    "summary": "Recupera vida pelo toque.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Deflagração de Mana",
+    "source_page": 189,
+    "summary": "Libera uma explosão concentrada de mana.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Desejo",
+    "source_page": 190,
+    "summary": "Reescreve uma possibilidade por magia.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Desespero Esmagador",
+    "source_page": 190,
+    "summary": "Abala a esperança dos alvos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Desintegrar",
+    "source_page": 190,
+    "summary": "Desintegra matéria ou criaturas.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Despedaçar",
+    "source_page": 190,
+    "summary": "Causa dano com uma onda sonora.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Despertar Consciência",
+    "source_page": 190,
+    "summary": "Desperta a consciência de uma criatura.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Detectar Ameaças",
+    "source_page": 190,
+    "summary": "Detecta perigos próximos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Dificultar Detecção",
+    "source_page": 190,
+    "summary": "Oculta a presença contra adivinhação.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Disfarce Ilusório",
+    "source_page": 191,
+    "summary": "Disfarça a aparência com uma ilusão.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Dispersar as Trevas",
+    "source_page": 191,
+    "summary": "Remove trevas e enfraquece seus efeitos.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Dissipar Magia",
+    "source_page": 191,
+    "summary": "Desfaz efeitos mágicos ativos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "universal",
+      "school": "Abjuração",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Duplicata Ilusória",
+    "source_page": 191,
+    "summary": "Cria uma cópia ilusória do conjurador.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Enfeitiçar",
+    "source_page": 191,
+    "summary": "Faz uma criatura ficar amistosa.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Engenho de Mana",
+    "source_page": 192,
+    "summary": "Cria uma fonte de energia mágica.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Enxame de Pestes",
+    "source_page": 192,
+    "summary": "Convoca um enxame de criaturas pequenas.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Enxame Rubro de Ichabod",
+    "source_page": 192,
+    "summary": "Invoca um enxame de criaturas rubras.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Erupção Glacial",
+    "source_page": 192,
+    "summary": "Produz uma explosão de gelo.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Escudo da Fé",
+    "source_page": 192,
+    "summary": "Protege o alvo com energia sagrada.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Esculpir Sons",
+    "source_page": 192,
+    "summary": "Cria sons de origem aparente escolhida.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Escuridão",
+    "source_page": 193,
+    "summary": "Faz um objeto irradiar escuridão.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Necromancia",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Explosão Caleidoscópica",
+    "source_page": 193,
+    "summary": "Produz uma explosão de cores mágicas.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Explosão de Chamas",
+    "source_page": 193,
+    "summary": "Lança fogo em uma área.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Ferver Sangue",
+    "source_page": 193,
+    "summary": "Faz o sangue do alvo ferver.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Físico Divino",
+    "source_page": 193,
+    "summary": "Aprimora o corpo com energia divina.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Flecha Ácida",
+    "source_page": 193,
+    "summary": "Dispara uma flecha corrosiva.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Forma Etérea",
+    "source_page": 193,
+    "summary": "Permite atravessar obstáculos em forma etérea.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Fúria do Panteão",
+    "source_page": 194,
+    "summary": "Canaliza a fúria dos deuses.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Globo de Invulnerabilidade",
+    "source_page": 194,
+    "summary": "Cria uma esfera contra certas magias.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Guardião Divino",
+    "source_page": 194,
+    "summary": "Convoca um guardião celestial.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Heroísmo",
+    "source_page": 194,
+    "summary": "Inspira coragem e competência.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Ilusão Lacerante",
+    "source_page": 195,
+    "summary": "Fere por meio de uma ilusão perigosa.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Imagem Espelhada",
+    "source_page": 195,
+    "summary": "Cria imagens que confundem ataques.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Imobilizar",
+    "source_page": 195,
+    "summary": "Impede o alvo de se mover.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Encantamento",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Infligir Ferimentos",
+    "source_page": 195,
+    "summary": "Causa dano de trevas pelo toque.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Intervenção Divina",
+    "source_page": 195,
+    "summary": "Solicita uma intervenção divina.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Invisibilidade",
+    "source_page": 195,
+    "summary": "Oculta o alvo da visão.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Invulnerabilidade",
+    "source_page": 195,
+    "summary": "Protege contra diversos tipos de dano.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "universal",
+      "school": "Abjuração",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Lágrimas de Wynna",
+    "source_page": 196,
+    "summary": "Produz lágrimas de forte energia divina.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Lança Ígnea de Aleph",
+    "source_page": 196,
+    "summary": "Lança uma lança de fogo mágico.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Legião",
+    "source_page": 196,
+    "summary": "Afeta várias criaturas com encantamento.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Lendas e Histórias",
+    "source_page": 196,
+    "summary": "Revela histórias sobre objetos e lugares.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Adivinhação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Leque Cromático",
+    "source_page": 196,
+    "summary": "Projeta um leque de cores incapacitantes.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Libertação",
+    "source_page": 196,
+    "summary": "Liberta o alvo de impedimentos.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "universal",
+      "school": "Abjuração",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Ligação Sombria",
+    "source_page": 196,
+    "summary": "Liga o destino do alvo ao conjurador.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Ligação Telepática",
+    "source_page": 197,
+    "summary": "Permite comunicação por pensamento.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Localização",
+    "source_page": 197,
+    "summary": "Revela a direção de um alvo conhecido.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Luz",
+    "source_page": 197,
+    "summary": "Ilumina um objeto.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Manto de Sombras",
+    "source_page": 197,
+    "summary": "Envolve o alvo em sombras protetoras.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Ilusão",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Manto do Cruzado",
+    "source_page": 197,
+    "summary": "Reveste o alvo com energia de combate.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Mão Poderosa de Talude",
+    "source_page": 197,
+    "summary": "Cria uma mão mágica poderosa.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Mapear",
+    "source_page": 198,
+    "summary": "Revela o mapa de uma região.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Marca da Obediência",
+    "source_page": 198,
+    "summary": "Marca um alvo submetido a uma ordem.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "universal",
+      "school": "Encantamento",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Marionete",
+    "source_page": 198,
+    "summary": "Controla os movimentos de um alvo.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Mata-Dragão",
+    "source_page": 198,
+    "summary": "Canaliza um golpe contra criaturas dracônicas.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Mente Divina",
+    "source_page": 198,
+    "summary": "Aprimora a mente do alvo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Metamorfose",
+    "source_page": 198,
+    "summary": "Altera a forma de uma criatura.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Miasma Mefítico",
+    "source_page": 199,
+    "summary": "Emana vapores nocivos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Miragem",
+    "source_page": 199,
+    "summary": "Cria uma paisagem ilusória.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Missão Divina",
+    "source_page": 199,
+    "summary": "Impõe uma missão ao alvo.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Montaria Arcana",
+    "source_page": 199,
+    "summary": "Convoca uma montaria mágica.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Muralha de Ossos",
+    "source_page": 199,
+    "summary": "Ergue uma barreira de ossos.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "universal",
+      "school": "Necromancia",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Muralha Elemental",
+    "source_page": 200,
+    "summary": "Cria uma parede de elementos.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Névoa",
+    "source_page": 200,
+    "summary": "Produz uma nuvem que encobre a visão.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Oração",
+    "source_page": 200,
+    "summary": "Fortalece aliados e enfraquece inimigos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Orientação",
+    "source_page": 200,
+    "summary": "Orienta o alvo em testes.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Palavra Primordial",
+    "source_page": 200,
+    "summary": "Pronuncia uma palavra de grande poder.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "universal",
+      "school": "Encantamento",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Pele de Pedra",
+    "source_page": 201,
+    "summary": "Reveste o alvo com pedra protetora.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Transmutação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Perdição",
+    "source_page": 201,
+    "summary": "Enfraquece ataques e danos dos inimigos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Poeira da Podridão",
+    "source_page": 201,
+    "summary": "Cobre a área com poeira nociva.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Possessão",
+    "source_page": 201,
+    "summary": "Tenta assumir o controle de uma criatura.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Potência Divina",
+    "source_page": 201,
+    "summary": "Aprimora o corpo com poder divino.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Transmutação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Premonição",
+    "source_page": 201,
+    "summary": "Oferece uma visão antecipada de perigos.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Primor Atlético",
+    "source_page": 201,
+    "summary": "Aprimora a capacidade atlética.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Profanar",
+    "source_page": 202,
+    "summary": "Consagra a área à energia negativa.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Projetar Consciência",
+    "source_page": 202,
+    "summary": "Projeta a mente para explorar à distância.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "universal",
+      "school": "Adivinhação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Proteção contra Magia",
+    "source_page": 202,
+    "summary": "Protege contra efeitos de magia.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Proteção Divina",
+    "source_page": 202,
+    "summary": "Fortalece a resistência do alvo.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Purificação",
+    "source_page": 202,
+    "summary": "Remove impurezas e efeitos nocivos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Queda Suave",
+    "source_page": 202,
+    "summary": "Suaviza uma queda.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Raio do Enfraquecimento",
+    "source_page": 202,
+    "summary": "Enfraquece o alvo com um raio.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Raio Polar",
+    "source_page": 203,
+    "summary": "Dispara um raio de frio intenso.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Raio Solar",
+    "source_page": 203,
+    "summary": "Projeta energia solar contra alvos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Reanimação Impura",
+    "source_page": 203,
+    "summary": "Reanima um cadáver com energia impura.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Refúgio",
+    "source_page": 203,
+    "summary": "Cria um espaço protegido para descanso.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Relâmpago",
+    "source_page": 203,
+    "summary": "Ataca com eletricidade.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Relâmpago Flamejante de Reynard",
+    "source_page": 203,
+    "summary": "Lança um raio de fogo e eletricidade.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Réquiem",
+    "source_page": 204,
+    "summary": "Invoca uma canção de poder espiritual.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Resistência a Energia",
+    "source_page": 204,
+    "summary": "Protege contra um tipo de energia.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Rogar Maldição",
+    "source_page": 204,
+    "summary": "Lança uma maldição sobre o alvo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Necromancia",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Roubar a Alma",
+    "source_page": 204,
+    "summary": "Tenta aprisionar a alma da criatura.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "universal",
+      "school": "Necromancia",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Runa de Proteção",
+    "source_page": 204,
+    "summary": "Protege uma área com um selo mágico.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "universal",
+      "school": "Abjuração",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Salto Dimensional",
+    "source_page": 205,
+    "summary": "Teleporta o conjurador por curta distância.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Santuário",
+    "source_page": 205,
+    "summary": "Afasta ataques de criaturas hostis.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Segunda Chance",
+    "source_page": 205,
+    "summary": "Concede outra chance diante da derrota.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Selo de Mana",
+    "source_page": 205,
+    "summary": "Marca um objeto com um selo mágico.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Encantamento",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Semiplano",
+    "source_page": 205,
+    "summary": "Cria um pequeno plano próprio.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Servo Divino",
+    "source_page": 205,
+    "summary": "Convoca um servo divino.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Servo Morto-Vivo",
+    "source_page": 206,
+    "summary": "Convoca um servo morto-vivo.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Necromancia",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Servos Invisíveis",
+    "source_page": 206,
+    "summary": "Cria servos invisíveis para tarefas.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Seta Infalível de Talude",
+    "source_page": 206,
+    "summary": "Dispara projéteis arcanos certeiros.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Silêncio",
+    "source_page": 206,
+    "summary": "Suprime sons na área.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Ilusão",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Soco de Arsenal",
+    "source_page": 206,
+    "summary": "Invoca um golpe de energia de Arsenal.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Sombra Assassina",
+    "source_page": 207,
+    "summary": "Ameaça o alvo com uma ilusão mortal.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Sonho",
+    "source_page": 207,
+    "summary": "Envia sonhos ou visita os sonhos alheios.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Sono",
+    "source_page": 207,
+    "summary": "Faz criaturas adormecerem.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Sopro da Salvação",
+    "source_page": 207,
+    "summary": "Amortece os efeitos de ferimentos graves.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Sopro das Uivantes",
+    "source_page": 207,
+    "summary": "Projeta uma rajada de vento violenta.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Suporte Ambiental",
+    "source_page": 207,
+    "summary": "Protege contra ambientes extremos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Sussurros Insanos",
+    "source_page": 207,
+    "summary": "Perturba a mente com vozes.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Talho Invisível de Edauros",
+    "source_page": 207,
+    "summary": "Produz um corte mágico difícil de perceber.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Teia",
+    "source_page": 208,
+    "summary": "Cobre uma área com teias aderentes.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Telecinesia",
+    "source_page": 208,
+    "summary": "Move objetos com força mental.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Teletransporte",
+    "source_page": 208,
+    "summary": "Transporta criaturas a outro lugar.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Tempestade Divina",
+    "source_page": 208,
+    "summary": "Produz uma tempestade de energia divina.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Tentáculos de Trevas",
+    "source_page": 209,
+    "summary": "Cria tentáculos feitos de sombras.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Terremoto",
+    "source_page": 209,
+    "summary": "Faz o solo tremer violentamente.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "divine",
+      "school": "Evocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Toque Chocante",
+    "source_page": 209,
+    "summary": "Canaliza eletricidade pelo toque.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Toque da Morte",
+    "source_page": 209,
+    "summary": "Emprega energia mortal por contato.",
+    "mechanics": {
+      "circle": 5,
+      "tradition": "universal",
+      "school": "Necromancia",
+      "mana_cost": 15
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Toque Vampírico",
+    "source_page": 209,
+    "summary": "Drena vida com um toque.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Tranca Arcana",
+    "source_page": 209,
+    "summary": "Sela uma passagem com magia.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Abjuração",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Tranquilidade",
+    "source_page": 210,
+    "summary": "Acalma criaturas agitadas.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "divine",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Transformação de Guerra",
+    "source_page": 210,
+    "summary": "Adapta o corpo para enfrentar inimigos.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Transmutar Objetos",
+    "source_page": 210,
+    "summary": "Altera a forma de objetos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Velocidade",
+    "source_page": 210,
+    "summary": "Acelera o alvo em combate.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Vestimenta da Fé",
+    "source_page": 210,
+    "summary": "Protege o alvo com energia da fé.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Abjuração",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Viagem Arbórea",
+    "source_page": 210,
+    "summary": "Permite viajar através de árvores.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "divine",
+      "school": "Convocação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Viagem Planar",
+    "source_page": 211,
+    "summary": "Transporta o grupo entre planos.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "universal",
+      "school": "Convocação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Vidência",
+    "source_page": 211,
+    "summary": "Permite observar lugares à distância.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Adivinhação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Visão da Verdade",
+    "source_page": 211,
+    "summary": "Revela ilusões e formas verdadeiras.",
+    "mechanics": {
+      "circle": 4,
+      "tradition": "universal",
+      "school": "Adivinhação",
+      "mana_cost": 10
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Visão Mística",
+    "source_page": 211,
+    "summary": "Detecta auras de magia.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Vitalidade Fantasma",
+    "source_page": 211,
+    "summary": "Concede vida temporária ao alvo.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Voo",
+    "source_page": 211,
+    "summary": "Permite ao alvo voar.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Voz Divina",
+    "source_page": 211,
+    "summary": "Amplifica a voz do conjurador.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "divine",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  }
+]

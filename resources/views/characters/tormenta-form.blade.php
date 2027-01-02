@@ -63,7 +63,7 @@
                     @endforeach
                     <label>Nível<input name="level" id="t20-level" type="number" min="1" max="20" value="{{ $value('level', 1) }}" required></label>
                     <label id="t20-path-label">Caminho do Arcanista
-                        <select name="casting_path" id="t20-path"><option value="">Selecione</option><option value="mago" {{ $value('casting_path') === 'mago' ? 'selected' : '' }}>Mago</option></select>
+                        <select name="casting_path" id="t20-path"><option value="">Selecione</option><option value="mago" {{ $value('casting_path') === 'mago' ? 'selected' : '' }}>Mago</option><option value="divina" {{ $value('casting_path') === 'divina' ? 'selected' : '' }}>Divina</option></select>
                     </label>
                     <label>Divindade (opcional)
                         <select name="deity" id="t20-deity">
@@ -72,7 +72,7 @@
                                 @php
                                     $pairs = [];
                                     foreach (['Humano', 'Elfo'] as $raceName) {
-                                        foreach (['Guerreiro', 'Arcanista'] as $className) {
+                                        foreach (['Guerreiro', 'Arcanista', 'Clérigo'] as $className) {
                                             if (in_array($deity, \App\Services\TormentaPowerRules::deitiesFor($raceName, $className), true)) $pairs[] = $raceName.'|'.$className;
                                         }
                                     }
@@ -101,7 +101,7 @@
             </section>
             <p id="t20-spell-notice" class="muted small" role="status"></p>
             @foreach ($groups as $field => [$label, $types])
-                <section class="panel form-section t20-group" data-group="{{ $field }}" @if (in_array($field, ['power_ids', 'granted_power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'], true)) data-catalog-picker="{{ $label }}" @endif @if (in_array($field, ['spell_ids', 'memorized_spell_ids'], true)) data-catalog-spells @endif>
+                <section class="panel form-section t20-group" data-group="{{ $field }}" @if (in_array($field, ['power_ids', 'granted_power_ids', 'spell_ids', 'memorized_spell_ids', 'item_ids'], true)) data-catalog-picker="{{ $label }}" @endif @if (in_array($field, ['spell_ids', 'memorized_spell_ids'], true)) data-catalog-spells @endif @if ($field === 'item_ids') data-catalog-items @endif>
                     <details {{ in_array($field, ['class_skill_ids', 'origin_benefit_ids', 'race_benefit_ids'], true) ? 'open' : '' }}>
                         <summary>{{ $label }}</summary>
                         <p class="muted small t20-hint" data-hint="{{ $field }}"></p>
@@ -110,6 +110,15 @@
                                 <label class="t20-choice" data-entry-name="{{ $entry->name }}" data-entry-type="{{ $entry->entry_type }}" data-mechanics="{{ json_encode($entry->mechanics) }}" data-requirements="{{ json_encode($entry->requirements) }}">
                                     <input type="checkbox" name="{{ $field }}[]" value="{{ $entry->id }}" {{ $checked($field, $entry->id) ? 'checked' : '' }}>
                                     <span>{{ $entry->name }}@if ($entry->entry_type === 'spell') <small>· {{ $entry->mechanics['circle'] ?? '?' }}º círculo</small>@endif
+                                        @if ($entry->entry_type === 'spell')
+                                            <small>· {{ $entry->mechanics['school'] ?? '' }} · {{ $entry->mechanics['mana_cost'] ?? '?' }} PM</small>
+                                        @endif
+                                        @if ($entry->entry_type === 'item' && $entry->summary)
+                                            <small>{{ $entry->summary }}</small>
+                                        @endif
+                                        @if ($entry->entry_type === 'item' && isset($entry->mechanics['price']))
+                                            <small>· T$ {{ number_format($entry->mechanics['price'], 2, ',', '.') }}</small>
+                                        @endif
                                         @if (in_array($entry->entry_type, ['general_power', 'class_power', 'granted_power', 'tormenta_power'], true) && $entry->summary)
                                             <small class="power-summary">{{ $entry->summary }}</small>
                                             <small class="power-summary">{{ \App\Services\TormentaPowerRules::describe($entry->requirements ?? []) }}</small>
@@ -124,6 +133,25 @@
                     </details>
                 </section>
             @endforeach
+            <section class="panel form-section" id="t20-item-options" hidden>
+                <h2>Modificações de equipamento</h2>
+                <div id="t20-item-mods"></div>
+            </section>
+            @php
+                $modOptions = [];
+                foreach ($entries->where('entry_type', 'item') as $item) {
+                    $modOptions[$item->id] = $entries->where('entry_type', 'item_modification')
+                        ->filter(fn ($mod) => \App\Services\TormentaEquipmentRules::compatible($item, $mod))
+                        ->map(fn ($mod) => ['id' => $mod->id, 'name' => $mod->name, 'summary' => $mod->summary,
+                            'choice' => $mod->requirements['choice_label'] ?? null, 'choiceType' => $mod->requirements['choice_type'] ?? null, 'kind' => $mod->mechanics['modification_kind'] ?? ''])
+                        ->values()->all();
+                }
+                $modData = ['options' => $modOptions, 'selected' => old('item_modifications', $selected['item_modifications'] ?? []),
+                    'choices' => old('item_modification_choices', $selected['item_modification_choices'] ?? []),
+                    'references' => $entries->whereIn('entry_type', ['spell', 'skill'])->map(fn ($e) =>
+                        ['id' => $e->id, 'name' => $e->name, 'type' => $e->entry_type])->values()];
+            @endphp
+            <script type="application/json" id="t20-mod-data">@json($modData)</script>
             <label id="t20-increase-label" hidden>Aumento de Atributo
                 <select name="attribute_increase" id="t20-increase">
                     <option value="">Selecione</option>

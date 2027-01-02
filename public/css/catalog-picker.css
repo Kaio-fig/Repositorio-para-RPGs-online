@@ -86,3 +86,6 @@ body[data-system="T20"] .catalog-picker-trigger {
     .catalog-picker-filters label { grid-template-columns: 76px minmax(0, 1fr); align-items: center; }
     .catalog-picker-filters select { padding: 5px; }
 }
+
+.catalog-picker-item-filter { display: grid; gap: 4px; padding: 10px 20px 0; font-size: .85rem; }
+.catalog-picker-item-filter select { padding: 8px; background: #201722; color: var(--picker-text); border: 1px solid var(--picker-line); border-radius: 7px; font: inherit; }

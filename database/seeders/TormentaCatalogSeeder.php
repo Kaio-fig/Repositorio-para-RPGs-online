@@ -19,7 +19,7 @@ class TormentaCatalogSeeder extends Seeder
             'edition' => 'Jogo do Ano',
         ], ['is_core' => true]);
 
-        foreach (['t20_starter.json', 't20_powers_basic.json'] as $file) {
+        foreach (['t20_starter.json', 't20_powers_basic.json', 't20_spells_basic.json', 't20_equipment_basic.json'] as $file) {
             $entries = json_decode(file_get_contents(database_path('seeders/data/'.$file)), true, 512, JSON_THROW_ON_ERROR);
             foreach ($entries as $entry) {
                 $normalized = preg_replace('/[^a-z0-9]/', '', Str::ascii(mb_strtolower($entry['name'])));

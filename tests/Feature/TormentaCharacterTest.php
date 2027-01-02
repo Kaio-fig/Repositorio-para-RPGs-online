@@ -89,7 +89,7 @@ class TormentaCharacterTest extends TestCase
         $data['memorized_spell_ids'] = array_slice($data['spell_ids'], 0, 2);
         $bad = $data;
         $bad['spell_ids'][3] = CatalogEntry::where('game_system_id', $this->systemId)->where('entry_type', 'spell')
-            ->where('mechanics->circle', 2)->firstOrFail()->id;
+            ->where('mechanics->circle', 2)->whereIn('mechanics->tradition', ['arcane', 'universal'])->firstOrFail()->id;
         $this->post(route('characters.store'), $bad)->assertSessionHasErrors('spell_ids');
         $this->post(route('characters.store'), $data)->assertSessionHasNoErrors()->assertRedirect();
         $character = Character::firstOrFail();
@@ -120,9 +120,9 @@ class TormentaCharacterTest extends TestCase
         $data['bonus_skill_ids'] = $this->ids('skill', ['Atletismo', 'Reflexos']);
         $data['power_ids'] = [...$this->ids('general_power', ['Sortudo', 'Surto Heroico', 'Lobo Solitário']), $this->id('class_power', 'Arcano de Batalha')];
         $data['spell_ids'] = CatalogEntry::where('game_system_id', $this->systemId)->where('entry_type', 'spell')
-            ->where('mechanics->circle', 1)->limit(8)->pluck('id')->all();
+            ->where('mechanics->circle', 1)->whereIn('mechanics->tradition', ['arcane', 'universal'])->limit(8)->pluck('id')->all();
         $data['spell_ids'][] = CatalogEntry::where('game_system_id', $this->systemId)->where('entry_type', 'spell')
-            ->where('mechanics->circle', 2)->firstOrFail()->id;
+            ->where('mechanics->circle', 2)->whereIn('mechanics->tradition', ['arcane', 'universal'])->firstOrFail()->id;
         $data['memorized_spell_ids'] = array_slice($data['spell_ids'], 0, 4);
         $this->post(route('characters.store'), $data)->assertSessionHasNoErrors()->assertRedirect();
         $character = Character::firstOrFail();
@@ -200,6 +200,54 @@ class TormentaCharacterTest extends TestCase
         $this->post(route('characters.store'), $data)->assertSessionHasNoErrors();
         $data['granted_power_ids'] = [$this->id('granted_power', 'Visão nas Trevas')];
         $this->post(route('characters.store'), $data)->assertSessionHasErrors('power_ids');
+    }
+
+    public function test_basic_spell_catalog_and_equipment_modifications(): void
+    {
+        $this->actingAs(User::factory()->create());
+        $spell = CatalogEntry::where('game_system_id', $this->systemId)->where('entry_type', 'spell');
+        $this->assertSame(196, $spell->count());
+        $this->assertSame('universal', $spell->where('name', 'Dissipar Magia')->firstOrFail()->mechanics['tradition']);
+        $this->assertSame(3, $spell->where('name', 'Dissipar Magia')->firstOrFail()->mechanics['mana_cost']);
+        $data = $this->warrior();
+        $item = $this->id('item', 'Espada Longa');
+        $data['item_ids'] = [$item];
+        $data['item_modifications'] = [$item => [$this->id('item_modification', 'Ajustada')]];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('item_modifications');
+        $data['item_modifications'] = [$item => [$this->id('item_modification', 'Pungente')]];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('item_modifications');
+        $data['item_modifications'] = [$item => $this->ids('item_modification', ['Certeira', 'Pungente'])];
+        $this->post(route('characters.store'), $data)->assertSessionHasNoErrors()->assertRedirect();
+        $saved = Character::firstOrFail()->items()->firstOrFail();
+        $this->assertSame(2, $saved->modifications()->count());
+        $this->assertSame(3015.0, \App\Services\TormentaEquipmentRules::price($saved->entry, $saved->modifications));
+        $this->get(route('characters.edit', Character::firstOrFail()))->assertOk();
+    }
+
+    public function test_cleric_uses_divine_spells_and_validates_modification_references(): void
+    {
+        $this->actingAs(User::factory()->create());
+        $data = $this->warrior();
+        $data['class_entry_id'] = $this->id('class', 'Clérigo');
+        $data['casting_path'] = 'divina';
+        $data['deity'] = 'Arsenal';
+        $data['granted_power_ids'] = $this->ids('granted_power', ['Conjurar Arma', 'Coragem Total']);
+        $data['class_skill_ids'] = $this->ids('skill', ['Religião', 'Vontade', 'Cura', 'Fortitude']);
+        $data['spell_ids'] = $this->ids('spell', ['Curar Ferimentos', 'Bênção', 'Proteção Divina']);
+        $bad = $data;
+        $bad['spell_ids'][0] = $this->id('spell', 'Adaga Mental');
+        $this->post(route('characters.store'), $bad)->assertSessionHasErrors('spell_ids');
+        $this->post(route('characters.store'), $data)->assertSessionHasNoErrors()->assertRedirect();
+
+        $item = $this->id('item', 'Cajado arcano');
+        $mod = $this->id('item_modification', 'Harmonizado');
+        $data['item_ids'] = [$item];
+        $data['item_modifications'] = [$item => [$mod]];
+        $data['item_modification_choices'] = [$item => [$mod => '999999']];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('item_modification_choices');
+        $data['item_modification_choices'] = [$item => [$mod => (string) $this->id('spell', 'Curar Ferimentos')]];
+        $this->post(route('characters.store'), $data)->assertSessionHasNoErrors()->assertRedirect();
+        $this->get(route('characters.show', Character::latest('id')->firstOrFail()))->assertOk()->assertSee('Harmonizado')->assertSee('Curar Ferimentos');
     }
 
 }

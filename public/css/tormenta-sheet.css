@@ -52,3 +52,9 @@
 .builder-form.t20-sheet .catalog-picker-dialog .t20-choice .power-summary { display: block; }
 .catalog-picker-notice:empty { display: none; }
 .catalog-picker-notice { padding: 0 20px; margin: 4px 0; }
+
+#t20-item-options[hidden], #t20-item-mods details[hidden], #t20-item-mods label[hidden] { display: none !important; }
+#t20-item-mods details { margin: .7rem 0; }
+#t20-item-mods summary { cursor: pointer; color: #f3cb9b; padding: .5rem 0; }
+#t20-item-mods .t20-choice { margin: .3rem 0; }
+#t20-item-mods small { display: block; }
