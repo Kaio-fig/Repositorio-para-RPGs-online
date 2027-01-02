@@ -183,7 +183,7 @@ class TormentaCharacterValidator
         $allPowers = $allBenefits->whereIn('entry_type', ['general_power', 'class_power', 'tormenta_power', 'granted_power']);
         $powerNames = $allPowers->map(fn ($p) => $p->mechanics['base_name'] ?? $p->name)->all();
         $context = [
-            'attributes' => $attributes, 'class' => $class->name, 'level' => $data['level'],
+            'attributes' => $attributes, 'class' => $class->name, 'race' => $race->name, 'level' => $data['level'],
             'skills' => $allBenefits->where('entry_type', 'skill')->pluck('name')->all(),
             'powers' => $powerNames, 'path' => $data['casting_path'] ?? null,
             'deity' => $deity, 'circle' => ($classRules['casting'] ?? null) ? min(5, 1 + intdiv($data['level'] - 1, 4)) : 0,

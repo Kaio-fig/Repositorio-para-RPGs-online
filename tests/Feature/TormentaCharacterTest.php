@@ -173,6 +173,29 @@ class TormentaCharacterTest extends TestCase
         }
     }
 
+    public function test_other_heroes_powers_respect_race_and_unimplemented_rules(): void
+    {
+        $source = \App\Models\RuleSource::where('game_system_id', $this->systemId)
+            ->where('name', 'Heróis de Arton')->firstOrFail();
+        $entries = CatalogEntry::where('rule_source_id', $source->id)->get();
+        $other = $entries->filter(fn ($e) => isset($e->mechanics['supplement']) && isset($e->mechanics['category'])
+            && $e->entry_type !== 'class_power');
+        $this->assertCount(339, $other);
+        $elf = $other->first(fn ($e) => ($e->mechanics['base_name'] ?? '') === 'Arquearia Élfica');
+        $context = ['race' => 'Elfo', 'class' => 'Guerreiro', 'level' => 5, 'attributes' => [],
+            'skills' => [], 'powers' => [], 'path' => null, 'circle' => 0, 'deity' => null,
+            'proficiencies' => [], 'spells' => [], 'tormenta_count' => 0];
+        $this->assertNotNull($elf);
+        $this->assertTrue(\App\Services\TormentaPowerRules::eligible($elf, $context));
+        $this->assertFalse(\App\Services\TormentaPowerRules::eligible($elf, array_merge($context, ['race' => 'Humano'])));
+        $group = $other->first(fn ($e) => ($e->mechanics['category'] ?? '') === 'group');
+        $this->assertFalse(\App\Services\TormentaPowerRules::eligible($group, $context));
+        $before = $other->pluck('id')->sort()->values()->all();
+        $this->seed(\Database\Seeders\TormentaCatalogSeeder::class);
+        $after = CatalogEntry::where('rule_source_id', $source->id)->whereIn('id', $before)->pluck('id')->sort()->values()->all();
+        $this->assertSame($before, $after);
+    }
+
     public function test_heroes_catalog_is_separate_idempotent_and_checks_class_level_and_skills(): void
     {
         $source = \App\Models\RuleSource::where('game_system_id', $this->systemId)

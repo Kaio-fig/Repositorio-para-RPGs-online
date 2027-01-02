@@ -122,7 +122,7 @@
         const eligible = (req, label) => {
             const others = powerNames.filter(name => name !== powerName(label));
             return !req.configuration && !req.specialization
-                && (!req.class || req.class === cls.name) && level >= (req.min_level || 1)
+                && (!req.class || req.class === cls.name) && (!req.races || req.races.includes(race.name)) && level >= (req.min_level || 1)
                 && (!req.attribute || attributes[req.attribute] >= (req.minimum || 0))
                 && (!req.also_attribute || attributes[req.also_attribute] >= (req.also_minimum || 0))
                 && (!req.trained || trained.has(req.trained))

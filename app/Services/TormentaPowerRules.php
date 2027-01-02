@@ -29,6 +29,7 @@ class TormentaPowerRules
             'intelligence' => 'Inteligência', 'wisdom' => 'Sabedoria', 'charisma' => 'Carisma'];
         $parts = [];
         if (isset($r['class'])) $parts[] = $r['class'];
+        if (isset($r['races'])) $parts[] = 'Raça: '.implode(' ou ', $r['races']);
         if (isset($r['min_level']) && $r['min_level'] > 1) $parts[] = 'Nível '.$r['min_level'];
         if (isset($r['attribute'])) $parts[] = ($attributes[$r['attribute']] ?? $r['attribute']).' '.$r['minimum'];
         if (isset($r['also_attribute'])) $parts[] = ($attributes[$r['also_attribute']] ?? $r['also_attribute']).' '.$r['also_minimum'];
@@ -56,6 +57,7 @@ class TormentaPowerRules
         $attrs = $context['attributes'];
         if (isset($r['configuration']) || isset($r['specialization'])) return false;
         if (isset($r['class']) && $r['class'] !== $context['class']) return false;
+        if (isset($r['races']) && !in_array($context['race'] ?? null, $r['races'], true)) return false;
         if (($r['min_level'] ?? 1) > $context['level']) return false;
         if (isset($r['attribute']) && ($attrs[$r['attribute']] ?? -99) < ($r['minimum'] ?? 0)) return false;
         if (isset($r['also_attribute']) && ($attrs[$r['also_attribute']] ?? -99) < ($r['also_minimum'] ?? 0)) return false;
