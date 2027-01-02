@@ -173,6 +173,27 @@ class TormentaCharacterTest extends TestCase
         }
     }
 
+    public function test_heroes_arsenal_has_spells_prices_and_blocks_reference_items(): void
+    {
+        $source = \App\Models\RuleSource::where('game_system_id', $this->systemId)
+            ->where('name', 'Heróis de Arton')->firstOrFail();
+        $entries = CatalogEntry::where('rule_source_id', $source->id)->get();
+        $this->assertCount(22, $entries->where('entry_type', 'spell'));
+        $spell = $entries->firstWhere('name', 'Armadura Elemental');
+        $this->assertSame('arcane', $spell->mechanics['tradition']);
+        $this->assertSame(1, $spell->mechanics['circle']);
+        $artifact = $entries->firstWhere('name', 'O Kailash (Heróis — Artefato)');
+        $priced = $entries->firstWhere('name', 'Adaga da Bruma (Heróis — Item mágico)');
+        $this->assertTrue($artifact->mechanics['reference_only']);
+        $this->assertSame(27000, $priced->mechanics['price']);
+        $this->actingAs(User::factory()->create());
+        $data = $this->warrior();
+        $data['item_ids'] = [$priced->id];
+        $this->post(route('characters.store'), $data)->assertSessionHasNoErrors();
+        $data['item_ids'] = [$artifact->id];
+        $this->post(route('characters.store'), $data)->assertSessionHasErrors('item_ids');
+    }
+
     public function test_other_heroes_powers_respect_race_and_unimplemented_rules(): void
     {
         $source = \App\Models\RuleSource::where('game_system_id', $this->systemId)
@@ -265,7 +286,7 @@ class TormentaCharacterTest extends TestCase
     public function test_basic_spell_catalog_and_equipment_modifications(): void
     {
         $this->actingAs(User::factory()->create());
-        $spell = CatalogEntry::where('game_system_id', $this->systemId)->where('entry_type', 'spell');
+        $spell = CatalogEntry::where('game_system_id', $this->systemId)->where('entry_type', 'spell')->whereHas('source', fn ($q) => $q->where('is_core', true));
         $this->assertSame(196, $spell->count());
         $this->assertSame('universal', $spell->where('name', 'Dissipar Magia')->firstOrFail()->mechanics['tradition']);
         $this->assertSame(3, $spell->where('name', 'Dissipar Magia')->firstOrFail()->mechanics['mana_cost']);

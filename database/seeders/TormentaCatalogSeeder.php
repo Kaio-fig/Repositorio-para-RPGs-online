@@ -27,7 +27,7 @@ class TormentaCatalogSeeder extends Seeder
 
         foreach ([
             $source->id => ['t20_starter.json', 't20_powers_basic.json', 't20_spells_basic.json', 't20_equipment_basic.json'],
-            $heroes->id => ['t20_powers_heroes.json', 't20_classes_heroes.json', 't20_other_heroes.json'],
+            $heroes->id => ['t20_powers_heroes.json', 't20_classes_heroes.json', 't20_other_heroes.json', 't20_arsenal_heroes.json'],
         ] as $sourceId => $files) {
             foreach ($files as $file) {
                 $entries = json_decode(file_get_contents(database_path('seeders/data/'.$file)), true, 512, JSON_THROW_ON_ERROR);

@@ -1,0 +1,5133 @@
+[
+  {
+    "entry_type": "item",
+    "name": "Bastão Lúdico",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 5,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Besta de Mão",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 30,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Adaga Oposta",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 12,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Agulha de Ahlen",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 10,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cinquedea",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 18,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Dirk",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 15,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Martelo Leve",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 2,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada Larga",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 2d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 8,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "2d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espadim",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 300,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Maça-estrela",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 2d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 20,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "2d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Serrilheira",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 25,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bico de Corvo",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 15,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Desmontador",
+    "source_page": 218,
+    "summary": "Dispositivo de combate que desmonta ou danifica equipamentos.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 20,
+      "spaces": 2,
+      "modifiable": false,
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada de Execução",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 2d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 75,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "2d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lança de Justa",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 3,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Malho",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d10.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 8,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d10",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Martelo Longo",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 2d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 12,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "2d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tan-korak",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 40,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tai-tai",
+    "source_page": 218,
+    "summary": "Arma pesada de alcance médio.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 60,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "2d4",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arco Montado",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 45,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Besta Dupla",
+    "source_page": 218,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 125,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Kimbata",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 12,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Clava-grão",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 90,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada Canora",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 50,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada-gadanho",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 40,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Khopesh",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 20,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lança de Falange",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 15,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Machado de Haste",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d8/1d10.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 40,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d8/1d10",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Rapieira",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 50,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Marrão",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 4d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 50,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "4d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Montante Cinético",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 2d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 3000,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "2d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Boleadeira",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 12,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d4",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Chakram",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 15,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "1d6",
+      "attack_mode": "melee"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arco de Guerra",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d12.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 200,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d12",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Balestra",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d12.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 180,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d12",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Besta de Repetição",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 1d8.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 250,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "1d8",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Garrucha",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 2d4.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 250,
+      "spaces": 1,
+      "modifiable": true,
+      "damage": "2d4",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Canhão Portátil",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 4d10.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 3000,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "4d10",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sifão Cáustico",
+    "source_page": 219,
+    "summary": "Arma de combate com dano 4d6.",
+    "mechanics": {
+      "item_type": "weapon",
+      "price": 600,
+      "spaces": 2,
+      "modifiable": true,
+      "damage": "4d6",
+      "attack_mode": "ranged"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura Sensual",
+    "source_page": 224,
+    "summary": "Armadura leve.",
+    "mechanics": {
+      "item_type": "armor_light",
+      "price": 55,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Folhas",
+    "source_page": 224,
+    "summary": "Armadura leve.",
+    "mechanics": {
+      "item_type": "armor_light",
+      "price": 75,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Engenhoqueiro Goblin",
+    "source_page": 224,
+    "summary": "Armadura leve.",
+    "mechanics": {
+      "item_type": "armor_light",
+      "price": 85,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cota de Moedas",
+    "source_page": 224,
+    "summary": "Armadura leve.",
+    "mechanics": {
+      "item_type": "armor_light",
+      "price": 350,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Colete Fora da Lei",
+    "source_page": 224,
+    "summary": "Armadura leve.",
+    "mechanics": {
+      "item_type": "armor_light",
+      "price": 750,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Brigantina",
+    "source_page": 224,
+    "summary": "Armadura pesada.",
+    "mechanics": {
+      "item_type": "armor_heavy",
+      "price": 75,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Chumbo",
+    "source_page": 224,
+    "summary": "Armadura pesada.",
+    "mechanics": {
+      "item_type": "armor_heavy",
+      "price": 750,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Justa",
+    "source_page": 224,
+    "summary": "Armadura pesada.",
+    "mechanics": {
+      "item_type": "armor_heavy",
+      "price": 1200,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Hussardo Alado",
+    "source_page": 224,
+    "summary": "Armadura pesada.",
+    "mechanics": {
+      "item_type": "armor_heavy",
+      "price": 4500,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Pedra",
+    "source_page": 224,
+    "summary": "Armadura pesada.",
+    "mechanics": {
+      "item_type": "armor_heavy",
+      "price": 5500,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Broquel",
+    "source_page": 224,
+    "summary": "Escudo de combate.",
+    "mechanics": {
+      "item_type": "shield",
+      "price": 25,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo de Vime",
+    "source_page": 224,
+    "summary": "Escudo de combate.",
+    "mechanics": {
+      "item_type": "shield",
+      "price": 15,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo Torre",
+    "source_page": 224,
+    "summary": "Escudo de combate.",
+    "mechanics": {
+      "item_type": "shield",
+      "price": 45,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sagna",
+    "source_page": 224,
+    "summary": "Escudo de combate.",
+    "mechanics": {
+      "item_type": "shield",
+      "price": 20,
+      "modifiable": true
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Ábaco",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gaita de Foles",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 500,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Ampulheta",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lira de Casco de Tartaruga",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Aparelho de Chá",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Marionetes",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 90,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Astrolábio",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 90,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pandeiro das Estradas",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 200,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armação para Mochila",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tamborete Marcial",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 80,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Asas do Texugo",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 200,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Trombeta Tapistana",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bainha Adornada",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 100,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Violino Soprano",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bússola",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cinto de Utilidades",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Avental de Forja",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 75,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Camisolão",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 12,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Dente Falso",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Capa Com Dragonas",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Diagrama Anatômico",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 75,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Casaca de Apetrechos",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 75,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espelho Refletor",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Chapéu Emplumado",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Estetoscópio",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Elmo Leve",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Elmo Pesado",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 200,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Jaqueta de Couro",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lampião de Foco",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Luva de Falcoaria",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Leque",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 3,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Luva Magnética",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 20,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Livro de Métodos Anti-nimb",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 100,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Máscara Bucal",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 3,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lupa",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Máscara Completa",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Mapa",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Máscara de Baile",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 25,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Mecanismo de Mola",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 25,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Máscara de Soldador",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Mochila Discreta",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 20,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Monóculo",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Prancheta",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 5,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Óculos de Aeronauta",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sinete",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Palmar",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 12,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Peruca",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 20,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Apito de Caça",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 6,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Rondel",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Baralho Marcado",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Roupão Elegante",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espelho Cirúrgico",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 12,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Rufo",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 25,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Estandarte",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sapatos Confortáveis",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 6,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Estandarte Portátil",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 20,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sapatos de Salto Alto",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 18,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Veste Acolchoada",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Clarim Deheoni",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Compasso Místico",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 600,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Flauta Convocadora",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cornamusa de Doherimm",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 750,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Mandala Onírica",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Flauta Sar-allan",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Varinha Armamentista",
+    "source_page": 228,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 600,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Ácido Concentrado",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Manjar de Sombras",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 20,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Análgésico",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Estalinho Gury",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Baba de Troll",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Extrato de Gelo Eterno",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Barba Queimada",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Extrato de Oxxdon",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 180,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cerveja Deheoni",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Frasco Abissal",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Dilínio",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 600,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pó de Cinza",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 5,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Grogue Negro",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pó do Aparecimento",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Grogue Rubro",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Visco Persistente",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 25,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Hidromel Uivante",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 21,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Licor Feérico",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 450,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cristal Reflexivo",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sidra Ahleniense",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Essência Fantasmal",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 30,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Vinho Pruss",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Noz Saltadora",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 90,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Vinho Élfico",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 90,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Presa de Hyninn",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 45,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura de Montaria Leve",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 600,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bolor Hemorrágico",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 60,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Fumaça Onírica",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arreios Namalkahnianos",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 50,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Seiva Necrótica",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 120,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Captador de Luz",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 450,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Comutador",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Conversor-alimentador",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Engenho de Automação",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 600,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espera para Melhorias",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 150,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Estabilizador",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 900,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Estimulador de Sobrecarga",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 750,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gatilho de Corda",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 1500,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Giroscópio",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 450,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Ligação de Convergência",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sequenciador de Ativação",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 600,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sistema de Refrigeração",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 900,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Supressor de Segurança",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 300,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Transformador Místico",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 600,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Baga Celeste Cozida",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 15,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cozido de Pimenta",
+    "source_page": 229,
+    "summary": "Equipamento de aventura do suplemento.",
+    "mechanics": {
+      "item_type": "equipment",
+      "price": 10,
+      "modifiable": false
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Alvorada (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Dá dano de luz adicional contra mortos-vivos e criaturas sensíveis à luz.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Anátema (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Enfraquece a dificuldade de resistir às habilidades mágicas do alvo atingido.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Brumosa (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Acertar o inimigo concede camuflagem breve.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Cantante (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Melhora Atuação enquanto a arma é empunhada.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Ciclônica (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "A arma ajuda a resistir a manobras de combate.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Crescente (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Gasta mana para aumentar temporariamente o tamanho da arma.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Cristalina (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Acrescenta dano de luz aos golpes.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Cronal (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Permite prever o ataque e alterar a rolagem mediante mana.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Cuidadora (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Concede Defesa após errar um ataque.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Espreitadora (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Permite deixar o adversário desprevenido ao atacar.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Frenética (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Fortalece a arma conforme o combate avança.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Gárgula (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Invoca uma pequena gárgula como parceira de combate.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Horrenda (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Melhora Intimidação e reduz o custo de habilidades de medo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Infestada (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Libera um enxame sobre o inimigo atingido.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Manáfaga (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Drena mana de um inimigo e pode transferi-la ao usuário.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Indignada (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Errar um ataque fortalece a próxima tentativa.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Rebote (Heróis — Encanto)",
+    "source_page": 256,
+    "summary": "Acumula energia nos erros e a libera ao acertar.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Reflexiva (Heróis — Encanto)",
+    "source_page": 257,
+    "summary": "Permite refletir uma magia mediante gasto de mana.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Ressonante (Heróis — Encanto)",
+    "source_page": 257,
+    "summary": "Emite uma onda de choque contra outra criatura após acertar.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Sepulcral (Heróis — Encanto)",
+    "source_page": 257,
+    "summary": "Impede a recuperação de vida do alvo em certas condições.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Sombria (Heróis — Encanto)",
+    "source_page": 257,
+    "summary": "Oculta parcialmente o usuário com trevas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Vampírica (Heróis — Encanto)",
+    "source_page": 257,
+    "summary": "Permite recuperar vida ao ferir um inimigo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Adaga da Bruma (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "A adaga permite desaparecer brevemente depois de um acerto.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 27000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arco das Sombras (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "O arco projeta ataques cobertos por sombras mediante mana.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 27000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Arco do Crepúsculo (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "O arco usa mana para reforçar disparos no crepúsculo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 22500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Azagaia Fantasma (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "A azagaia pode ignorar a redução de dano ao ser arremessada.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 30000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Besta Estelar (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "A besta dispara luz mágica mediante mana.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 30000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Clava de Lava (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "A clava de lava espalha energia de fogo nos ataques.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 45000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada da Tempestade (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "A espada amplia o efeito de atordoamento de críticos.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 45000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada do Guardião (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "A espada projeta uma barreira protetora.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 54000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espada Solar (Heróis — Item mágico)",
+    "source_page": 257,
+    "summary": "A espada emite um clarão capaz de cegar inimigos.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 45000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Florete do Vendaval (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "O florete concede voo temporário.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 27000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lança da Fênix (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "A lança recupera vida ao derrubar um inimigo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 100000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Machado da Natureza (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "O machado recupera vida ao obter um crítico.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 22500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Machado do Abismo (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "O machado libera energia abissal em área.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 36000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Machado do Vulcão (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "O machado canaliza fogo vulcânico nos ataques.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 54000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Martelo da Terra (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "O martelo abre uma fissura no solo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 33000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Martelo do Titã (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "O martelo pode empurrar o alvo em um crítico.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 22500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Punhal das Profundezas (Heróis — Item mágico)",
+    "source_page": 258,
+    "summary": "O punhal canaliza dano adicional mediante mana.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 36000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Abissal (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Protege contra ácido e fogo e pode ferir o agressor.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Ancorada (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Permite fixar a armadura a superfícies.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Anulador (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Dissipa uma magia recebida mediante gasto de mana.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Arbóreo (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Reforça a resistência contra magia divina.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Astuto (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Melhora Intuição e Percepção.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Densa (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Permite enfraquecer inimigos próximos com o peso da armadura.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Égide (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Aumenta a proteção contra disparos.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Enraizada (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Melhora a resistência a empurrões e quedas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Esmérico (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Protege contra ácido e veneno.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Estígio (Heróis — Encanto)",
+    "source_page": 258,
+    "summary": "Permite escapar da queda a zero de vida usando mana.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Etéreo (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Permite tornar-se incorpóreo por um instante.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Geomântico (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Reduz dano de impacto e protege contra críticos.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Ligeira (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Facilita vestir ou retirar a armadura.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Luminescente (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Ensina Luz e permite usar seus aprimoramentos.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Prístino (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Reforça a resistência a necromancia e veneno.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Purificador (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Protege contra medo e efeitos mentais e pode ajudar um aliado.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Reanimador (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Permite conjurar Curar Ferimentos.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Replicante (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Fere quem acerta um ataque corpo a corpo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Resiliente (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Reforça a resistência a atordoamento, paralisia e petrificação.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Vórtice (Heróis — Encanto)",
+    "source_page": 259,
+    "summary": "Permite puxar uma criatura com um redemoinho.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura das Sombras Profundas (Heróis — Item mágico)",
+    "source_page": 259,
+    "summary": "A armadura protege contra luz e permite invisibilidade.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura do Dragão Ancião (Heróis — Item mágico)",
+    "source_page": 259,
+    "summary": "A armadura protege contra eletricidade, fogo e frio.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 100000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Armadura do Inverno Perene (Heróis — Item mágico)",
+    "source_page": 259,
+    "summary": "A armadura gélida melhora a recuperação de vida.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 40500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cota da Serpente Marinha (Heróis — Item mágico)",
+    "source_page": 259,
+    "summary": "A cota concede natação e permite um sopro mágico.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 27000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Couraça do Guardião Celeste (Heróis — Item mágico)",
+    "source_page": 259,
+    "summary": "A couraça amplia Carisma e efeitos de cura luminosa.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 54000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo da Luz Estelar (Heróis — Item mágico)",
+    "source_page": 260,
+    "summary": "O escudo melhora a percepção do portador.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 27000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo da Ira Vulcânica (Heróis — Item mágico)",
+    "source_page": 260,
+    "summary": "O escudo vulcânico protege e reage com fogo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 54000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo da Natureza Viva (Heróis — Item mágico)",
+    "source_page": 260,
+    "summary": "O escudo reforça Fortitude e permite curar ferimentos.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 27000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo do Grifo (Heróis — Item mágico)",
+    "source_page": 260,
+    "summary": "O escudo protege contra disparos e permite um sopro.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Escudo do Trovão (Heróis — Item mágico)",
+    "source_page": 260,
+    "summary": "O escudo reage a golpes com uma onda de trovão.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 54000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Abafador (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Enfraquece habilidades de criaturas afetadas pelas magias do usuário.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Bélico (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Acrescenta dano de essência às magias ofensivas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Caridoso (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Recupera mana temporária ao conjurar sobre aliados.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Chocante (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Fortalece magias que causam dano elétrico.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Clemente (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Acrescenta cura às magias de recuperação.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Contido (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Permite conter efeitos destrutivos de determinadas magias.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Embusteiro (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Concede os benefícios de Magia Discreta.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Emergencial (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Ajuda a reagir quando o usuário ou um aliado próximo está em perigo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Encadeado (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Permite encadear uma magia após derrubar um inimigo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Escultor (Heróis — Encanto)",
+    "source_page": 260,
+    "summary": "Permite alterar a área de magias em linha ou cone.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Frugal (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Reduz o gasto de mana em troca de magias enfraquecidas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Glacial (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Amplia o dano de frio e deixa alvos lentos.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Imperioso (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Fortalece o domínio do conjurador sobre suas criações.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Implacável (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Permite ampliar o alcance de uma magia com mana extra.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Incriminador (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Cria uma ilusão ligada à conjuração para enganar observadores.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Inflamável (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Acrescenta dano e efeitos às magias de fogo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Inquisidor (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Fortalece magias divinas contra inimigos da fé.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Insistente (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Prolonga a força de magias que causam dano repetido.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Khalmyrita (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Permite escolher resultados de certos efeitos variáveis.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Majestoso (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Eleva a dificuldade de resistir a magias arcanas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Nímbico (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Permite repetir dados de efeitos mágicos variáveis.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Pulverizante (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Ajuda a destruir criaturas derrotadas por magia.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Retaliador (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Permite reagir a um inimigo após evitar seu dano com resistência.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Sanguessuga (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Drena energia de inimigos que falham contra uma magia.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Traiçoeiro (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Modifica efeitos quando uma magia hostil atinge aliados.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Verdugo (Heróis — Encanto)",
+    "source_page": 261,
+    "summary": "Amplia o efeito da magia ao derrotar um inimigo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cajado das Marés (Heróis — Item mágico)",
+    "source_page": 262,
+    "summary": "O cajado melhora a natação do portador.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cálice Sagrado (Heróis — Item mágico)",
+    "source_page": 262,
+    "summary": "O cálice reduz o custo de magias divinas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Relógio do Arcanista (Heróis — Item mágico)",
+    "source_page": 262,
+    "summary": "O relógio aprimora a conjuração arcana.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Varinha Milenar (Heróis — Item mágico)",
+    "source_page": 262,
+    "summary": "A varinha aumenta a dificuldade de resistir às suas magias.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Aconchegante (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Melhora a categoria do descanso com o vestuário.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Ajudante (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Aumenta o bônus de perícia da ferramenta.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Autoritário (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Melhora a presença do usuário com vestuário imponente.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Compacto (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Reduz o espaço ocupado pelo equipamento.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Imaculado (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Melhora Diplomacia e efeitos ligados à aparência.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Insinuante (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Melhora Enganação e certos efeitos associados.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Ligeiro (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Facilita vestir e retirar o item.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item_modification",
+    "name": "Prontidão (Heróis — Encanto)",
+    "source_page": 262,
+    "summary": "Permite guardar ou empunhar o item rapidamente.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "enchantment",
+      "modification_kind": "enchanted",
+      "audience": "player",
+      "reference_reason": "Regras de encantamento ainda não automatizadas"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Algibeira Mordedora (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "A bolsa morde quem tenta furtá-la.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 1000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Algibeira Provedora (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "A bolsa permite procurar um item útil em seu interior.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 6000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Ampulheta da Harmonia Temporal (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "A ampulheta altera o fluxo do tempo ao redor.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Amuleto da Visão Etérea (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O amuleto revela visões do plano etéreo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 3000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Amuleto do Amparo (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O amuleto melhora a ajuda prestada a outros.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 10500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Anel da Beleza Ilusória (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O anel altera a aparência e a beleza do usuário.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 21000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Anel da Chama Dançante (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O anel abriga um elemental vigilante.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 30000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Anel da Proteção Mental (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O anel protege a mente contra efeitos hostis.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 9000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Anel do Pacto Oneroso (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O anel oferece uma magia divina em troca de um pacto.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 15000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bastão da Grande Harmonia (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O bastão emite uma onda tranquilizante.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bastão do Sonhador (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O bastão permite interagir com os sonhos.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 21000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Berço das Fadas (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "O saco de dormir protege o usuário durante o descanso.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 9000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Botas do Andarilho das Sombras (Heróis — Item mágico)",
+    "source_page": 263,
+    "summary": "As botas melhoram Furtividade em ambientes adequados.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Braçadeiras da Força do Colosso (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "As braçadeiras aumentam a Força.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Bracelete do Coração Vivaz (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O bracelete permite recuperar vida ao cair a zero.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 27000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Braceletes da Amizade Intensa (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "Os braceletes conectam os portadores por um vínculo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Caixa dos Ecos Perdidos (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "A caixa libera ecos de acontecimentos passados.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 10500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cálice das Marés (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O cálice permite controlar água com mais facilidade.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 15000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Capa Nebulosa (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "A capa oculta o usuário em névoa.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 16500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Chapéu dos Truques Infinitos (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O chapéu conjura diferentes truques mágicos.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Chapéu Pensador (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "A chave abre passagens entre planos.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 30000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Chave dos Planos (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O cinto permite desmaterializar o usuário.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 60000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cinto da Desmaterialização (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O cinto acelera o uso de arcos e bestas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cinto da Flecha Veloz (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O cinto melhora Acrobacia e protege de quedas.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 30000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cinto da Leveza Graciosa (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O cinto troca a posição de criaturas mediante mana.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 9000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cinto dos Caminhos Cruzados (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O cinto permite cruzar caminhos entre posições.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cinturão do Trobo (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O cinturão aumenta a capacidade de carga.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 3000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Colar da Fúria Monstruosa (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O colar concede a fúria de um bárbaro.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 21000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Colar da Perseverança (Heróis — Item mágico)",
+    "source_page": 264,
+    "summary": "O colar reforça a perseverança do usuário.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 10500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Colar do Tirano (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O colar exerce domínio sobre criaturas escravizadas.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 10500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Colar das Bolas de Fogo (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O colar protege contra fogo e permite lançar bolas de fogo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 12000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Coração do Inverno (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O cristal permite lançar Raio Polar.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 45000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Corda da Resignação (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "A corda dificulta escapar de amarras.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 7500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Coroa da Floresta Sussurrante (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "A coroa concede Voz Divina e poderes ligados à floresta.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Coroa da Majestade Distorcida (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "A coroa projeta uma aura de autoridade.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cristal da Voz Silenciosa (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O cristal transmite a voz do usuário de modo silencioso.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 9000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Cristal do Tempo Célere (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O cristal permite manipular o ritmo do tempo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 9000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Elixir da Eternidade (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O elixir impede o envelhecimento de quem o ingere.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 3000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Elixir da Mente Dividida (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O elixir divide a consciência do usuário.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 1500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espelho da Verdade (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O espelho revela a forma verdadeira de seu reflexo.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 21000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Espelho do Outro Lado (Heróis — Item mágico)",
+    "source_page": 266,
+    "summary": "O espelho permite conversar com alguém do outro lado.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 18000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Frigideira do Chef Anão (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A frigideira aprimora o preparo de alimentos.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 24000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gaiola dos Arcanos (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A gaiola contém energia arcana.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 6000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gema da Profanação (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A gema canaliza poder de divindades malignas.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 30000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gema da Purificação (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A gema permite lançar Purificação.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 18000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Gema da Santificação (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A gema canaliza poder de divindades sagradas.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 24000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Instrumentos da Celeridade (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "Os instrumentos aceleram o trabalho de fabricação.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lâmpada da Ilusão Impecável (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A lâmpada projeta ilusões detalhadas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Máscara da Raposa (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A máscara cria imagens enganosas do usuário.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 18000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Máscara do Predador (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A máscara aguça os sentidos de caça.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 22500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Monóculo da Franqueza (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "O monóculo ajuda a ler intenções próximas.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 4500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Ocarina da Melodia Distante (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "A ocarina amplifica a música de um bardo.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Óculos da Revelação (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "Os óculos permitem lançar Lendas e Histórias.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 10500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Olhos do Corvo (Heróis — Item mágico)",
+    "source_page": 267,
+    "summary": "Os olhos alteram a visão conforme a iluminação.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 9000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Papiro das Estrelas (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "O papiro permite consultar informações ligadas às estrelas.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 1500,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pedra da Passagem (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "A pedra abre uma passagem em uma superfície.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 15000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pena da Criação (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "A pena cria uma criatura desenhada no papel.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 6000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pergaminho da Verdade Cósmica (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "O pergaminho oferece conhecimento com risco mental.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pérola da Nulificação Mágica (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "A pérola libera um efeito de nulificação mágica.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Pingente da Dor Partilhada (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "O pingente compartilha a dor entre portadores.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 15000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Saco dos Ventos Silenciosos (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "O saco libera vento capaz de purificar o ambiente.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "audience": "player",
+      "reference_reason": "Preço ainda não identificado"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Sandálias de Valkaria (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "As sandálias permitem atravessar terrenos difíceis e líquidos.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 12000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tomo da Técnica Definitiva (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "O tomo aprimora um Golpe Pessoal.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 30000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Tomo dos Companheiros (Heróis — Item mágico)",
+    "source_page": 268,
+    "summary": "O tomo auxilia na coordenação de companheiros.",
+    "mechanics": {
+      "reference_only": false,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "specific",
+      "price": 45000,
+      "audience": "player"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "A Armadura de Crânio Negro (Heróis — Artefato)",
+    "source_page": 274,
+    "summary": "A armadura oferece proteção leve extraordinária e pode atordoar seu portador no início do combate.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "O Escudo Impérvio (Heróis — Artefato)",
+    "source_page": 274,
+    "summary": "O escudo pesado concede enorme proteção e resistência a efeitos.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "O Kailash (Heróis — Artefato)",
+    "source_page": 275,
+    "summary": "O artefato muda de forma para combater tipos diferentes de criaturas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Lorde Enxame (Heróis — Artefato)",
+    "source_page": 275,
+    "summary": "A arma inteligente reúne poderes voltados a exterminar criaturas.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "O Monóculo da Verdade (Heróis — Artefato)",
+    "source_page": 276,
+    "summary": "O monóculo amplia a percepção e permite magias de visão verdadeira.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Slash Calliber (Heróis — Artefato)",
+    "source_page": 276,
+    "summary": "A arma inteligente manipula seu portador e pode lançar Relâmpago.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "A Vingança de Khinlanas (Heróis — Artefato)",
+    "source_page": 277,
+    "summary": "O arco reforça elfos e devotos de Glórienn e usa Carisma no dano.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "item",
+    "name": "Wakizashi da Morte (Heróis — Artefato)",
+    "source_page": 277,
+    "summary": "A lâmina revela a morte futura do portador por meio de uma maldição.",
+    "mechanics": {
+      "reference_only": true,
+      "item_type": "magic",
+      "modifiable": false,
+      "category": "artifact",
+      "audience": "player",
+      "reference_reason": "Artefato único sujeito à decisão da mesa"
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Armadura Elemental",
+    "source_page": 252,
+    "summary": "Reveste o corpo de energia elemental que fere atacantes próximos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Evocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Assobio Perigoso",
+    "source_page": 252,
+    "summary": "Invoca criaturas agressivas que atacam quem estiver perto.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Aura de Morte",
+    "source_page": 252,
+    "summary": "Emana frio necrótico à custa da vitalidade do conjurador.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Necromancia",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Conjurar Armadilha",
+    "source_page": 252,
+    "summary": "Transforma parte do ambiente em uma armadilha permanente.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Coração Imortal",
+    "source_page": 252,
+    "summary": "Protege órgãos vitais contra sangramento e golpes críticos.",
+    "mechanics": {
+      "circle": 3,
+      "tradition": "universal",
+      "school": "Necromancia",
+      "mana_cost": 6
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Desafio Corajoso",
+    "source_page": 252,
+    "summary": "Cria uma aura que desafia criaturas a enfrentar o alvo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Encantamento",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Descobrir Fraqueza",
+    "source_page": 253,
+    "summary": "Revela fraquezas de uma criatura analisada.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Desfazer Engenhoca",
+    "source_page": 253,
+    "summary": "Encerra efeitos ativos produzidos por engenhocas.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "universal",
+      "school": "Abjuração",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Discrição",
+    "source_page": 253,
+    "summary": "Faz o alvo parecer pouco interessante aos observadores.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "universal",
+      "school": "Encantamento",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Distração Fugaz",
+    "source_page": 253,
+    "summary": "Cria uma distração ilusória a partir das lembranças do alvo.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Ilusão",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Emular Magia",
+    "source_page": 253,
+    "summary": "Permite reproduzir uma magia recém-conjurada nas proximidades.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "universal",
+      "school": "Evocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Espírito Balístico",
+    "source_page": 253,
+    "summary": "Invoca um pequeno espírito que dispara energia.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Farejar Fortuna",
+    "source_page": 254,
+    "summary": "Detecta a presença de tesouros próximos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Maaais Klunc",
+    "source_page": 254,
+    "summary": "Amplia o corpo e a força do conjurador.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Máquina de Combate",
+    "source_page": 254,
+    "summary": "Transforma temporariamente um construto em máquina de combate.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Ossos de Adamante",
+    "source_page": 254,
+    "summary": "Fortalece o esqueleto contra impacto e golpes críticos.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Poção Explosiva",
+    "source_page": 255,
+    "summary": "Converte uma poção em carga explosiva.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Piscar",
+    "source_page": 255,
+    "summary": "Alterna a presença do conjurador entre planos.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Punho de Mitral",
+    "source_page": 255,
+    "summary": "Transforma uma mão em mitral para atacar.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Toque do Horizonte",
+    "source_page": 255,
+    "summary": "Amplia o alcance de uma arma de disparo.",
+    "mechanics": {
+      "circle": 1,
+      "tradition": "arcane",
+      "school": "Transmutação",
+      "mana_cost": 1
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Transposição",
+    "source_page": 255,
+    "summary": "Troca a posição de duas criaturas voluntárias.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Convocação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  },
+  {
+    "entry_type": "spell",
+    "name": "Viagem Onírica",
+    "source_page": 255,
+    "summary": "Projeta o espírito para explorar fora do corpo.",
+    "mechanics": {
+      "circle": 2,
+      "tradition": "arcane",
+      "school": "Adivinhação",
+      "mana_cost": 3
+    },
+    "requirements": {}
+  }
+]

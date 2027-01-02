@@ -65,6 +65,13 @@
                 dialog.insertBefore(notice, results);
             }
         }
+        if (host.hasAttribute('data-catalog-items')) {
+            const notice = document.createElement('p');
+            notice.className = 'muted small';
+            notice.textContent = 'Encantos, artefatos e itens sem preço identificado estão disponíveis no catálogo para consulta.';
+            dialog.insertBefore(notice, results);
+        }
+
         const rows = [...list.children];
         const spellFilters = {};
         const schoolCounts = document.createElement('p');
@@ -99,7 +106,7 @@
         if (host.hasAttribute('data-catalog-items')) {
             const labels = { weapon: 'Armas', ammunition: 'Munição', armor_light: 'Armadura leve', armor_heavy: 'Armadura pesada',
                 shield: 'Escudos', esoteric: 'Esotéricos', tool: 'Ferramentas', clothing: 'Vestuário', consumable: 'Consumíveis',
-                accessory: 'Acessórios', equipment: 'Equipamento', mount: 'Montarias', vehicle: 'Veículos' };
+                accessory: 'Acessórios', magic: 'Itens mágicos', equipment: 'Equipamento', mount: 'Montarias', vehicle: 'Veículos' };
             const field = document.createElement('label');
             field.className = 'catalog-picker-item-filter';
             field.textContent = 'Tipo de item';
